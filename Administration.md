@@ -1,0 +1,1 @@
+Configuration of mtg desktop companion page
