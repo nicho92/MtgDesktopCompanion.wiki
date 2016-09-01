@@ -1,0 +1,1 @@
+checks news from rss site help page
