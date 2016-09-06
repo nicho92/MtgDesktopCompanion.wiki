@@ -1,3 +1,3 @@
 Welcome to the MtgDesktopCompanion wiki!
 
-MTG Desktop application 
+Magic the gathering manager application 
