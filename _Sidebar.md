@@ -4,7 +4,8 @@ Magic Desktop Companion
 
 **Cards **
 * [[Searching cards]]
-* [[Information about cards]]
+* [[classical information about cards]]
+* [[prices and variation about cards]]
 * [[Export your result]]
 
 **Decks**
