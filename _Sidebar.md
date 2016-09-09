@@ -2,11 +2,48 @@ Magic Desktop Companion
 ===============
 - [[Home]]
 
-###Help
-- [[First step]]
-- [[Search cards]]
-- [[Manage your deck]]
--- [[Search]]
--- [[Import]]
--- [[Export]]
-- [[Try your deck]]
+**Cards **
+* [[Searching cards]]
+* [[Information about cards]]
+* [[Export your result]]
+
+**Decks**
+* [[Create your deck]]
+* [[import deck]]
+* [[export your deck]]
+* [[Try your deck in a game]]
+
+**Collection**
+* [[Create your collection]]
+* [[import cards]]
+* [[export cards]]
+
+**Dashboard**
+* [[Show variation in format]]
+* [[Show variation by edition]]
+
+**Shopping**
+* [[search cards in auction website]]
+
+**Builder**
+* [[create your own cards]]
+
+**Rss**
+* [[keep information about your favorite website]]
+
+**Administration**
+* [[Personnalize your application]]
+* [[Manage your cards provider]]
+* [[Manage your database ]]
+* [[Manage your pricers ]]
+* [[Manage your shopping website]]
+* [[Manage your cards provider]]
+* [[Manage your cards exporter]]
+* [[Manage your cards importer]]
+* [[Manage your cards dashboards]]
+* [[Manage your rss website]]
+
+
+
+
+
