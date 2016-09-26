@@ -32,6 +32,10 @@ Magic Desktop Companion
 **Rss**
 * [[keep information about your favorite website]]
 
+**JsonServer**
+* [[use MTGDesktop Companion from web services]]
+
+
 **Administration**
 * [[Personnalize your application]]
 * [[Manage your cards provider]]
@@ -40,6 +44,7 @@ Magic Desktop Companion
 * [[Manage your shopping website]]
 * [[Manage your cards provider]]
 * [[Manage your cards exporter]]
+* [[Manage your pictures providers]]
 * [[Manage your cards importer]]
 * [[Manage your cards dashboards]]
 * [[Manage your rss website]]
