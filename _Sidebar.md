@@ -7,6 +7,7 @@ Magic Desktop Companion
 * [[classical information about cards]]
 * [[prices and variation about cards]]
 * [[Export your result]]
+* [[Alerts for your cards ]]
 
 **Decks**
 * [[Create your deck]]
@@ -18,6 +19,7 @@ Magic Desktop Companion
 * [[Create your collection]]
 * [[import cards]]
 * [[export cards]]
+* [[move your cards throught collections]] 
 
 **Dashboard**
 * [[Show variation in format]]
@@ -32,9 +34,10 @@ Magic Desktop Companion
 **Rss**
 * [[keep information about your favorite website]]
 
-**JsonServer**
+**Servers**
 * [[use MTGDesktop Companion from web services]]
-
+* [[use MTGDesktop Companion with command line telnet]]
+* [[be alerted for your bidded cards ]]
 
 **Administration**
 * [[Personnalize your application]]
