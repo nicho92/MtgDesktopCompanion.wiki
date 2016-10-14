@@ -47,6 +47,7 @@ Magic Desktop Companion
 * [[Manage your shopping website]]
 * [[Manage your cards provider]]
 * [[Manage your cards exporter]]
+* [[Manage your servers]]
 * [[Manage your pictures providers]]
 * [[Manage your cards importer]]
 * [[Manage your cards dashboards]]
