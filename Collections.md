@@ -1,1 +1,0 @@
-Manage your collection help
