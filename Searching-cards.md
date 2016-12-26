@@ -1,3 +1,4 @@
-MagicDesktop Companion vous permets de rechercher les cartes en fonction du `[Provider](https://github.com/nicho92/MtgDesktopCompanion/blob/master/src/org/magic/api/interfaces/MagicCardsProvider.java)`selectionné.
+MagicDesktop Companion vous permets de rechercher les cartes en fonction du provider selectionné.
 
-Les critères de recherche sont également fournies par le provider (nom, edition, cmc, color,...)
+
+Les critères de recherches sont également fournies par le provider (nom, edition, cmc, color,...)
