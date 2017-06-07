@@ -49,6 +49,7 @@ Magic Desktop Companion
 * [[Manage your cards exporter]]
 * [[Manage your servers]]
 * [[Manage your pictures providers]]
+* [[Manage your Caches]]
 * [[Manage your cards importer]]
 * [[Manage your cards dashboards]]
 * [[Manage your rss website]]
