@@ -35,7 +35,7 @@ COMMONCHECK=_true|false_ `if true, common cards will not be requested`
 
 AUTOMATIC_ADD_CARD_ALERT=_true|false_ `if true, if card is lower than alert threshold, article will be add in your shopping cart`
 
-LANGUAGE_ID=_1->11_ will return only cards of selected language (1 for English; 2 for French; 3 for German; 4 for Spanish; 5 for Italian; 6 for Simplified Chinese; 7 for Japanese; 8 for Portuguese; 9 for Russian; 10 for Korean; 11 for Traditional Chinese)
+LANGUAGE_ID=_1->11_ `will return only cards of selected language (1 for English; 2 for French; 3 for German; 4 for Spanish; 5 for Italian; 6 for Simplified Chinese; 7 for Japanese; 8 for Portuguese; 9 for Russian; 10 for Korean; 11 for Traditional Chinese)`
 
 FILTER_COUNTRY=_2 letters country code_ `filter with card location (in ex: FR for France)`
 
