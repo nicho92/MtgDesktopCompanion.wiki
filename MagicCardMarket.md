@@ -48,3 +48,16 @@ LOAD_CERTIFICATE=_true|false_ `if true, the website certificate will be updated`
 
 STATES=_bought|paid|sent|received|lost|cancelled_ `import orders from selected states`
 
+# Configure the Import/Export plugin
+(need to configure pricer properties before)
+
+QUALITY=GD
+
+LANGUAGES=1,2
+
+MAX_WANTLIST_SIZE=_150_ `Max wantlist size, do not modify`
+
+STOCK_USE=_true|false_ `export cards to stock instead of wantlist`
+
+DEFAULT_QTE=1 
+
