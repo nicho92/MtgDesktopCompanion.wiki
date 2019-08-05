@@ -14,7 +14,7 @@ Click on "Create App"
 ![](img/mkmaccount.png)
 
 
-# Configure the plugin
+# Configure the Pricer plugin
 MAX=number `max result to return`
 
 IS_EXACT=_true|false_ `Change it for exact search name in mkm`
@@ -42,3 +42,9 @@ FILTER_COUNTRY=_2 letters country code_ `filter with card location (in ex: FR fo
 WEBSITE=_https\://www.magiccardmarket.eu_  `website url, do not modify`
 
 LOAD_CERTIFICATE=_true|false_ `if true, the website certificate will be updated` 
+
+# Configure the Shopper plugin
+(need to configure pricer properties before)
+
+STATES=_bought|paid|sent|received|lost|cancelled_ `import orders from selected states`
+
