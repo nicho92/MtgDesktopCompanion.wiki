@@ -60,3 +60,4 @@ MAX_WANTLIST_SIZE=_150_ `Max wantlist size, do not modify`
 STOCK_USE=_true|false_ `export cards to stock instead of wantlist`
 
 DEFAULT_QTE=_number_ `default quantity for stock`
+
