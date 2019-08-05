@@ -11,3 +11,24 @@ Click on "Create App"
 
 
 # Configure the plugins
+
+MAX=75
+IS_EXACT=true|false `Change it for exact search name in mkm`
+
+APP_TOKEN=`Fill it with APP TOKEN field`
+
+APP_SECRET=`Fill it with APP SECRET field`
+
+APP_ACCESS_TOKEN=`Fill it with ACCESS TOKEN field`
+
+APP_ACCESS_TOKEN_SECRET=`Fill it with ACCESS TOKEN SECRET field`
+
+MIN_CONDITION=GD
+
+USER_ARTICLE=true
+COMMONCHECK=true
+AUTOMATIC_ADD_CARD_ALERT=false
+LANGUAGE_ID=
+FILTER_COUNTRY=FR
+WEBSITE=https\://www.magiccardmarket.eu
+LOAD_CERTIFICATE=false
