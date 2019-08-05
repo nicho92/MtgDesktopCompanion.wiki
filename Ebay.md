@@ -16,7 +16,7 @@ Click on "Request keyset" under "Production section"
 
 API_KEY= `Fill it with App ID field`	
 	
-COUNTRY= _EBAY-XX_ `fill XX with 2 letters country code. see http://developer.ebay.com/Devzone/finding/Concepts/SiteIDToGlobalID.html`
+COUNTRY= _EBAY-XX_ `fill XX with 2 letters country code. see http://developer.ebay.com/Devzone/finding/Concepts/SiteIDToGlobalID.html `
 
 MAX=_number_ `Max result to return`
 
