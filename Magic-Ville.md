@@ -1,0 +1,8 @@
+# Technical information
+File Location : $USER_HOME/.magicDeskCompanion/shoppers/Magic-Ville.conf
+
+# Configure the plugin
+PASS= XXX
+
+LOGIN= XXX
+
