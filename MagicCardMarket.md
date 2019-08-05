@@ -12,8 +12,9 @@ Click on "Create App"
 
 # Configure the plugins
 
-MAX=75
-IS_EXACT=true|false `Change it for exact search name in mkm`
+MAX=<integer> `max result to return`
+
+IS_EXACT=<true|false> `Change it for exact search name in mkm`
 
 APP_TOKEN=`Fill it with APP TOKEN field`
 
