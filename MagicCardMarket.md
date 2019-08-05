@@ -1,5 +1,9 @@
 configuration for the MagicCardMarket Pricer Plugin : 
 
+# Technical information
+File Location : $USER_HOME/.magicDeskCompanion/pricers/MagicCardMarket.conf
+
+
 # Create your app account
 Connect to www.cardmarket.com, and go to your profil
 
@@ -11,7 +15,6 @@ Click on "Create App"
 
 
 # Configure the plugin
-
 MAX=number `max result to return`
 
 IS_EXACT=_true|false_ `Change it for exact search name in mkm`
