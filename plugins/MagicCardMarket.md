@@ -14,8 +14,8 @@ Click on "Create App"
 ![](img/mkmaccount.png)
 
 
-# Configure the plugin
-MAX=number `max result to return`
+# Configure the Pricer plugin
+MAX=_number_ `max result to return`
 
 IS_EXACT=_true|false_ `Change it for exact search name in mkm`
 
@@ -35,10 +35,28 @@ COMMONCHECK=_true|false_ `if true, common cards will not be requested`
 
 AUTOMATIC_ADD_CARD_ALERT=_true|false_ `if true, if card is lower than alert threshold, article will be add in your shopping cart`
 
-LANGUAGE_ID=_1->11_ will return only cards of selected language (1 for English; 2 for French; 3 for German; 4 for Spanish; 5 for Italian; 6 for Simplified Chinese; 7 for Japanese; 8 for Portuguese; 9 for Russian; 10 for Korean; 11 for Traditional Chinese)
+LANGUAGE_ID=_1->11_ `will return only cards of selected language (1 for English; 2 for French; 3 for German; 4 for Spanish; 5 for Italian; 6 for Simplified Chinese; 7 for Japanese; 8 for Portuguese; 9 for Russian; 10 for Korean; 11 for Traditional Chinese)`
 
 FILTER_COUNTRY=_2 letters country code_ `filter with card location (in ex: FR for France)`
 
 WEBSITE=_https\://www.magiccardmarket.eu_  `website url, do not modify`
 
 LOAD_CERTIFICATE=_true|false_ `if true, the website certificate will be updated` 
+
+# Configure the Shopper plugin
+(need to configure pricer properties before)
+
+STATES=_bought|paid|sent|received|lost|cancelled_ `import orders from selected states`
+
+# Configure the Import/Export plugin
+(need to configure pricer properties before)
+
+QUALITY=GD
+
+LANGUAGES=1,2
+
+MAX_WANTLIST_SIZE=_150_ `Max wantlist size, do not modify`
+
+STOCK_USE=_true|false_ `export cards to stock instead of wantlist`
+
+DEFAULT_QTE=_number_ `default quantity for stock`
