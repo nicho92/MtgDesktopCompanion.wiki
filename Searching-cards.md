@@ -1,1 +1,1 @@
-![](img/searching-view.png)
+![](img/search-view.png)
