@@ -15,7 +15,7 @@ Click on "Create App"
 
 
 # Configure the Pricer plugin
-MAX=number `max result to return`
+MAX=_number_ `max result to return`
 
 IS_EXACT=_true|false_ `Change it for exact search name in mkm`
 
@@ -59,5 +59,5 @@ MAX_WANTLIST_SIZE=_150_ `Max wantlist size, do not modify`
 
 STOCK_USE=_true|false_ `export cards to stock instead of wantlist`
 
-DEFAULT_QTE=1 
+DEFAULT_QTE=_number_ `default quantity for stock`
 
