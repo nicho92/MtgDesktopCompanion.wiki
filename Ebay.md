@@ -20,9 +20,9 @@ COUNTRY= _EBAY-XX_ `fill XX with 2 letters country code. see http://developer.eb
 
 MAX=_number_ `Max result to return`
 
-KEYWORD= `don't fill it`	
+KEYWORD=`don't fill it`	
 
-FIXEDPRICE_ONLY= true|false `if true, will search fixed price only auctions. Otherwise, bids and fixed are request`
+FIXEDPRICE_ONLY= _true|false_ `if true, will search fixed price only auctions. Otherwise, bids and fixed are request`
 
 URL=_url_ ` do not modify it`
 
