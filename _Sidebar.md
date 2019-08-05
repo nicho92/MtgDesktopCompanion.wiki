@@ -2,7 +2,7 @@ Magic Desktop Companion
 ===============
 - [[Home]]
 
-**Cards **
+**Cards**
 * [[Searching cards]]
 * [[classical information about cards]]
 * [[prices and variation about cards]]
