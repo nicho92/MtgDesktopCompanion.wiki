@@ -27,7 +27,7 @@ Click on "Add Bot" button
 
 When done, click to reveal token for your BOT access Token or click Copy
 
-![](img/discordNewBot.png) 
+![](img/discordnewBot.png) 
 
 
 
