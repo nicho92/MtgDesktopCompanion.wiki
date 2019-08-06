@@ -3,6 +3,7 @@ File Location : $USER_HOME/.magicDeskCompanion/servers/Discord Bot.conf
 
 Invit the bot to a chan and ask {cards_name} or {card_name|edition_code} 
 
+![](img/discordSample.png)
 
 # Creating a bot app 
 Go to https://discordapp.com/developers/applications/ 
