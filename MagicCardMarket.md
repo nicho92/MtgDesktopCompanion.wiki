@@ -11,7 +11,7 @@ Click on API Setting tab :
 
 Click on "Create App"
 
-![](img/mkmaccount.png)
+![](./img/mkmaccount.png)
 
 
 # Configure the Pricer plugin
