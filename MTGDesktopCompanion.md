@@ -2,5 +2,6 @@
 File Location : $USER_HOME/.magicDeskCompanion/exports/MTGDesktopCompanion.conf
 
 # Configure the plugin
-VERSION= XXX
+
+Nothing to do ;)
 

@@ -2,7 +2,7 @@
 File Location : $USER_HOME/.magicDeskCompanion/shoppers/MagicBazar.conf
 
 # Configure the plugin
-PASS= XXX
+PASS= _email_ `your account email`
 
-LOGIN= XXX
+LOGIN= _string_ `your account password`
 

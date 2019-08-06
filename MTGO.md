@@ -2,5 +2,5 @@
 File Location : $USER_HOME/.magicDeskCompanion/exports/MTGO.conf
 
 # Configure the plugin
-VERSION= XXX
+Nothing to do ;)
 
