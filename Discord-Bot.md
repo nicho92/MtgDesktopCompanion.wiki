@@ -1,8 +1,10 @@
 # Technical information
 File Location : $USER_HOME/.magicDeskCompanion/servers/Discord Bot.conf
 
-# Creating a bot app 
+Invit the bot to a chan and ask {cards_name} or {card_name|edition_code} 
 
+
+# Creating a bot app 
 Go to https://discordapp.com/developers/applications/ 
 
 Click on "New Application" and give a name
