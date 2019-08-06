@@ -6,9 +6,13 @@ File Location : $USER_HOME/.magicDeskCompanion/pricers/ebay.conf
 
 
 # Create your app account
-connect to https://developer.ebay.com/ and authenticate with your ebay account
+connect to https://developer.ebay.com/
 
 Click on "Application Access Key"
+
+![](img/ebayaccesskey.png)
+
+Authenticate with your ebay account
 
 Click on "Request keyset" under "Production section"
 
