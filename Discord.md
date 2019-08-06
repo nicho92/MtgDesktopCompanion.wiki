@@ -33,7 +33,7 @@ When done, click to reveal token for your BOT access Token or click Copy
 
 # Configure the Notifier plugin
 
-CHANNELID= _string_ `Channel ID to push notification`
+CHANNELID= _number_ `Channel ID to push notification`
 
 TOKEN= _string_ `BOT access token notification`
 
