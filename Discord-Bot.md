@@ -1,20 +1,10 @@
 # Technical information
 File Location : $USER_HOME/.magicDeskCompanion/servers/Discord Bot.conf
 
-
-# Getting Channel ID 
-
-to get a Channel ID, go to your discord app, and choose the channel your want to push notification.
-
-Right click on it :
-
-![](img/discordChanId.png)
-
-and use last menu "Copy the ID"
+Invit the bot to a chan and ask {cards_name} or {card_name|edition_code} 
 
 
 # Creating a bot app 
-
 Go to https://discordapp.com/developers/applications/ 
 
 Click on "New Application" and give a name
