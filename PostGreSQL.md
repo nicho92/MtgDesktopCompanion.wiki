@@ -2,19 +2,17 @@
 File Location : $USER_HOME/.magicDeskCompanion/dao/PostGreSQL.conf
 
 # Configure the plugin
-PASS= XXX
 
-SERVERPORT= XXX
+LOGIN= _string_ `user's login for the database`
 
-DRIVER= XXX
+PASS= _string_ `user's password for the database`
 
-URL_PGDUMP= XXX
+SERVERPORT= _number_ `listening port for the database`
 
-LOGIN= XXX
+URL_PGDUMP= _directory_ `path to the phdump executable`
 
-DB_NAME= XXX
+DB_NAME= _string_ `Name of the databse`
 
-PARAMS= XXX
+PARAMS= _string_ `JDBC parameters`
 
-SERVERNAME= XXX
-
+SERVERNAME= _string_ `IP or server name`
