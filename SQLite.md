@@ -2,15 +2,19 @@
 File Location : $USER_HOME/.magicDeskCompanion/dao/SQLite.conf
 
 # Configure the plugin
-PASS= XXX
+LOGIN= _string_ `user's login for the database`
 
-SERVERPORT= XXX
+PASS= _string_ `user's password for the database`
 
-DB_NAME= XXX
+PARAMS= _string_ `JDBC parameters`
 
-LOGIN= XXX
+SERVERNAME= _file_ `path to the database file`
 
-PARAMS= XXX
 
-SERVERNAME= XXX
+
+
+
+
+
+
 
