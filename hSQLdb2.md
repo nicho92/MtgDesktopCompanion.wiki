@@ -2,17 +2,13 @@
 File Location : $USER_HOME/.magicDeskCompanion/dao/hSQLdb2.conf
 
 # Configure the plugin
-PASS= XXX
 
-SERVERPORT= XXX
+MODE= _file|mem_ ` mem has no storage, database will use memory, file will store it in path`
 
-MODE= XXX
+LOGIN= _string_ `user's login for the database`
 
-DB_NAME= XXX
+PASS= _string_ `user's password for the database`
 
-LOGIN= XXX
+PARAMS= _string_ `JDBC parameters`
 
-PARAMS= XXX
-
-SERVERNAME= XXX
-
+SERVERNAME= _file_ `path to the database file`
