@@ -2,19 +2,17 @@
 File Location : $USER_HOME/.magicDeskCompanion/dao/MariaDB.conf
 
 # Configure the plugin
-PASS= XXX
 
-SERVERPORT= XXX
+LOGIN= _string_ `user's login for the database`
 
-MYSQL_DUMP_PATH= XXX
+PASS= _string_ `user's password for the database`
 
-DRIVER= XXX
+SERVERPORT= _number_ `listening port for the database`
 
-LOGIN= XXX
+MYSQL_DUMP_PATH= _directory_ `path to the mysqldump executable`
 
-DB_NAME= XXX
+DB_NAME= _string_ `Name of the databse`
 
-PARAMS= XXX
+PARAMS= _string_ `JDBC parameters`
 
-SERVERNAME= XXX
-
+SERVERNAME= _string_ `IP or server name`
