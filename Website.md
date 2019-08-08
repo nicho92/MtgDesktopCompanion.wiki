@@ -13,4 +13,4 @@ Click "Connect" button.
 
 Select a format in the list of choices and click import Icon.
 
-> see Decks import module for mor information
+`see Decks Import module for more details`
