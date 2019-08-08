@@ -2,7 +2,7 @@
 File Location : $USER_HOME/.magicDeskCompanion/caches/File.conf
 
 # Configure the plugin
-DIRECTORY= XXX
+DIRECTORY= _directory_ directory where cards pictures are stored
 
-FORMAT= XXX
+FORMAT= _png|jpg|bmp_ format to store card
 
