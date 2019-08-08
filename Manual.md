@@ -10,6 +10,6 @@ Nothing to do, this plugin will launch the dialog  :
 
 you can past or type list of cards with this format : 
 
-X "cardName"  , where X is the quantity and card name.
+X \<cardName>  , where X is the quantity and card name.
 
 When you start to type cardName, if an indexer is defined, the apps will purpose card name. Your can click on it to finish your types. 
