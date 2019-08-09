@@ -22,11 +22,11 @@ Magic Desktop Companion
 * [[move your cards throught collections]] 
 
 **Dashboard**
-* [[Show variation in format]]
+* [[Personnalize your dashboard]]
 * [[Show variation by edition]]
 
 **Shopping**
-* [[search cards in auction website]]
+* [[Save your orders and sells]]
 
 **Builder**
 * [[create your own cards]]
@@ -38,21 +38,16 @@ Magic Desktop Companion
 * [[use MTGDesktop Companion from web services]]
 * [[use MTGDesktop Companion with command line telnet]]
 * [[be alerted for your bidded cards ]]
+* [[user discord bot service]]
+* [[get a regular price update for your collection]]
+
+**Tools**
+* [[generate a binder tag]]
+* [[use Chrome plugin]]
 
 **Administration**
 * [[Personnalize your application]]
-* [[Manage your cards provider]]
-* [[Manage your database ]]
-* [[Manage your pricers ]]
-* [[Manage your shopping website]]
-* [[Manage your cards provider]]
-* [[Manage your cards exporter]]
-* [[Manage your servers]]
-* [[Manage your pictures providers]]
-* [[Manage your Caches]]
-* [[Manage your cards importer]]
-* [[Manage your cards dashboards]]
-* [[Manage your rss website]]
+
 
 
 
