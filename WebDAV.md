@@ -1,3 +1,7 @@
+Provide a webdav access to your collections
+
+![](img/webdav.png)
+
 # Technical information
 File Location : $USER_HOME/.magicDeskCompanion/servers/WebDAV.conf
 
