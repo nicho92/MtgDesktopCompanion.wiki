@@ -1,6 +1,6 @@
 embedded responsive web-ui.
 
-![](img/webui1.png)
+![](img/webui2.png)
 
 
 # Technical information
