@@ -1,5 +1,6 @@
 Provide a json backend server.
 This plugin is needed for [Web UI Server](https://github.com/nicho92/MtgDesktopCompanion/wiki/Web-UI-Server)
+![](img/restServer.png)
 
 # Technical information
 File Location : $USER_HOME/.magicDeskCompanion/servers/Json Http Server.conf
