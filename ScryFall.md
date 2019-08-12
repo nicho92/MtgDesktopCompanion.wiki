@@ -1,3 +1,5 @@
+See more information at https://scryfall.com/
+
 # Technical information
 File Location : $USER_HOME/.magicDeskCompanion/pictures/ScryFall.conf
 
