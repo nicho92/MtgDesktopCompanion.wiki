@@ -10,9 +10,9 @@ AUTOSTART= _true|false_ : if true, the server will be launched when mtg companio
 
 SERVER-PORT= _number_ : listening port for the server
 
-Access-Control-Request-Method= XXX
+Access-Control-Request-Method= _GET|PUT|POST|DELETE|OPTIONS_ : allowed request methods, separated by ,
 
-Access-Control-Allow-Origin= XXX
+Access-Control-Allow-Origin= _list_ : allowed domains to request, separated by ,
 
 
 Access-Control-Allow-Headers= XXX
