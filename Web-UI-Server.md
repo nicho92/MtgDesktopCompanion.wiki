@@ -1,4 +1,4 @@
-embedded responsive web-ui manager.
+embedded responsive web-ui.
 
 ![](img/webui2.png)
 
