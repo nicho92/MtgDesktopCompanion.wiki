@@ -15,6 +15,6 @@ Access-Control-Request-Method= _GET|PUT|POST|DELETE|OPTIONS_ : allowed request m
 Access-Control-Allow-Origin= _list_ : allowed domains to request, separated by ,
 
 
-Access-Control-Allow-Headers= XXX
+Access-Control-Allow-Headers= allowed header attributes, separated by ,
 
 THREADS= _number_ : max number of threads
