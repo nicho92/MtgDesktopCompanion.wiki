@@ -1,3 +1,7 @@
+
+See more information at https://mtgjson.com/
+
+
 # Technical information
 Decks Sniffer File Location : $USER_HOME/.magicDeskCompanion/decksniffers/MTGJson4.conf
 
