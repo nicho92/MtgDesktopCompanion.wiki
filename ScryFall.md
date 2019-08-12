@@ -2,13 +2,7 @@
 File Location : $USER_HOME/.magicDeskCompanion/pictures/ScryFall.conf
 
 # Configure the plugin
-CERT_SERV= XXX
 
-SET_SIZE= XXX
+LOAD_CERTIFICATE= _true|false_ reload website certificate on load
 
-ICON_SET_SIZE= XXX
-
-PIC_SIZE= XXX
-
-LOAD_CERTIFICATE= XXX
-
+URL = _url_ scryfall api endpoint. Do not modify
