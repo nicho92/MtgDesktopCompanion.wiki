@@ -1,3 +1,5 @@
+Provide a json backend server.
+
 # Technical information
 File Location : $USER_HOME/.magicDeskCompanion/servers/Json Http Server.conf
 
