@@ -1,4 +1,5 @@
 Provider a server to play and chat with other players.
+
 ![](img/gameServer.png)
 
 # Technical information
