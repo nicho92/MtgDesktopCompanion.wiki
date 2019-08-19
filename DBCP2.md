@@ -70,14 +70,10 @@
 
 When allowed you can access the underlying connection using the following construct:
 
-`
-Connection conn = ds.getConnection(); 
-
+`Connection conn = ds.getConnection(); 
 Connection dconn = ((DelegatingConnection) conn).getInnermostDelegate();
-
 ... 
-
-conn.close() `
+conn.close()`
 
 ![](https://commons.apache.org/proper/commons-dbcp/images/icon_info_sml.gif) Default is false, it is a potential dangerous operation and misbehaving programs can do harmful things. (closing the underlying or continue using it when the guarded connection is already closed) Be careful and only use when you need direct access to driver specific extensions.
 
