@@ -92,13 +92,8 @@ conn.close()`
 | ------------- | ------------- | ------------- |
 |fastFailValidation|false|When this property is true, validation fails fast for connections that have thrown "fatal" SQLExceptions. Requests to validate disconnected connections fail immediately, with no call to the driver's isValid method or attempt to execute a validation query.
 The SQL_STATE codes considered to signal fatal errors are by default the following:
-<br>57P01 (ADMIN SHUTDOWN)
-<br>57P02 (CRASH SHUTDOWN)
-<br>57P03 (CANNOT CONNECT NOW)
-<br>01002 (SQL92 disconnect error)
-<br>JZ0C0 (Sybase disconnect error)
-<br>JZ0C1 (Sybase disconnect error)
-<br>Any SQL_STATE code that starts with "08"
+<br>57P01 (ADMIN SHUTDOWN)<br>57P02 (CRASH SHUTDOWN)<br>57P03 (CANNOT CONNECT NOW)<br>01002 (SQL92 disconnect error)
+<br>JZ0C0 (Sybase disconnect error)<br>JZ0C1 (Sybase disconnect error)<br>Any SQL_STATE code that starts with "08"
 To override this default set of disconnection codes, set the disconnectionSqlCodes property|
 |disconnectionSqlCodes|null|Comma-delimited list of SQL_STATE codes considered to signal fatal disconnection errors. Setting this property has no effect unless fastFailValidation is set to true|
 |jmxName| | Registers the DataSource as JMX MBean under specified name. The name has to conform to the JMX Object Name Syntax (see [javadoc](https://docs.oracle.com/javase/1.5.0/docs/api/javax/management/ObjectName.html))|
