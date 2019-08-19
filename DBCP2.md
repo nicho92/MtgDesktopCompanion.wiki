@@ -81,18 +81,17 @@ conn.close()`
 
 |Parameter| Default |Description|
 | ------------- | ------------- | ------------- |
-|removeAbandonedOnMaintenance removeAbandonedOnBorrow|false|Flags to remove abandoned connections if they exceed the removeAbandonedTimout. A connection is considered abandoned and eligible for removal if it has not been used for longer than removeAbandonedTimeout. Creating a Statement, PreparedStatement or CallableStatement or using one of these to execute a query (using one of the execute methods) resets the lastUsed property of the parent connection.
-Setting one or both of these to true can recover db connections from poorly written applications which fail to close connections. Setting removeAbandonedOnMaintenance to true removes abandoned connections on the maintenance cycle (when eviction ends). This property has no effect unless maintenance is enabled by setting timeBetweenEvictionRunsMillis to a positive value. If removeAbandonedOnBorrow is true, abandoned connections are removed each time a connection is borrowed from the pool, with the additional requirements that  getNumActive() > getMaxTotal() - 3 and getNumIdle() < 2 |
+|removeAbandonedOnMaintenance removeAbandonedOnBorrow|false|Flags to remove abandoned connections if they exceed the removeAbandonedTimout. A connection is considered abandoned and eligible for removal if it has not been used for longer than removeAbandonedTimeout. Creating a Statement, PreparedStatement or CallableStatement or using one of these to execute a query (using one of the execute methods) resets the lastUsed property of the parent connection. Setting one or both of these to true can recover db connections from poorly written applications which fail to close connections. Setting removeAbandonedOnMaintenance to true removes abandoned connections on the maintenance cycle (when eviction ends). This property has no effect unless maintenance is enabled by setting timeBetweenEvictionRunsMillis to a positive value. If removeAbandonedOnBorrow is true, abandoned connections are removed each time a connection is borrowed from the pool, with the additional requirements that  getNumActive() > getMaxTotal() - 3 and getNumIdle() < 2 |
 |removeAbandonedTimeout|300|Timeout in **seconds** before an abandoned connection can be removed|
-|logAbandoned|false|Flag to log stack traces for application code which abandoned a Statement or Connection.
-Logging of abandoned Statements and Connections adds overhead for every Connection open or new Statement because a stack trace has to be generated|
+|logAbandoned|false|Flag to log stack traces for application code which abandoned a Statement or Connection. Logging of abandoned Statements and Connections adds overhead for every Connection open or new Statement because a stack trace has to be generated|
 |abandonedUsageTracking|false|If true, the connection pool records a stack trace every time a method is called on a pooled connection and retains the most recent stack trace to aid debugging of abandoned connections. There is significant overhead added by setting this to true|
 
 ![](https://commons.apache.org/proper/commons-dbcp/images/icon_info_sml.gif) If you have enabled removeAbandonedOnMaintenance or removeAbandonedOnBorrow then it is possible that a connection is reclaimed by the pool because it is considered to be abandoned. This mechanism is triggered when (getNumIdle() < 2) and (getNumActive() > getMaxTotal() - 3) and removeAbandonedOnBorrow is true; or after eviction finishes and removeAbandonedOnMaintenance is true. For example, maxTotal=20 and 18 active connections and 1 idle connection would trigger removeAbandonedOnBorrow, but only the active connections that aren't used for more then "removeAbandonedTimeout" seconds are removed (default 300 sec). Traversing a resultset doesn't count as being used. Creating a Statement, PreparedStatement or CallableStatement or using one of these to execute a query (using one of the execute methods) resets the lastUsed property of the parent connection.
 
-Parameter Default DescriptionfastFailValidation false When this property is true, validation fails fast for connections that have thrown "fatal" SQLExceptions. Requests to validate disconnected connections fail immediately, with no call to the driver's isValid method or attempt to execute a validation query.
+|Parameter| Default |Description|
+| ------------- | ------------- | ------------- |
+|fastFailValidation|false|When this property is true, validation fails fast for connections that have thrown "fatal" SQLExceptions. Requests to validate disconnected connections fail immediately, with no call to the driver's isValid method or attempt to execute a validation query.
 The SQL_STATE codes considered to signal fatal errors are by default the following:
-
 * 57P01 (ADMIN SHUTDOWN)
 * 57P02 (CRASH SHUTDOWN)
 * 57P03 (CANNOT CONNECT NOW)
@@ -100,6 +99,9 @@ The SQL_STATE codes considered to signal fatal errors are by default the followi
 * JZ0C0 (Sybase disconnect error)
 * JZ0C1 (Sybase disconnect error)
 * Any SQL_STATE code that starts with "08"
-To override this default set of disconnection codes, set the disconnectionSqlCodes property. disconnectionSqlCodes null Comma-delimited list of SQL_STATE codes considered to signal fatal disconnection errors. Setting this property has no effect unless fastFailValidation is set to true. jmxName  Registers the DataSource as JMX MBean under specified name. The name has to conform to the JMX Object Name Syntax (see [javadoc](https://docs.oracle.com/javase/1.5.0/docs/api/javax/management/ObjectName.html)).
+To override this default set of disconnection codes, set the disconnectionSqlCodes property|
+|disconnectionSqlCodes|null|Comma-delimited list of SQL_STATE codes considered to signal fatal disconnection errors. Setting this property has no effect unless fastFailValidation is set to true|
+|jmxName| | Registers the DataSource as JMX MBean under specified name. The name has to conform to the JMX Object Name Syntax (see [javadoc](https://docs.oracle.com/javase/1.5.0/docs/api/javax/management/ObjectName.html))|
+
 
 Copyright © 2001-2019 [The Apache Software Foundation](https://www.apache.org/). All Rights Reserved.
