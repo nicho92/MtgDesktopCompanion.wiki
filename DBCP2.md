@@ -80,9 +80,7 @@ Connection conn = ds.getConnection(); Connection dconn = ((DelegatingConnection)
 |Parameter| Default |Description|
 | ------------- | ------------- | ------------- |
 |removeAbandonedOnMaintenance removeAbandonedOnBorrow|false|Flags to remove abandoned connections if they exceed the removeAbandonedTimout. A connection is considered abandoned and eligible for removal if it has not been used for longer than removeAbandonedTimeout. Creating a Statement, PreparedStatement or CallableStatement or using one of these to execute a query (using one of the execute methods) resets the lastUsed property of the parent connection.
-Setting one or both of these to true can recover db connections from poorly written applications which fail to close connections. Setting removeAbandonedOnMaintenance to true removes abandoned connections on the maintenance cycle (when eviction ends). This property has no effect unless maintenance is enabled by setting timeBetweenEvictionRunsMillis to a positive value. If removeAbandonedOnBorrow is true, abandoned connections are removed each time a connection is borrowed from the pool, with the additional requirements that 
-* getNumActive() > getMaxTotal() - 3; and
-* getNumIdle() < 2 |
+Setting one or both of these to true can recover db connections from poorly written applications which fail to close connections. Setting removeAbandonedOnMaintenance to true removes abandoned connections on the maintenance cycle (when eviction ends). This property has no effect unless maintenance is enabled by setting timeBetweenEvictionRunsMillis to a positive value. If removeAbandonedOnBorrow is true, abandoned connections are removed each time a connection is borrowed from the pool, with the additional requirements that  getNumActive() > getMaxTotal() - 3 and getNumIdle() < 2 |
 |removeAbandonedTimeout|300|Timeout in **seconds** before an abandoned connection can be removed|
 |logAbandoned|false|Flag to log stack traces for application code which abandoned a Statement or Connection.
 Logging of abandoned Statements and Connections adds overhead for every Connection open or new Statement because a stack trace has to be generated|
