@@ -10,7 +10,7 @@ Cards Provider File Location : $USER_HOME/.magicDeskCompanion/cardsProviders/MTG
 # Configure the cards provider plugin
 LRU_CACHE = _number_ : internal cache system limit size
 
-FORCE_RELOAD = _true|false_ : Reload website certificate on load.
+FORCE_RELOAD = _true|false_ : Reload website data on load.
 
 
 # Configure the deck sniffer plugin
