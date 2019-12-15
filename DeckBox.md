@@ -1,5 +1,6 @@
 # Technical information
 File Location : $USER_HOME/.magicDeskCompanion/exports/DeckBox.conf
+
 Using pattern : `(\d+),(\d+),((?=")".*?"|.*?),(.*?),(\d+)?,(.*?),(.*?),(foil)?,(signed)?,(proof)?,(altered)?,(misprint)?,(promo)?,(textless)?,(\d+(\.\d{1,2})?)`
 
 # Configure the plugin
