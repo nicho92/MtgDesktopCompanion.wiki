@@ -7,155 +7,155 @@ SEPARATOR= ;
 
 **Allowed extra properties:  **
 
-colorIdentity
+* colorIdentity
 
-mtgstocksId
+* mtgstocksId
 
-foreignNames
+* foreignNames
 
-rulings
+* rulings
 
-basicLand
+* basicLand
 
-subtypes
+* subtypes
 
-artifact
+* artifact
 
-number
+* number
 
-tranformable
+* tranformable
 
-id
+* id
 
-text
+* text
 
-toughness
+* toughness
 
-supertypes
+* supertypes
 
-imageName
+* imageName
 
-ritual
+* ritual
 
-gathererCode
+* gathererCode
 
-loyalty
+* loyalty
 
-legalities
+* legalities
 
-watermarks
+* watermarks
 
-flavor
+* flavor
 
-frameVersion
+* frameVersion
 
-reserved
+* reserved
 
-cmc
+* cmc
 
-mkmId
+* mkmId
 
-name
+* name
 
-tcgPlayerId
+* tcgPlayerId
 
-edhrecRank
+* edhrecRank
 
-creature
+* creature
 
-currentSet
+* currentSet
 
-fullType
+* fullType
 
-rarity
+* rarity
 
-planeswalker
+* planeswalker
 
-originalType
+* originalType
 
-artist
+* artist
 
-rotatedCard
+* rotatedCard
 
-colors
+* colors
 
-instant
+* instant
 
-flippable
+* flippable
 
-variations
+* variations
 
-land
+* land
 
-power
+* power
 
-legenday
+* legenday
 
-types
+* types
 
-cost
+* cost
 
-url
+* url
 
-layout
+* layout
 
-originalText
+* originalText
 
-editions
+* editions
 
-enchantment
+* enchantment
 
-permanent
+* permanent
 
-rotatedCardName
+* rotatedCardName
 
-editions[0].multiverseid
+* editions[0].multiverseid
 
-editions[0].border
+* editions[0].border
 
-editions[0].keyRuneCode
+* editions[0].keyRuneCode
 
-editions[0].set
+* editions[0].set
 
-editions[0].artist
+* editions[0].artist
 
-editions[0].releaseDate
+* editions[0].releaseDate
 
-editions[0].cardCount
+* editions[0].cardCount
 
-editions[0].gathererCode
+* editions[0].gathererCode
 
-editions[0].onlineOnly
+* editions[0].onlineOnly
 
-editions[0].tcgplayerGroupId
+* editions[0].tcgplayerGroupId
 
-editions[0].type
+* editions[0].type
 
-editions[0].booster
+* editions[0].booster
 
-editions[0].url
+* editions[0].url
 
-editions[0].flavor
+* editions[0].flavor
 
-editions[0].layout
+* editions[0].layout
 
-editions[0].number
+* editions[0].number
 
-editions[0].translations
+* editions[0].translations
 
-editions[0].foilOnly
+* editions[0].foilOnly
 
-editions[0].cardCountOfficial
+* editions[0].cardCountOfficial
 
-editions[0].mkmid
+* editions[0].mkmid
 
-editions[0].mkmName
+* editions[0].mkmName
 
-editions[0].block
+* editions[0].block
 
-editions[0].id
+* editions[0].id
 
-editions[0].rarity
+* editions[0].rarity
 
 
 # Import / export format for stock 
