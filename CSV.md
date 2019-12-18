@@ -8,21 +8,13 @@ SEPARATOR= ;
 **Allowed extra properties:  **
 
 * colorIdentity
-
 * mtgstocksId
-
 * foreignNames
-
 * rulings
-
 * basicLand
-
 * subtypes
-
 * artifact
-
 * number
-
 * tranformable
 
 * id
