@@ -7,7 +7,7 @@ SEPARATOR= ;
 
 > colorIdentity
 
-mtgstocksId
+> mtgstocksId
 
 foreignNames
 
