@@ -4,7 +4,9 @@ File Location : $USER_HOME/.magicDeskCompanion/exports/CSV.conf
 # Configure the plugin
 extraProperties=<String>   extra informations for export.
 SEPARATOR= ; 
-`
+
+**Allowed extra properties:  **
+
 colorIdentity
 
 mtgstocksId
@@ -154,7 +156,7 @@ editions[0].block
 editions[0].id
 
 editions[0].rarity
-`
+
 
 # Import / export format for stock 
 Card Name;Edition;Language;Qte;Condition;Foil;Altered;Signed;Collection;Price;Comment
