@@ -4,8 +4,8 @@ File Location : $USER_HOME/.magicDeskCompanion/exports/CSV.conf
 # Configure the plugin
 extraProperties=<String>   extra informations for export.
 SEPARATOR= ; 
-> 
-colorIdentity
+
+> colorIdentity
 mtgstocksId
 foreignNames
 rulings
