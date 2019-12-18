@@ -2,10 +2,10 @@
 File Location : $USER_HOME/.magicDeskCompanion/exports/CSV.conf
 
 # Configure the plugin
-extraProperties=<String>   extra informations for export.
+extraProperties=<String> extra informations for export.
 SEPARATOR= ; 
 
-**Allowed extra properties:  **
+**Allowed extra properties:**
 
 * colorIdentity
 * mtgstocksId
