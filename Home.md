@@ -1,3 +1,3 @@
-Welcome to the MtgDesktopCompanion wiki!
+Welcome to the MtgDesktopCompanion manual!
 
 Magic the gathering cards manager 
