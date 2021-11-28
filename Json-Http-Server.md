@@ -12,6 +12,8 @@ ENABLE_GZIP= _true|false_ : if true, response will have Content-Encoding=gzip.
 
 AUTOSTART= _true|false_ : if true, the server will be launched when mtg companion start.
 
+CACHE_TIMEOUT= integer : number of minute after last object reading before expiration
+
 SERVER-PORT= _number_ : listening port for the server
 
 Access-Control-Request-Method= _GET|PUT|POST|DELETE|OPTIONS_ : allowed request methods, separated by ,
