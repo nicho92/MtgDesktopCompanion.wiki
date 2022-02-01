@@ -70,6 +70,6 @@ Contains various logs for information and troubleshooting.
 
 ## Active Servers
 
-This tab contains a list of servers and their status. You can start and stop servers from this screen by pressing the button next to it. Error information will show in the box next to the server. If the server is greyed out you will need to activate the module for the server in the Configuration -> Modules tab.
+This tab contains a list of servers and their status. You can start and stop servers from this screen by pressing the button next to it. Error information will show in the box next to the server. If the server is greyed out you will need to activate the module for the server in the Plugins -> Servers tab.
 
 Check the [[Servers]] page for more information on server.
