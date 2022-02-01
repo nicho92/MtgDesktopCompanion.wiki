@@ -46,7 +46,7 @@ Magic Desktop Companion
 * [[use Chrome plugin]]
 
 **Administration**
-* [[Personnalize your application]]
+* [[Configuring your application]]
 
 
 
