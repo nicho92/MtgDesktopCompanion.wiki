@@ -1,0 +1,75 @@
+The settings for MTG Companion can be changed by accessing the Configuration menu on the sidebar.
+There are three different tabs for configuring various setting in the application.
+
+
+## Plugins
+Plugins are used to add and control functionality for many parts of MTG Companion. The various plugins can be enabled, disabled and configured in this tab.
+
+Check the [[Plugins]] page for information on each type of plugin.
+
+
+## Configuration
+The Configuration Tab holds various global settings for the application
+
+### Configuration
+* Main Collection: Sets the default collection to be used when importing items to Stock.
+* Default land import: Sets the default lands to be used when importing decks.
+* Don't show alert with price < than: Set the price threshold for alerts.
+* Clean Cache: Allows you to clean the image cache. Select the appropriate checkboxes and click the Clean button to delete the appropriate cache. Depending on the selections this could take some time.
+* Atomatique stock update: _**Need clarification on functionality**_
+* Default Stock button: Set what the default values will be for newly imported stock items such as quantity, condition, and language.
+* Create config backup file: Allows you to export or import a copy to the MTG Companion config file.
+* Update to Pre-Release: Allows MTG Companion to update to new pre-release builds. **_Verify_**
+
+### GUI
+* GUI Language: Sets the language for the MTG Companion GUI.
+* Language: **_Verify Functionality_**
+* Look: Change the skin for MTG Companion.
+* Thumbnail Dimension: Change the default size of the card thumbnails.
+* Show Object panel (for dev): Enables the object tab in Search, Stock and Collections. Allows viewing the data structures of cards for development.
+* Show Tooltip: Enables the "Tip of the Day" message on startup.
+* Tab's Position: Sets the location of the main navigation tabs.
+* Font: Change the font type and size for the interface.
+* Enable Autocompletion: Enables autocomplete in search. Requires and Index plugin.
+* Disable Chrome rendering: _**Verify Function**_
+* Keys configuration: Allows configuration of hotkeys for various plugins and screens.
+
+### Modules
+Enables or disable various modules for the application. These modules show up in the main navigation tabs.
+
+
+### Accounts
+Add accounts for various connections into MTG Companion
+
+_Will add more_
+
+### Databases
+* Backup dao to file: Backs up the database to a file.
+* Duplicate to: Copy your current database to the selected database type.
+* Location: The file path to your current database
+* Size: The current size of your database file
+* Indexation: date of last index. You can use the Reindexation button to reindex your database.
+
+### Site
+need info
+
+
+### Game
+* Name: Set the player name for the game module
+* Avatar: Set the avatar image for the game module
+
+### Currency
+* Enabled: Enables the CurrencyLayer API for currency conversions.
+* Currency: Set your preferred currency.
+* CurrencyLayer API Code: Your CurrencyLayer API Key. You will need to sign up for an API key at https://currencylayer.com
+* Update Currency: Shows the last date your currency info was updated from CurrencyLayer. The Update Currency button will update the currency information. There is a limit to the number of API pulls you can do from CurrencyLayer.
+
+### Logs
+Contains various logs for information and troubleshooting.
+
+
+## Active Servers
+
+This tab contains a list of servers and their status. You can start and stop servers from this screen by pressing the button next to it. Error information will show in the box next to the server. If the server is greyed out you will need to activate the module for the server in the Configuration -> Modules tab.
+
+Check the [[Servers]] page for more information on server.
