@@ -51,7 +51,8 @@ _Will add more_
 * Indexation: date of last index. You can use the Reindexation button to reindex your database.
 
 ### Site
-need info
+* Backup dao to file: Backs up the database to a file.
+
 
 
 ### Game
@@ -65,7 +66,8 @@ need info
 * Update Currency: Shows the last date your currency info was updated from CurrencyLayer. The Update Currency button will update the currency information. There is a limit to the number of API pulls you can do from CurrencyLayer.
 
 ### Logs
-Contains various logs for information and troubleshooting.
+* Directory : Default directory for collection static export.
+* Web_Server_ui : Export the HTML/JS/CSS package of embedded Web server to a deployable package (in ex if you have an external hosting service)
 
 
 ## Active Servers
