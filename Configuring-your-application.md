@@ -16,14 +16,14 @@ The Configuration Tab holds various global settings for the application
 * Default land import: Sets the default lands to be used when importing decks.
 * Don't show alert with price < than: Set the price threshold for alerts.
 * Clean Cache: Allows you to clean the image cache. Select the appropriate checkboxes and click the Clean button to delete the appropriate cache. Depending on the selections this could take some time.
-* Atomatique stock update: _**Need clarification on functionality**_
+* Atomatique stock update: Automatic Add/Remove card in stock when you modify items in your collection's tab
 * Default Stock button: Set what the default values will be for newly imported stock items such as quantity, condition, and language.
 * Create config backup file: Allows you to export or import a copy to the MTG Companion config file.
-* Update to Pre-Release: Allows MTG Companion to update to new pre-release builds. **_Verify_**
+* Update to Pre-Release: Allows MTG Companion to notify you if a new pre-release builds exist. Otherwise, only notification for stable release.
 
 ### GUI
 * GUI Language: Sets the language for the MTG Companion GUI.
-* Language: **_Verify Functionality_**
+* Language: Sets the preferred card's language
 * Look: Change the skin for MTG Companion.
 * Thumbnail Dimension: Change the default size of the card thumbnails.
 * Show Object panel (for dev): Enables the object tab in Search, Stock and Collections. Allows viewing the data structures of cards for development.
@@ -31,7 +31,7 @@ The Configuration Tab holds various global settings for the application
 * Tab's Position: Sets the location of the main navigation tabs.
 * Font: Change the font type and size for the interface.
 * Enable Autocompletion: Enables autocomplete in search. Requires and Index plugin.
-* Disable Chrome rendering: _**Verify Function**_
+* Disable Chrome rendering : Disable the native Chrome for HTML Rendering of MTGCompanion
 * Keys configuration: Allows configuration of hotkeys for various plugins and screens.
 
 ### Modules
