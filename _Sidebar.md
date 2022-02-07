@@ -28,6 +28,10 @@ Magic Desktop Companion
 **Shopping**
 * [[Save your orders and sells]]
 
+**Shops**
+* [[Manage a online web shop]]
+* [[Synchronize products between online website]]
+
 **Builder**
 * [[create your own cards]]
 
