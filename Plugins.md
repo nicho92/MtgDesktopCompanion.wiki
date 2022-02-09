@@ -58,3 +58,66 @@ Database plugins select the database that will hold the information you enter in
 * [[hSQLdb2]]
 
 
+### Shoppers
+
+
+* [[CardTrader]]
+* [[Magic-ville]]
+* [[MagicBazar]]
+* [[MagicCardMarket]]
+* [[MagicCorporation]]
+* [[Philibert]]
+* [[WooCommerce]]
+
+
+### Cards Import/Export
+Import/Export plugins give the ability to add cards from various sites and files and export your collection to various formats.
+
+* [[Apprentice]]
+* [[Archidekt]]
+* [[CSV]]
+* [[Card Kingdom]]
+* Card Kingdom CSV
+* [[Card Castle]]
+* [[Card Trader]]
+* Card Trader Wantlist
+* [[Clipboard]]
+* [[Cockatrice]]
+* [[DCI Deck Sheet]]
+* [[DeckBox]]
+* [[DeckedBuilder]]
+* [[DelverLens]]
+* [[EchoMTG]]
+* [[Forge]]
+* [[Image]]
+* [[Json]]
+* [[LigaMagic]]
+* [[MKM]] CSV File
+* MKM File
+* [[MTGArena]]
+* [[MTGArena]] Collection
+* [[MTGDesktopCompanion]] - Deprecated
+* [[MTGO]]
+* [[MTGStand]]
+* [[MTGStocks]]
+* [[Magarena]]
+* [[MagicCardMarket]]
+* [[MagicWorkStation]] - Deprecated
+* [[Manual]]
+* [[OCTGN]]
+* [[PDF]]
+* [[Personal Export]]
+* [[Price Catalog]]
+* [[TCGPlayer]]
+* [[Webcam]]
+* [[Website]]
+* [[WooCommerce]]
+* [[XML]]
+* [[XMage]]
+
+
+
+
+
+
+
