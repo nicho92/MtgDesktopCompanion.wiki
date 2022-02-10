@@ -2,7 +2,7 @@
 File Location : $USER_HOME/.magicDeskCompanion/pictures/Personal Set Pictures.conf
 
 # Configure the plugin
-PICS_DIR= XXX
+PICS_DIR= XXX (Defaults to $USER_HOME/.magicDeskCompanion/data/privateSets/pics)
 
-FORMAT= XXX
+FORMAT= _png_
 
