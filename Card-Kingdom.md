@@ -17,8 +17,8 @@ Card Kingdom File Location : $USER_HOME/.magicDeskCompanion/export/Card Kingdom 
 
 ## Configure the plugin
 
-REGEX = XXX
-SEPERATOR= , (Default is ,)
+REGEX = XXX  
+SEPERATOR= , (Default is ,)  
 
 
 
