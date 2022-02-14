@@ -17,7 +17,7 @@ Pictures plugins get card images. Only one can be active at a time.
 
 * [[Deck Master]]
 * [[Gatherer]]
-* [[MagiDex]]
+* [[MagiDex]] - Depricated
 * [[MythicSpoiler]]
 * [[Personal Set Pictures]]
 * [[ScryFall]]
@@ -33,7 +33,7 @@ Pricer plugins pull pricing data for cards from various sources. Multiple can be
 * [[Ebay]]
 * [[MTGPrice]]
 * [[MTGStand]]
-* [[Magic Traders]]
+* [[Magic Traders]] - Depricated
 * [[Magic-ville]]
 * [[MagicBazar]]
 * [[MagicCardMarket]]
