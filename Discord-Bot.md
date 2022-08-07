@@ -21,6 +21,13 @@ When done, click to reveal token for your BOT access Token or click Copy
 ![](img/discordnewBot.png) 
 
 
+# Required Permissions
+The bot requests the following permissions when you add it. Removing any of these permissions later may hinder the bot’s operation:
+
+Read Messages: The bot must be able to listen to text channels
+Send Messages: The bot needs to be able to post messages
+Embed Links: The bot will often embeds links for the card answers it provides
+
 # Configure the server plugin
 
 THUMBNAIL_IMAGE= _THUMBNAIL|IMAGE_ `Will show a thumbnail or full pics on discord chan when looking for image`
