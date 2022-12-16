@@ -1,7 +1,7 @@
 Magic Desktop Companion
 ===============
 - [[Home]]
-
+- [[Frequently Asked Questions]]
 **Cards**
 * [[Searching cards]]
 * [[classical information about cards]]
