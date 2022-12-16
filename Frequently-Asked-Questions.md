@@ -1,5 +1,9 @@
 ## Frequently Asked Questions
 
+
+* [How Do I launch the application?](#how-do-i-launch-the-application)
+* [I get a "Could not create Java virtual machine" error when launching.](#i-get-a-could-not-create-java-virtual-machine-error-when-launching)
+
 * ### How Do I launch the application?
 
 After building the source or extracting a release archive you will need to go to the /bin folder and run the "mtg-desktop-companion.bat" script (for Windows) or the "mtg-desktop-companion.sh" script (Linux/Unix).
