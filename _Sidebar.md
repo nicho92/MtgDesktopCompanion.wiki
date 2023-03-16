@@ -26,10 +26,8 @@ Magic Desktop Companion
 * [[Personnalize your dashboard]]
 * [[Show variation by edition]]
 
-**Shopping**
-* [[Save your orders and sells]]
-
 **Shops**
+* [[Save your orders and sells]]
 * [[Manage a online web shop]]
 * [[Synchronize products between online website]]
 
