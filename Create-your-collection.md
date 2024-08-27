@@ -9,3 +9,4 @@ To create a collection, simply go to the “Collections” module and click on t
 The application creates the "Library" collection by default which allows you to calculate the percentage of progress of the collection by sets.
 
 The default collection can be changed in the administration module / Configuration / Main Collection
+![image](https://github.com/user-attachments/assets/56879e17-b890-402e-a36b-077a81995704)
