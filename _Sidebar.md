@@ -18,9 +18,12 @@ Magic Desktop Companion
 
 **Collection**
 * [[Create your collection]]
+* [[import single cards]]
+* [[import a set ( single cards) ]]
 * [[move your cards throught collections]] 
 
 **Stock**
+* [[define default stock item]]
 * [[add card]]
 * [[import cards]]
 * [[export cards]]
