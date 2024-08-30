@@ -13,7 +13,13 @@ Collection module can help you to add one version of card to your stock.
 
 ![image](https://github.com/user-attachments/assets/554e35f9-087f-4fc0-9603-304df517b117) add cards by number / name by sets.
 
+type each number separated by space in the text box and press "import".
 
+![image](https://github.com/user-attachments/assets/a7075165-5e66-4264-818d-e28194a31a79)
+
+If you wan't to import multiple set, check the "import another serie". You will be able to import a new serie after this one.
+
+"Inverse" button will fill number with other card number from the sets
 
 
 
