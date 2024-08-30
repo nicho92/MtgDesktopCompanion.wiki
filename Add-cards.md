@@ -5,6 +5,8 @@ All item are stored in the stock database. You can [[define default stock item]]
 Any card detail have button : 
 ![image](https://github.com/user-attachments/assets/68e00c77-7273-4d6c-b80f-6a7208cbd7ff). 
 
+**In the stock Module**
+go to the [[import cards]] section
 
 **In the collection module**
 Collection module can help you to add one version of card to your stock.
@@ -36,6 +38,3 @@ when you select a card, click on the "stock" tab. Just press ![image](https://gi
 
 
 
-**In the stock Module**
-
-go to the [[import cards]] section
