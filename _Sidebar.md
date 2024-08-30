@@ -24,7 +24,7 @@ Magic Desktop Companion
 
 **Stock**
 * [[define default stock item]]
-* [[add card]]
+* [[add cards]]
 * [[import cards]]
 * [[export cards]]
 
