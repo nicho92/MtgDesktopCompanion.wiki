@@ -37,3 +37,5 @@ when you select a card, click on the "stock" tab. Just press ![image](https://gi
 
 
 **In the stock Module**
+
+go to the [[import cards]] section
