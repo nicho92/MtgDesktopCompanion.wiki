@@ -10,6 +10,7 @@ Any card detail have button :
 Collection module can help you to add one version of card to your stock.
 
 ![image](https://github.com/user-attachments/assets/92abb8c7-0775-4d1a-baaf-0b8e85b41ff6) add full set (and token) to selected collection
+
 ![image](https://github.com/user-attachments/assets/554e35f9-087f-4fc0-9603-304df517b117) add cards by number / name by sets.
 
 
