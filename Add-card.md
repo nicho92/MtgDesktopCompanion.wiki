@@ -22,5 +22,9 @@ If you wan't to import multiple set, check the "import another serie". You will 
 "Inverse" button will fill number with other card number from the sets
 
 
+![image](https://github.com/user-attachments/assets/f38706a2-2f14-44a2-983b-b8374a23fdd2)
+You can also select cards from the selected sets, and import it in the selected collection
+
+
 
 **In the stock Module**
