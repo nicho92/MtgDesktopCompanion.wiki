@@ -17,7 +17,7 @@ The Configuration Tab holds various global settings for the application
 * Don't show alert with price < than: Set the price threshold for alerts.
 * Clean Cache: Allows you to clean the image cache. Select the appropriate checkboxes and click the Clean button to delete the appropriate cache. Depending on the selections this could take some time.
 * Atomatique stock update: Automatic Add/Remove card in stock when you modify items in your collection's tab
-* Default Stock button: Set what the default values will be for newly imported stock items such as quantity, condition, and language.
+* Default Stock button: Set what the default values will be for newly imported stock items such as quantity, condition, and language. see [[define default stock item]]
 * Create config backup file: Allows you to export or import a copy to the MTG Companion config file.
 * Update to Pre-Release: Allows MTG Companion to notify you if a new pre-release builds exist. Otherwise, only notification for stable release.
 
