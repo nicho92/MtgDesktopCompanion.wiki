@@ -9,6 +9,8 @@ with right click on collections or set :
 
 ![image](https://github.com/user-attachments/assets/1d0e6a98-6bd6-4ba4-8d6d-9620f891625e)  view the selected the sets or collection in [[Searching cards]] panel
 
+# Mass Movement
+![image](https://github.com/user-attachments/assets/fdecc67e-2293-4a2d-896a-c9e9f990c48a) manage masse move between collections (launch could be long if collection is huge).
 
 
 
