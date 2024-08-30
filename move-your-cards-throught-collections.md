@@ -18,4 +18,13 @@ with right click on collections or set :
 ![image](https://github.com/user-attachments/assets/d9395136-7860-452e-a257-adc075aad0fd) alows you to add missing cards in selected Collection/Set.
 For exemple if you have cards #1 and #4 in selection, you will add #2 and #3. It could be interesting , if you manage a "Needed" collection.
 
+# inter collection cleaning
+![image](https://github.com/user-attachments/assets/d0cc4c6f-c2fa-48e7-99db-4e54f596f27d) alows you to remove in current collection/set, the cards already present in another collection.
+
+# Sets move
+![image](https://github.com/user-attachments/assets/abbf5eb2-1d0d-4965-a191-ada74533ae70) move all cards present in selected sets to another collection
+
+
+
+
 
