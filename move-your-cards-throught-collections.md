@@ -7,7 +7,7 @@ with right click on collections or set :
 
 # Open
 
-![image](https://github.com/user-attachments/assets/1d0e6a98-6bd6-4ba4-8d6d-9620f891625e)  view the selected the sets or collection in search panel
+![image](https://github.com/user-attachments/assets/1d0e6a98-6bd6-4ba4-8d6d-9620f891625e)  view the selected the sets or collection in [[Searching cards]] panel
 
 
 
