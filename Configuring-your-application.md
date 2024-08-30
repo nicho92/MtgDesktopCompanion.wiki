@@ -13,7 +13,6 @@ The Configuration Tab holds various global settings for the application
 
 ### Configuration
 * Main Collection: Sets the default collection to be used when importing items to Stock.
-* Default land import: Sets the default lands to be used when importing decks.
 * Don't show alert with price < than: Set the price threshold for alerts.
 * Clean Cache: Allows you to clean the image cache. Select the appropriate checkboxes and click the Clean button to delete the appropriate cache. Depending on the selections this could take some time.
 * Atomatique stock update: Automatic Add/Remove card in stock when you modify items in your collection's tab
