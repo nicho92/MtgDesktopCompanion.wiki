@@ -14,6 +14,8 @@ with right click on collections or set :
 
 ![image](https://github.com/user-attachments/assets/95f227e3-bac0-4ccc-b8ab-1a01853d6e0c)
 
-
+# Missing cards
+![image](https://github.com/user-attachments/assets/d9395136-7860-452e-a257-adc075aad0fd) alows you to add missing cards in selected Collection/Set.
+For exemple if you have cards #1 and #4 in selection, you will add #2 and #3. 
 
 
