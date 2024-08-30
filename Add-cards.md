@@ -28,7 +28,9 @@ You can also select cards from the choosen set, and import it in the selected co
 
 
 # If you want to add specific card with specific stock attributs :
-when you select a card, click on the "stock" tab. Just press ![image](https://github.com/user-attachments/assets/92abb8c7-0775-4d1a-baaf-0b8e85b41ff6) button to add an entry. Then you can change values
+when you select a card, click on the "stock" tab. Just press ![image](https://github.com/user-attachments/assets/a910da95-5697-4058-9e89-ba96affe55a7) button to add an entry. Then you can change stock's attributs. Then press 
+![image](https://github.com/user-attachments/assets/cb1cef4a-9984-4d17-ba4c-b3cffd1d526f)
+
 
 ![image](https://github.com/user-attachments/assets/3067fe6f-31ca-497f-91b8-ffe9432fbdb6)
 
