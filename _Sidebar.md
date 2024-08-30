@@ -43,9 +43,9 @@ Magic Desktop Companion
 
 **Servers**
 * [[use MTGDesktop Companion from web services]]
-* [[use MTGDesktop Companion with command line telnet]]
 * [[be alerted for your bidded cards ]]
 * [[user discord bot service]]
+* [[chat and share your stock and deck with other users]]
 * [[get a regular price update for your collection]]
 
 **Tools**
