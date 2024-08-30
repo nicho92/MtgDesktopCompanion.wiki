@@ -25,7 +25,7 @@ type each number separated by space in the text box and press "import".
 
 
 ![image](https://github.com/user-attachments/assets/f38706a2-2f14-44a2-983b-b8374a23fdd2)
-You can also select cards from the selected sets, and import it in the selected collection
+You can also select cards from the choosen set, and import it in the selected collection
 
 
 
