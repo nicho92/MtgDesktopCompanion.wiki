@@ -1,3 +1,15 @@
 Collection Tree allow you to have mass manage tool between your collections.
 
+with right click on collections or set : 
+
 ![image](https://github.com/user-attachments/assets/c6f2f421-200f-434c-ba95-3b59da265a01)
+
+
+# Open
+
+![image](https://github.com/user-attachments/assets/1d0e6a98-6bd6-4ba4-8d6d-9620f891625e)  view the selected the sets or collection in search panel
+
+
+
+
+
