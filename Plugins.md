@@ -101,7 +101,7 @@ Import/Export plugins give the ability to add cards from various sites and files
 * [[MTGStand]]
 * [[MTGStocks]]
 * [[Magarena]]
-* [[MagicCardMarket]]
+* [[[MagicCardMarket]]](https://github.com/nicho92/MtgDesktopCompanion/wiki/MagicCardMarket#configure-the-importexport-plugin)
 * [[MagicWorkStation]] - Deprecated
 * [[Manual]]
 * [[OCTGN]]
