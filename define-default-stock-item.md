@@ -1,4 +1,4 @@
-In config panel , you can set default attribute of stock entries : 
+In config panel , you can set default attributs for stock entries : 
 
 ![image](https://github.com/user-attachments/assets/53f94e15-654d-4ced-9ee0-37d914f6bce2)
 
