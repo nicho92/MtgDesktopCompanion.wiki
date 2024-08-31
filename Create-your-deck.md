@@ -19,6 +19,18 @@ Create your deck with MTGCompanion
 
 ![image](https://github.com/user-attachments/assets/35440198-7c35-4b1d-8ece-36b05cf1f715) generate a random deck ( choosen randomly with enabled plugins)
 
+# Deck Panel
+
+firslty, choose the current section of the deck  : 
+![image](https://github.com/user-attachments/assets/8faac45d-7584-46cb-918e-65b421bb8e8c)
+
+then when a card is added, you have many actions : 
+
+## change qty 
+
+
+![image](https://github.com/user-attachments/assets/99367313-b1c3-4a28-a7d9-c214d9c20f45)
+
 
 
 # Info Panel
@@ -38,16 +50,21 @@ You can also estimate price of your deck with a pricer.
 ![image](https://github.com/user-attachments/assets/1060e62a-cdc0-4dce-abfc-61907323048b)
 
 
-# Manage card
+# Sample
 
-firslty, choose the current section of the deck  : 
-![image](https://github.com/user-attachments/assets/8faac45d-7584-46cb-918e-65b421bb8e8c)
+a quick randomized 7 cards draw thumbnail
+
+![image](https://github.com/user-attachments/assets/22cb1b5c-1eed-40ca-b544-625597c96be9)
+
+
+
+# card
+
+
 
 then when you search a card, double click on selected result to add it in the current section of the deck
 
 ![image](https://github.com/user-attachments/assets/d1b708b6-bacf-4fca-b828-9bf68c2f4106)
-
-
 
 
 
