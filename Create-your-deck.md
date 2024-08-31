@@ -19,6 +19,17 @@ Create your deck with MTGCompanion
 
 ![image](https://github.com/user-attachments/assets/35440198-7c35-4b1d-8ece-36b05cf1f715) generate a random deck ( choosen randomly with enabled plugins)
 
+
+
+# Info Panel
+
+In this section, you can get or fill some data about your deck ( title, description and Tags).
+Completions and legalities are calculated 
+
+![image](https://github.com/user-attachments/assets/de9bcfbb-1e76-4498-a456-5ba7770895c3)
+
+
+
 # Manage card
 
 firslty, choose the current section of the deck  : 
