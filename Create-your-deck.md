@@ -33,7 +33,7 @@ change the set of the current card.
 
 ![image](https://github.com/user-attachments/assets/3d3bf9b1-9f83-418e-8b32-ff7004b43d3c)
 
-## with right click : 
+**With right click :** 
 
 Delete : remove the card from the current section
 
