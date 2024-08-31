@@ -78,8 +78,8 @@ this module check your stock and show you missing's cards
 
 click on ![image](https://github.com/user-attachments/assets/15bd21f1-4725-4cb7-98dd-619ff0970600) to launch the search
 
-you can export missing cards with export button 
-![image](https://github.com/user-attachments/assets/48665a3d-5742-4c9d-933f-5bf20656ef87)
+you can export missing cards with export button  
+![image](https://github.com/user-attachments/assets/55dc6e84-d260-4339-be22-6c4271f331fd)
 
 
 ![image](https://github.com/user-attachments/assets/2020fdd8-7d74-4a34-8547-e715335964d7)
