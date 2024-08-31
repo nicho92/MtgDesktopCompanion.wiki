@@ -68,3 +68,23 @@ You can also estimate price of your deck with a pricer.
 a quick randomized 7 cards draw thumbnail
 
 ![image](https://github.com/user-attachments/assets/22cb1b5c-1eed-40ca-b544-625597c96be9)
+
+
+# Stock comparision
+
+this module check your stock and show you missing's cards
+
+![image](https://github.com/user-attachments/assets/7c5e43e0-0d31-421d-84a1-3b21a57830ef) choose collection and if set is strictly the same ( otherwise, search will use the card name).
+
+click on ![image](https://github.com/user-attachments/assets/15bd21f1-4725-4cb7-98dd-619ff0970600) to launch the search
+
+you can export missing cards with export button 
+![image](https://github.com/user-attachments/assets/48665a3d-5742-4c9d-933f-5bf20656ef87)
+
+
+![image](https://github.com/user-attachments/assets/2020fdd8-7d74-4a34-8547-e715335964d7)
+
+
+
+
+
