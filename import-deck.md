@@ -1,1 +1,2 @@
-Deck module allow you to import any stock file format import . See https://github.com/nicho92/MtgDesktopCompanion/wiki/Plugins#cards-importexport for more details
+Deck module allow you to import any stock file format import . See [[import cards
+]] for more details
