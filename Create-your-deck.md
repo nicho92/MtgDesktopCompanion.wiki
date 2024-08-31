@@ -28,6 +28,14 @@ Completions and legalities are calculated
 
 ![image](https://github.com/user-attachments/assets/de9bcfbb-1e76-4498-a456-5ba7770895c3)
 
+# Stats Panel
+
+this section is a small dashboard about your deck
+Mana repartition, Types repartition, Rarity repartition and CMC. You have also drawing probabilities (HypergeometricDistribution).
+
+You can also estimate price of your deck with a pricer.
+
+![image](https://github.com/user-attachments/assets/1060e62a-cdc0-4dce-abfc-61907323048b)
 
 
 # Manage card
