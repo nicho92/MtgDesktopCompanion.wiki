@@ -1,1 +1,15 @@
+Create your deck with MTGCompanion
 ![image](https://github.com/user-attachments/assets/6773e15c-aca6-4f6c-9256-a784ebfdab2f)
+
+# The toolbar
+![image](https://github.com/user-attachments/assets/0457f9d2-47d4-45cd-8c9b-dbd10dc3fc50) Create new deck
+
+![image](https://github.com/user-attachments/assets/d083f4da-3693-4a8e-bed6-1913882f7426) Open a deck
+
+![image](https://github.com/user-attachments/assets/4ec9ffd5-cadd-4087-a2a8-514a63c38004) refresh current deck ( card's data, legalities,...)
+
+![image](https://github.com/user-attachments/assets/1664aba2-0f2f-4c10-b725-d1feb08b720f) save the current deck
+
+![image](https://github.com/user-attachments/assets/730f716a-ee5a-4c38-91a2-d1d44320c90d) import or export deck
+
+![image](https://github.com/user-attachments/assets/35440198-7c35-4b1d-8ece-36b05cf1f715) generate a random deck ( choosen randomly with enabled plugins)
