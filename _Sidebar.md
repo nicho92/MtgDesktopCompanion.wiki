@@ -12,6 +12,7 @@ Magic Desktop Companion
 
 **Decks**
 * [[Create your deck]]
+* [[open deck]]
 * [[import deck]]
 * [[export your deck]]
 * [[Try your deck in a game]]
