@@ -57,9 +57,23 @@ Database plugins select the database that will hold the information you enter in
 * [[h2]]
 * [[hSQLdb2]]
 
+### Deck Sniffer
+* [[Aetherhub]]
+* [[Archideckt]]
+* [[DeckStats]]
+* [[LotusNoir]]
+* [[MTGADecks]] - deprecated
+* [[MTGArena]]
+* [[MTGDecks]]
+* [[MTGJson]]
+* [[MTGSalvation]]
+* [[MTGoldFish]]
+* [[Magic-Ville]]
+* [[MoxField]]
+* [[TCGPlayer]]
+* [[TappedOut]]
 
 ### Shoppers
-
 
 * [[CardTrader]]
 * [[Magic-ville]]
