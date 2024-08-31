@@ -3,7 +3,7 @@ Create your deck with MTGCompanion
 
 # The toolbar
 
-![image](https://github.com/user-attachments/assets/bc10b158-00f6-47d9-9826-6f5dbe3f5401) Search a card to add to current deck
+![image](https://github.com/user-attachments/assets/f7ab11e2-5996-437e-8b0c-0068efcccb79) Search a card to add to current deck
 
 ![image](https://github.com/user-attachments/assets/2241c449-1c93-466b-852d-dce634df9382) filter results by legalities
 
