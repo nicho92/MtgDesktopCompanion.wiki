@@ -26,11 +26,22 @@ firslty, choose the current section of the deck  :
 
 then when a card is added, you have many actions : 
 
-## change qty 
 
+change qty  by click on the column, to change the value ( 0 will remove the card).
 
-![image](https://github.com/user-attachments/assets/99367313-b1c3-4a28-a7d9-c214d9c20f45)
+change the set of the current card. 
 
+![image](https://github.com/user-attachments/assets/3d3bf9b1-9f83-418e-8b32-ff7004b43d3c)
+
+## with right click : 
+
+Delete : remove the card from the current section
+
+Define as commander : if current creature is legendary, this option will define current card as commander
+
+Move to <side / main> : will remove the card from current section and put it in the other.
+
+More like this : will show you in result similar cards of the selected
 
 
 # Info Panel
