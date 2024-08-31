@@ -26,14 +26,14 @@ firslty, choose the current section of the deck  :
 
 then when a card is added, you have many actions : 
 
-
+## on the table 
 change qty  by click on the column, to change the value ( 0 will remove the card).
 
 change the set of the current card. 
 
 ![image](https://github.com/user-attachments/assets/3d3bf9b1-9f83-418e-8b32-ff7004b43d3c)
 
-**With right click :** 
+## With right click 
 
 Delete : remove the card from the current section
 
