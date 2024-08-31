@@ -43,6 +43,8 @@ Move to <side / main> : will remove the card from current section and put it in 
 
 More like this : will show you in result similar cards of the selected
 
+![image](https://github.com/user-attachments/assets/b83cb4c8-0269-4559-827d-09c7418e3302)
+
 
 # Info Panel
 
