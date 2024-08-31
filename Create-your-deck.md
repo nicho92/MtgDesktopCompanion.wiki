@@ -18,3 +18,17 @@ Create your deck with MTGCompanion
 ![image](https://github.com/user-attachments/assets/730f716a-ee5a-4c38-91a2-d1d44320c90d) import or export deck
 
 ![image](https://github.com/user-attachments/assets/35440198-7c35-4b1d-8ece-36b05cf1f715) generate a random deck ( choosen randomly with enabled plugins)
+
+# Manage card
+
+firslty, choose the current section of the deck  : 
+![image](https://github.com/user-attachments/assets/8faac45d-7584-46cb-918e-65b421bb8e8c)
+
+then when you search a card, double click on selected result to add it in the current section of the deck
+
+![image](https://github.com/user-attachments/assets/d1b708b6-bacf-4fca-b828-9bf68c2f4106)
+
+
+
+
+
