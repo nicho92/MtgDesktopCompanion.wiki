@@ -85,6 +85,9 @@ you can export missing cards with export button
 ![image](https://github.com/user-attachments/assets/2020fdd8-7d74-4a34-8547-e715335964d7)
 
 
+Then, when calculation is done, you can check with your selected pricer, the prices of your missing cards 
+
+![image](https://github.com/user-attachments/assets/5e240eda-95de-4a6a-b361-4267ee83f7de)
 
 
 
