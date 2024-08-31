@@ -2,6 +2,11 @@ Create your deck with MTGCompanion
 ![image](https://github.com/user-attachments/assets/6773e15c-aca6-4f6c-9256-a784ebfdab2f)
 
 # The toolbar
+
+![image](https://github.com/user-attachments/assets/bc10b158-00f6-47d9-9826-6f5dbe3f5401) Search a card to add to current deck
+
+![image](https://github.com/user-attachments/assets/2241c449-1c93-466b-852d-dce634df9382) filter results by legalities
+
 ![image](https://github.com/user-attachments/assets/0457f9d2-47d4-45cd-8c9b-dbd10dc3fc50) Create new deck
 
 ![image](https://github.com/user-attachments/assets/d083f4da-3693-4a8e-bed6-1913882f7426) Open a deck
