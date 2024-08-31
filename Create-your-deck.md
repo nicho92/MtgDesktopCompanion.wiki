@@ -68,16 +68,3 @@ You can also estimate price of your deck with a pricer.
 a quick randomized 7 cards draw thumbnail
 
 ![image](https://github.com/user-attachments/assets/22cb1b5c-1eed-40ca-b544-625597c96be9)
-
-
-
-# card
-
-
-
-then when you search a card, double click on selected result to add it in the current section of the deck
-
-![image](https://github.com/user-attachments/assets/d1b708b6-bacf-4fca-b828-9bf68c2f4106)
-
-
-
