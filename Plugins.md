@@ -110,7 +110,6 @@ Import/Export plugins give the ability to add cards from various sites and files
 * MKM File
 * [[MTGArena]]
 * [[MTGArena]] Collection
-* [[MTGDesktopCompanion]] - Deprecated
 * [[MTGO]]
 * [[MTGStand]]
 * [[MTGStocks]]
@@ -128,6 +127,8 @@ Import/Export plugins give the ability to add cards from various sites and files
 * [[WooCommerce]]
 * [[XML]]
 * [[XMage]]
+* [[Yaml]]
+* [[ZCart]]
 
 
 
