@@ -55,7 +55,7 @@ Magic Desktop Companion
 
 **Administration**
 * [[Configuring your application]]
-
+* [[Configuring external accounts access]]
 
 
 
