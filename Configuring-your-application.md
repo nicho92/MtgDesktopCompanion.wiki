@@ -38,9 +38,7 @@ Enables or disable various modules for the application. These modules show up in
 
 
 ### Accounts
-Add accounts for various connections into MTG Companion
-
-_Will add more_
+Add accounts for various connections into MTG Companion. See [[Configuring external accounts access]]
 
 ### Databases
 * Backup dao to file: Backs up the database to a file.
