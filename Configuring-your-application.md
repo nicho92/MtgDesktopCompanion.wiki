@@ -47,6 +47,12 @@ Add accounts for various connections into MTG Companion. See [[Configuring exter
 * Size: The current size of your database file
 * Indexation: date of last index. You can use the Reindexation button to reindex your database.
 
+
+### Networks
+* Answer or not on online's user query.
+* Connect to lastest [[activeMQ]] server at startup
+
+
 ### Site
 * Export the selected website front end to external directory. Used if you want to host your front end on a external server
 
