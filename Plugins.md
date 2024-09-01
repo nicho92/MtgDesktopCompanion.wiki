@@ -49,6 +49,8 @@ Pricer plugins pull pricing data for cards from various sources. Multiple can be
 ### Databases
 Database plugins select the database that will hold the information you enter into MTG Companion. Only one can be active at a time. Be very careful changing this setting. You will need to export your database to the new database in the Configuration tab if you want to change this.
 
+* [[Derby]]
+* [[Firebird]]
 * [[MariaDB]]
 * [[MongoDB]]
 * [[MySQL]]
@@ -56,6 +58,8 @@ Database plugins select the database that will hold the information you enter in
 * [[SQLite]]
 * [[h2]]
 * [[hSQLdb2]]
+* [[Trino]] - Beta
+* [[Redis]] - Dev
 
 ### Deck Sniffer
 * [[Aetherhub]]
