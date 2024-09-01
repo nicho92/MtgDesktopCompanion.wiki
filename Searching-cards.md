@@ -14,6 +14,9 @@ type Enter or ![image](https://github.com/user-attachments/assets/fe09f69b-813c-
 
 ![image](https://github.com/user-attachments/assets/1ff82dfa-9420-4469-9a82-e0741b109fee) : You can [[export cards]] results ( all or just selected cards).
 
+![image](https://github.com/user-attachments/assets/3f172e0f-2ded-4b86-aa81-867d6ad5efc0) : you can add a textual filter on the results ( text or mana)
+
+
 
 # Advanced search
 
