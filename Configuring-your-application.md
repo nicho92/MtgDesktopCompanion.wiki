@@ -48,7 +48,7 @@ Add accounts for various connections into MTG Companion. See [[Configuring exter
 * Indexation: date of last index. You can use the Reindexation button to reindex your database.
 
 ### Site
-* Backup dao to file: Backs up the database to a file.
+* Export the selected website front end to external directory. Used if you want to host your front end on a external server
 
 
 
