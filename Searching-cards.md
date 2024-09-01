@@ -12,6 +12,9 @@ some attributs, will suggest you default values in a combobox : in exemple :
 
 type Enter or ![image](https://github.com/user-attachments/assets/fe09f69b-813c-441a-8db3-526c92389728) to launch the search
 
+![image](https://github.com/user-attachments/assets/1ff82dfa-9420-4469-9a82-e0741b109fee) : You can [[export cards]] results ( all or just selected cards).
+
+
 # Advanced search
 
 click on ![image](https://github.com/user-attachments/assets/faf04279-56be-47e4-9769-ccc8d622e4fa) to open advanced search dialog. This box allow you to combine some attributs to make a more precise request 
