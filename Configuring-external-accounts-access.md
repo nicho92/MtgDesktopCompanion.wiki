@@ -18,7 +18,11 @@ and click
 ![image](https://github.com/user-attachments/assets/d6bfc56d-5794-4984-bbee-f0587c65c9b0) to save your modification.
 
 
+# ToolBar
 
+![image](https://github.com/user-attachments/assets/9a1301bc-7534-4a77-af88-cd9b1a64d7ff): remove selected authentication.
+
+![image](https://github.com/user-attachments/assets/39e8d524-2b64-439f-a12a-31f5401822db) import / Export your secrured configuration in a crypted file. You need the password to decrypte the file
 
 
 
