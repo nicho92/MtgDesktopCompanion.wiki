@@ -1,0 +1,1 @@
+all below plugins are configured in [configuration / Import/export](https://github.com/nicho92/MtgDesktopCompanion/wiki/Plugins#cards-importexport) PLugins
