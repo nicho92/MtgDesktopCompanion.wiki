@@ -22,6 +22,3 @@ add new filter with ![image](https://github.com/user-attachments/assets/0457f9d2
 click ![image](https://github.com/user-attachments/assets/fe09f69b-813c-441a-8db3-526c92389728) tu run the query
 
 check the "collection only" if you want filter results with cards present in your selected collection
-
-
-# Autocompletion
