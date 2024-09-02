@@ -8,6 +8,10 @@
 
 ![image](https://github.com/user-attachments/assets/730f716a-ee5a-4c38-91a2-d1d44320c90d) import or export alerts
 
+![image](https://github.com/user-attachments/assets/b44daac7-7673-46c1-b591-e3219a4174df) refresh alerts data.
+
+![image](https://github.com/user-attachments/assets/05dc3841-e164-4211-93a4-5699104baea7) suggest bid for selected alert
+
 
 # Add Alerts
 
