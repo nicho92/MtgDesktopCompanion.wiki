@@ -23,6 +23,10 @@
 ![image](https://github.com/user-attachments/assets/84fa5567-1d10-4daf-8eeb-4cb3344e9dc9) switch phase
 
 
-# Start the game
+# Play the game
+
+You can drag and drop cards between area ( hand, library, graveyard,...)
+
+Cards or Area have right click option.
 
 
