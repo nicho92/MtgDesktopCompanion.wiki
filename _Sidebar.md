@@ -25,6 +25,10 @@ Magic Desktop Companion
 * [[import cards]]
 * [[export cards]]
 
+**Sealed**
+* [[add Sealed item]]
+
+
 **Alerts**
 * [[Monitoring cards]]
 
