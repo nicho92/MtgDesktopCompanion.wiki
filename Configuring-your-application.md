@@ -24,7 +24,7 @@ The Configuration Tab holds various global settings for the application
 * Language: Sets the preferred card's language
 * Look: Change the skin for MTG Companion.
 * Thumbnail Dimension: Change the default size of the card thumbnails.
-* Show Object panel (for dev): Enables the object tab in Search, Stock and Collections. Allows viewing the data structures of cards for development.
+* Show Object panel (for dev): Enables the object tab. Allows viewing the data structures of cards for development.
 * Show Tooltip: Enables the "Tip of the Day" message on startup.
 * Tab's Position: Sets the location of the main navigation tabs.
 * Font: Change the font type and size for the interface.
