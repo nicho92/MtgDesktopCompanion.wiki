@@ -1,0 +1,17 @@
+MTGCompanion embeded many "dashlet" to personnalize your oversight dashboard.
+
+
+![image](https://github.com/user-attachments/assets/23927215-02e1-4a21-b650-0e9a678fce49)
+
+
+
+# Add a dashboard
+
+Just right click on the empty panel and click ![image](https://github.com/user-attachments/assets/6933beb3-5f81-4d7c-9fb3-82e24e437f62)
+
+You can rename it by double click on the tab.
+
+
+
+# Add a Dashlet
+
