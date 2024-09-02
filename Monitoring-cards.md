@@ -15,6 +15,16 @@
 
 # Add Alerts
 
+On card details panel, you have the bell button that allow you to add viewed card in alert module.
+
+![image](https://github.com/user-attachments/assets/7641262b-7ba2-4295-bb20-1f1bdb1f108c)
+
+if the button is not enabled ![image](https://github.com/user-attachments/assets/7cf916ab-18db-4d5e-bf0d-ee3583f255ae), that mean this card is already monitored.
+
+
+
+
+
 # Import / Export Alerts
 
 # Run Monitoring
