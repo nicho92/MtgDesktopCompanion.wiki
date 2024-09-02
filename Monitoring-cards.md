@@ -6,7 +6,7 @@
 
 ![image](https://github.com/user-attachments/assets/9955cb77-b1de-4327-a771-533af9284814) remove selected alert.
 
-![image](https://github.com/user-attachments/assets/730f716a-ee5a-4c38-91a2-d1d44320c90d) [[import cards]] [[export cards]] for monitoring
+![image](https://github.com/user-attachments/assets/730f716a-ee5a-4c38-91a2-d1d44320c90d) import/export monitored cards.
 
 ![image](https://github.com/user-attachments/assets/b44daac7-7673-46c1-b591-e3219a4174df) refresh alerts data.
 
@@ -21,10 +21,11 @@ On card details panel, you have the bell button that allow you to add viewed car
 
 if the button is not enabled ![image](https://github.com/user-attachments/assets/7cf916ab-18db-4d5e-bf0d-ee3583f255ae), that mean this card is already monitored.
 
-
-
-
-
 # Import / Export Alerts
+
+see [[import cards]] [[export cards]]
+
+
+
 
 # Run Monitoring
