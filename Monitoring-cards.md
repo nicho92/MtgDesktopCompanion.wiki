@@ -31,9 +31,9 @@ see [[import cards]] [[export cards]]
 
 You can run both server directly from gui. It will run background server and monitoring alerts.
 
-[[Alert Trend Server]] 
+[[Alert Trend Server]] : will update data with prices variation of each monitored cards.
 
-[[Alert Price Checker]]
+[[Alert Price Checker]] : will show you all online shop with price < to the bid.
 
 
 
