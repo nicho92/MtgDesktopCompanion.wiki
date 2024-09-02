@@ -26,6 +26,10 @@ Magic Desktop Companion
 * [[import cards]]
 * [[export cards]]
 
+**Alerts**
+* [[Monitoring cards]]
+
+
 **Dashboard**
 * [[Personnalize your dashboard]]
 * [[Show variation by edition]]
