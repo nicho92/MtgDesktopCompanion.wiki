@@ -29,4 +29,4 @@ You can drag and drop cards between area ( hand, library, graveyard,...)
 
 Cards or Area have right click option.
 
-
+Double click on card to tap it
