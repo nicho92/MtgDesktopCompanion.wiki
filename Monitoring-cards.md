@@ -29,6 +29,11 @@ see [[import cards]] [[export cards]]
 
 ![image](https://github.com/user-attachments/assets/9669e89c-6fe4-47a8-86c8-8433366b9270)
 
+You can run both server directly from gui. It will run background server and monitoring alerts.
+
+[[Alert Trend Server]] 
+
+[[Alert Price Checker]]
 
 
 
