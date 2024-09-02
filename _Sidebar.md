@@ -7,7 +7,6 @@ Magic Desktop Companion
 * [[Searching cards]]
 * [[classical information about cards]]
 * [[prices and variation about cards]]
-* [[Alerts for your cards ]]
 
 **Decks**
 * [[Create your deck]]
