@@ -15,3 +15,14 @@ You can rename it by double click on the tab.
 
 # Add a Dashlet
 
+Click on the Add menu 
+
+![image](https://github.com/user-attachments/assets/19b37ccf-9d6d-4bd3-8473-25016f7e52d4) and choose a dashlet. Drag it to your favorite position and resize it .
+
+
+![image](https://github.com/user-attachments/assets/3da824c1-920e-4741-820d-683ecc4ac460) click on save display to save the personnalization.
+
+
+
+
+
