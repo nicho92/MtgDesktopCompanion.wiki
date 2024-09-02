@@ -55,7 +55,7 @@ SEPARATOR= ;
 
 * creature
 
-* currentSet
+* edition
 
 * fullType
 
