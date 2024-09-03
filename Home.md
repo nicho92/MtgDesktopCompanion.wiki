@@ -24,7 +24,7 @@ Studies, BTS, degree, engineering school, etc. The idea of ​​being able to c
 
 ## 2015 - the idea
 
-So, I'm embarking on a project that combines the useful with the pleasant: Manage my card collection and automatically retrieve its prices. 
+So, I'm embarking on a project that combines the useful with the pleasur: Manage my card collection and automatically retrieve its prices. 
 
 I'm retrieving data from the web...it's great, some guys have already referenced all the maps! 
 
