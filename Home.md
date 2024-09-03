@@ -38,7 +38,10 @@ before going off in all directions... a moment of reflection is necessary to man
 
 Web tools are exploding... the industrialization of code with... ideas are flying... 
 
--> select its card sources (mtgjson, scryfall, ...) 
+
+## So, what can it do for you ?
+
+-> select card's sources (mtgjson, scryfall, ...) 
 
 -> keep your collection in any database (mysql, mariadb, sqlite, h2sql, postgres, mongodb, ..)
 
