@@ -13,7 +13,10 @@ Magic Desktop Companion
 * [[open deck]]
 * [[import deck]]
 * [[export your deck]]
+
+**Game**
 * [[Try your deck in a game]]
+* [[Try a draft]]
 
 **Collection**
 * [[Create your collection]]
