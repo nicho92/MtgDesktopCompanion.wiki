@@ -14,3 +14,13 @@ you can mix sets and booster's type.
 then click ![image](https://github.com/user-attachments/assets/77588ad0-288c-48bc-bc62-81bb1a2cdabb) to crack your boosters ;)
 
 ![image](https://github.com/user-attachments/assets/19afb6c1-93d4-4b43-9f76-5c23cb93e0df)
+
+# pick your cards, make your deck
+
+To help you, you can sort your draft by cmc, color, type or rarity.
+
+
+
+
+
+
