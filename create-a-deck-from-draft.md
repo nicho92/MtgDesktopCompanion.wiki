@@ -9,5 +9,7 @@ then choose the booster type and the qty of boosters
 
 you can mix sets and booster's type.
 
-
 ![image](https://github.com/user-attachments/assets/1dab0757-c5d4-40b7-b821-200bb778bca9)
+
+then click ![image](https://github.com/user-attachments/assets/77588ad0-288c-48bc-bc62-81bb1a2cdabb) to crack your boosters ;)
+
