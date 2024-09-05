@@ -20,6 +20,9 @@ then click ![image](https://github.com/user-attachments/assets/77588ad0-288c-48b
 To help you, you can sort your draft by cmc, color, type or rarity.
 
 
+Drag your selected card to the right 
+
+![image](https://github.com/user-attachments/assets/7b18bcef-1231-476c-ae8d-d631828be160)
 
 
 
