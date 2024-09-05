@@ -25,6 +25,10 @@ Drag your selected card to the right
 ![image](https://github.com/user-attachments/assets/7b18bcef-1231-476c-ae8d-d631828be160)
 
 
+you can complete your deck with basic land :  ![image](https://github.com/user-attachments/assets/85e7204d-06c9-459c-8629-e55ae1ae9207)
+
+
+
 click ![image](https://github.com/user-attachments/assets/1664aba2-0f2f-4c10-b725-d1feb08b720f) to store your deck
 
 
