@@ -39,7 +39,6 @@ Magic Desktop Companion
 
 **Dashboard**
 * [[Personnalize your dashboard]]
-* [[Show variation by edition]]
 
 **Shops**
 * [[Save your orders and sells]]
