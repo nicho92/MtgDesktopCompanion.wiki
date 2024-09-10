@@ -1,1 +1,1 @@
-all below plugins are configured in [configuration / Import/export](https://github.com/nicho92/MtgDesktopCompanion/wiki/Plugins#cards-importexport) PLugins
+all below plugins are configured in [configuration / Import/export](./Plugins#cards-importexport) PLugins
