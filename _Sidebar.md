@@ -36,7 +36,6 @@ Magic Desktop Companion
 **Alerts**
 * [[Monitoring cards]]
 
-
 **Dashboard**
 * [[Personnalize your dashboard]]
 
@@ -52,11 +51,10 @@ Magic Desktop Companion
 * [[keep information about your favorite website]]
 
 **Servers**
-* [[use MTGDesktop Companion from web services]]
-* [[be alerted for your bidded cards ]]
-* [[user discord bot service]]
+* [[MTGDesktop Companion from web services]]
+* [[Be alerted for your bidded cards ]]
+* [[Discord bot service]]
 * [[chat and share your stock and deck with other users]]
-* [[get a regular price update for your collection]]
 
 **Tools**
 * [[generate a binder tag]]
@@ -67,7 +65,8 @@ Magic Desktop Companion
 * [[Plugins]]
 * [[Configuring external accounts access]]
 
-
+**Commons usage**
+* [[Estimate my stock]]
 
 
 
