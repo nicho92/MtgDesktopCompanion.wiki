@@ -95,7 +95,7 @@ Import/Export plugins give the ability to add cards from various sites and files
 * [[Archidekt]]
 * [[CSV]]
 * [[Card Kingdom]]
-* Card Kingdom CSV
+* [[Card Kingdom CSV]]
 * [[Card Castle]]
 * [[Card Trader]]
 * [[Card Trader Wantlist]]
@@ -111,7 +111,7 @@ Import/Export plugins give the ability to add cards from various sites and files
 * [[Json]]
 * [[LigaMagic]]
 * [[MKM CSV File]]
-* MKM File
+* [[MKM File]]
 * [[MTGArena]]
 * [[MTGArena Collection]]
 * [[MTGO]]
