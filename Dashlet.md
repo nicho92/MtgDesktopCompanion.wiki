@@ -43,6 +43,17 @@ you select product attributs, and then you can group by SELL or BUY and show you
 
 ## Booster Box
 
+This dashlet simulate a booster's box opening. and then get a simulated value of the pack.
+
+![image](https://github.com/user-attachments/assets/642bd9f7-3b54-4a92-938a-c507c4632913)
+
+![image](https://github.com/user-attachments/assets/a6a5235e-90cd-475a-aab9-e6ffb0e6f751) : choose the set
+
+![image](https://github.com/user-attachments/assets/34801b43-ded2-47e2-a6d1-dc32e57de283) : choose the sealed format
+
+![image](https://github.com/user-attachments/assets/ff240a35-2b0d-4731-9b57-b07374d0bfdf) : choose number of item to open
+
+then click ![image](https://github.com/user-attachments/assets/31104a30-6803-46a3-91d9-e35a3e1f5fe1) to run the simulation.
 
 # Stock
 
