@@ -1,4 +1,4 @@
-MTGCompanion embeded many "dashlet" to personnalize your oversight dashboard.
+MTGCompanion embeded many [[dashlet]] to personnalize your oversight dashboard.
 
 
 ![image](https://github.com/user-attachments/assets/23927215-02e1-4a21-b650-0e9a678fce49)
