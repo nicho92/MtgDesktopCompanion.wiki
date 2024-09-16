@@ -60,6 +60,11 @@ then click ![image](https://github.com/user-attachments/assets/31104a30-6803-46a
 
 ## Cards Stock
 
+this dashlet extract data from your stock module
+
+![image](https://github.com/user-attachments/assets/c28787d5-f9e1-42f8-bd7f-f4d75748b4fa)
+
+
 
 # Market
 
