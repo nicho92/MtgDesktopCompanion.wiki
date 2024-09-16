@@ -6,7 +6,8 @@ See [[Personnalize your dashboard]] to get how to add them.
 # Financial
 
 theses dashlets uses basicaly Transaction modules
-all graph are clickable.
+
+All graph are clickable.
 
 ## Balance
 
