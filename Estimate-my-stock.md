@@ -15,3 +15,22 @@ Total  : the total price in stock ( with multiplication of the qty).
 
 Selection : the total price of the selected lines
 
+
+# Update price of your stock
+
+select many lines in the table.
+
+![image](https://github.com/user-attachments/assets/34f48bdd-94b5-4391-98b1-131008a4e5d1) : allow you to select an enabled pricer to detect price of selection.
+
+
+![image](https://github.com/user-attachments/assets/3a05d13d-22b4-4201-8a9d-c2601885fd15)
+
+and press ![image](https://github.com/user-attachments/assets/b3310dbb-ab6f-49da-ae9a-ca73a4ab30ef) to close the window and run the updates.
+
+
+Press when it's finished, click ![image](https://github.com/user-attachments/assets/5cc6bc3f-d02e-492c-9d4b-75909611ebd9) to save the new values
+
+
+
+
+
