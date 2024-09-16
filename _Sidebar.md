@@ -38,7 +38,7 @@ Magic Desktop Companion
 
 **Dashboard**
 * [[Personnalize your dashboard]]
-* [[dashlet]]
+* [[Dashlet]]
 
 **Shops**
 * [[Save your orders and sells]]
