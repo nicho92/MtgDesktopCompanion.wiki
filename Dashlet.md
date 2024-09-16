@@ -5,21 +5,26 @@ See [[Personnalize your dashboard]] to get how to add them.
 
 # Financial
 
+## Balance
+
 This dashlet show you graphical data of your financial balance of your Transaction module entries
 
 ![image](https://github.com/user-attachments/assets/e55f2c16-eb54-42b6-bf0c-73edbb2a7b4d)
 
-
-
-## Balance
-
-## Booster Box
-
 ## Transactions Analyse
+
+This dashlet show you graphical information about your transactions : 
+
+you select transaction attributs, and then you can group by SELL or BUY and show you quantity or value 
+
+![image](https://github.com/user-attachments/assets/0489b86d-d8b6-489d-9e51-a5ee78d0a904)
+
 
 ## Transactions History
 
 ## Transactions Products Analyse
+
+## Booster Box
 
 
 # Stock
