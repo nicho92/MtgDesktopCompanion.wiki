@@ -2,7 +2,7 @@ When you manage your stock with this module, you can get the price of your card.
 
 # Footer
 
-Stock module footer show you many information
+Stock module footer show you many informations
 
 ![image](https://github.com/user-attachments/assets/9c464ea6-05f5-4aa1-8c21-34c883cb0cbb)
 
