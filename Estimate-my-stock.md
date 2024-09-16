@@ -30,7 +30,8 @@ and press ![image](https://github.com/user-attachments/assets/83eed853-1a60-4c6d
 
 Press when it's finished, click ![image](https://github.com/user-attachments/assets/5cc6bc3f-d02e-492c-9d4b-75909611ebd9) to save the new values
 
+# Dashboard
 
-
+You have a [[dashlet]] with graphical information about your stock value
 
 
