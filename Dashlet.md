@@ -5,6 +5,9 @@ See [[Personnalize your dashboard]] to get how to add them.
 
 # Financial
 
+theses dashlets uses basicaly Transaction modules
+all graph are clickable.
+
 ## Balance
 
 This dashlet show you graphical data of your financial balance of your Transaction module entries
@@ -21,6 +24,12 @@ you select transaction attributs, and then you can group by SELL or BUY and show
 
 
 ## Transactions History
+
+will show you transactions history 
+
+![image](https://github.com/user-attachments/assets/c47c5e33-8d76-4af7-9fe5-ed2ea4b4941e)
+
+
 
 ## Transactions Products Analyse
 
