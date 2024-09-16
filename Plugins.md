@@ -17,7 +17,7 @@ Pictures plugins get card images. Only one can be active at a time.
 
 * [[Deck Master]]
 * [[Gatherer]]
-* [[MagiDex]] - Depricated
+* [[MagiDex]] - Deprecated
 * [[MythicSpoiler]]
 * [[Personal Set Pictures]]
 * [[ScryFall]]
@@ -33,7 +33,7 @@ Pricer plugins pull pricing data for cards from various sources. Multiple can be
 * [[Ebay]]
 * [[MTGPrice]]
 * [[MTGStand]]
-* [[Magic Traders]] - Depricated
+* [[Magic Traders]] - Deprecated
 * [[Magic-ville]]
 * [[MagicBazar]]
 * [[MagicCardMarket]]
@@ -98,7 +98,7 @@ Import/Export plugins give the ability to add cards from various sites and files
 * Card Kingdom CSV
 * [[Card Castle]]
 * [[Card Trader]]
-* Card Trader Wantlist
+* [[Card Trader Wantlist]]
 * [[Clipboard]]
 * [[Cockatrice]]
 * [[DCI Deck Sheet]]
@@ -110,10 +110,10 @@ Import/Export plugins give the ability to add cards from various sites and files
 * [[Image]]
 * [[Json]]
 * [[LigaMagic]]
-* [[MKM]] CSV File
+* [[MKM CSV File]]
 * MKM File
 * [[MTGArena]]
-* [[MTGArena]] Collection
+* [[MTGArena Collection]]
 * [[MTGO]]
 * [[MTGStand]]
 * [[MTGStocks]]
