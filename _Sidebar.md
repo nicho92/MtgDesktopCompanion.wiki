@@ -27,6 +27,7 @@ Magic Desktop Companion
 * [[define default stock item]]
 * [[import cards]]
 * [[export cards]]
+* [[Estimate my stock]]
 
 **Sealed**
 * [[add Sealed item]]
@@ -65,7 +66,7 @@ Magic Desktop Companion
 * [[Configuring external accounts access]]
 
 **Commons usage**
-* [[Estimate my stock]]
+
 
 
 
