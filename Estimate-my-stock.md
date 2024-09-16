@@ -23,7 +23,7 @@ select many lines in the table.
 ![image](https://github.com/user-attachments/assets/34f48bdd-94b5-4391-98b1-131008a4e5d1) : allow you to select an enabled pricer to detect price of selection.
 
 
-![image](https://github.com/user-attachments/assets/3a05d13d-22b4-4201-8a9d-c2601885fd15)
+![image](https://github.com/user-attachments/assets/66852de4-9eee-4186-b0f8-cc4ee2039af4)
 
 and press ![image](https://github.com/user-attachments/assets/83eed853-1a60-4c6d-8006-81a5989aada0) to close the window and run the updates.
 
