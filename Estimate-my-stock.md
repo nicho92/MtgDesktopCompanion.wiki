@@ -32,6 +32,6 @@ Press when it's finished, click ![image](https://github.com/user-attachments/ass
 
 # Dashboard
 
-You have a [[dashlet]] with graphical information about your stock value
+You have a [[dashlet]] with graphical information about your stock value. See also [[Personnalize your dashboard]]
 
 
