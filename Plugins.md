@@ -70,7 +70,10 @@ Pool will allow you to cache and manage connections to the selected DAO. Only on
 * [[No Pool]]
 * [[C3P0]]
 
+### Indexer
+Indexer will index the whole selected cards provider database, to enable fast search and data indexation. Only one can be active at a time.
 
+* [[Lucene]]
 
 
 ### Pricers
