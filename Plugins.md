@@ -167,8 +167,18 @@ Import/Export plugins give the ability to add cards from various sites and files
 * [[Yaml]]
 * [[ZCart]]
 
+### Notifiers
 
+Notifier will allow you to forward any notifications to another plateform 
 
+* [[Console]]
+* [[email]]
+* [[Tray]]
+* [[Null]]
+* [[Swing]]
+* [[Telegram]]
+* [[Discord]]
+* [[DorkBox]]
 
 
 
