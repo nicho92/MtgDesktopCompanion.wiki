@@ -23,6 +23,19 @@ Pictures plugins get card images. Only one can be active at a time.
 * [[ScryFall]]
 * [[Slightlymagic]]
 
+### Caches
+cache plugins will store picture in memory (or disk).
+
+* [[File]]
+* [[Memory]]
+* [[No Cache]]
+* [[JCS]]
+* [[Guava]]
+* [[Cache2k]]
+* [[Caffeine]]
+
+
+
 ### Pricers
 Pricer plugins pull pricing data for cards from various sources. Multiple can be active.
 
