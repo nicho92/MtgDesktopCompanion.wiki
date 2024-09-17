@@ -77,17 +77,33 @@ theses dashlets uses basicaly [Dashboard](Plugins#dashboard) plugins
 
 ## Editions Prices
 
+get prices variations.
+
+![image](https://github.com/user-attachments/assets/8c7d7798-9f6c-4939-a29b-97393ebffa6f)
+
 ## MKM Oversight
+
+get data value from cardmarket.com. Currently bugged.
+
+
+## Trending
+
+get card variations by format
+
+![image](https://github.com/user-attachments/assets/52ad6ceb-e789-4c72-9bd0-2e5acf69a922)
+
+
+## Winners/Loosers
+
+get X valuable variations 
+
+![image](https://github.com/user-attachments/assets/8b51ca41-632a-4489-8389-d3aeaa8fe559)
+
+
 
 ## Most Played Card
 
 ## Shopping
-
-## Stock
-
-## Trending
-
-## Winners/Loosers
 
 # Tools
 
