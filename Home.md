@@ -45,13 +45,13 @@ Welcome to the MtgDesktopCompanion manual!
 
 -> Offer on-board online services: 
 
---> Site for broadcasting his collection
+--> publish your collections on the web
 
 --> Complete online sales site.
 
 --> Online trading site
 
---> BOT pour Discord
+--> Discord's bot
 
 
 
