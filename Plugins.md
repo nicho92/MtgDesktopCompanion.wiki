@@ -63,7 +63,7 @@ Database plugins select the database that will hold the information you enter in
 
 
 ### Pools
-Pool will allow you to cache and manage connections to the selected DAO
+Pool will allow you to cache and manage connections to the selected DAO. Only one can be active at a time.
 
 * [[DBCP2]]
 * [[Hikari]]
@@ -75,7 +75,7 @@ Pool will allow you to cache and manage connections to the selected DAO
 
 ### Pricers
 
-pricer plugins will check online shops prices.
+pricer plugins will check online shops prices.  Multiple can be active.
 
 * [[MagicCardMarket]]
 * [[Ebay]]
@@ -96,7 +96,7 @@ pricer plugins will check online shops prices.
 * [[PlayIn]]
 
 ### Dashboard
-Dashboard plugin will get card trading and prices history on online plateforme
+Dashboard plugin will get card trading and prices history on online plateform. Only one can be active at a time.
 
 * [[MTGoldFish]]
 * [[MTGPrice]]
