@@ -103,9 +103,6 @@ Dashboard plugin will get card trading and prices history on online plateform. O
 * [[MTGStocks]]
 * [[EchoMTG]]
 
-
-
-
 ### Deck Sniffer
 * [[Aetherhub]]
 * [[Archideckt]]
@@ -178,6 +175,18 @@ Import/Export plugins give the ability to add cards from various sites and files
 * [[XMage]]
 * [[Yaml]]
 * [[ZCart]]
+
+
+### External Shops
+Enable external shop for stock management and synchronisation
+
+* [[MagicCardMarket]]
+* [[MTG Companion]]
+* [[WooCommerce]]
+* [[CardTrader]]
+* [[Shopify]]
+* [[CS Cart]]
+
 
 ### Notifiers
 
