@@ -72,7 +72,7 @@ A table tab show you data in a sheet.
 
 # Market
 
-theses dashlets uses basicaly Dashboard [[plugin]]
+theses dashlets uses basicaly [Dashboard](Plugins#dashboard) plugins
 
 
 ## Editions Prices
