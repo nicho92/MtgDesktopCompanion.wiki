@@ -61,6 +61,39 @@ Database plugins select the database that will hold the information you enter in
 * [[Trino]] - Beta
 * [[Redis]] - Dev
 
+### Pricers
+
+pricer plugins will check online shops prices.
+
+* [[MagicCardMarket]]
+* [[Ebay]]
+* [[Magic-Ville]]
+* [[TCGPlayer]]
+* [[MTGPrice]]
+* [[Card Kingdom]]
+* [[StarCityGame]]
+* [[Parkage]]
+* [[Mypcards]]
+* [[MagicCorporation]]
+* [[UnderGroundSea]]
+* [[MTGStand]]
+* [[Mkm]]
+* [[BigOrBitCards]]
+* [[CardTrader]]
+* [[CardSphere]]
+* [[PlayIn]]
+
+### Dashboard
+Dashboard plugin will get card trading and prices history on online plateforme
+
+* [[MTGoldFish]]
+* [[MTGPrice]]
+* [[MTGStocks]]
+* [[EchoMTG]]
+
+
+
+
 ### Deck Sniffer
 * [[Aetherhub]]
 * [[Archideckt]]
