@@ -61,6 +61,18 @@ Database plugins select the database that will hold the information you enter in
 * [[Trino]] - Beta
 * [[Redis]] - Dev
 
+
+### Pools
+Pool will allow you to cache and manage connections to the selected DAO
+
+* [[DBCP2]]
+* [[Hikari]]
+* [[No Pool]]
+* [[C3P0]]
+
+
+
+
 ### Pricers
 
 pricer plugins will check online shops prices.
