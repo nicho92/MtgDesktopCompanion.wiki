@@ -5,7 +5,7 @@
 
 Choose selected attributs, they are provided by the current [cards provider](https://github.com/nicho92/MtgDesktopCompanion/wiki/Plugins#cards)
 
-If you search a card by name, you can enable autocompletion in config panel see [[auto completion]]
+If you search a card by name, you can enable autocompletion in config panel see [Indexer](Plugins#indexer)
 
 some attributs, will suggest you default values in a combobox : in exemple : 
 ![image](https://github.com/user-attachments/assets/e1a45894-db47-47bb-a546-1487b5838caa)
