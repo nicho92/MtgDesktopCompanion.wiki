@@ -6,6 +6,8 @@ DEPRECATED one, will be removed in the future
 ### Cards
 Cards plugins pull the card data for Magic cards. Only one can be active at a time.
 
+| Need restart  |   One active  |  default = MTGSqlive |
+
 * [[MTGJson5]]
 * [[MTGSQLive]]
 * [[Personnal Data Set Provider]]
