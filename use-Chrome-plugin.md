@@ -16,6 +16,24 @@ See [[Json Http Server]]
 
 # Import to Chrome
 
+go to [chrome://extensions/](chrome://extensions/) with your chrome browser
+
+Click on " Load unpackaged extension" and choose exported directory
+
+![image](https://github.com/user-attachments/assets/afd7e00e-abed-416d-8951-2018108dc496). Extension is now imported in chrome
+
+# Usage
+
+Just highlight any cardname text on any website to get information
+
+
+
+
+
+
+
+
+
 
 
 
