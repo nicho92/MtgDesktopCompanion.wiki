@@ -14,7 +14,7 @@ You have 2 tab on the left :
 
 # Toolbar
 
-![image](https://github.com/user-attachments/assets/09a4e1d7-5a27-44f5-a4a6-b785c658a327) add card to alert
+![image](https://github.com/user-attachments/assets/09a4e1d7-5a27-44f5-a4a6-b785c658a327) add card to alert. See also [[Monitoring cards]]
 
 ![image](https://github.com/user-attachments/assets/66431738-68ab-4729-80d1-5d252f45ae7e) copy card in memory see also [shopping dashlet](Dashlet#shopping)
 
