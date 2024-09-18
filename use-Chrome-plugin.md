@@ -26,7 +26,7 @@ Click on " Load unpackaged extension" and choose exported directory
 
 Just highlight any cardname text on any website to get information
 
-![image](https://github.com/user-attachments/assets/07c280e2-9a68-4d49-a201-e01346f82139)
+![image](https://github.com/user-attachments/assets/c4f55f0e-5f6d-48ef-8a29-5981790dab76)
 
 
 You can change [[Json Http Server]] url by right clik on the extension and Options.
