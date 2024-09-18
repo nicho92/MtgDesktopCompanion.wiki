@@ -24,12 +24,14 @@ Click on " Load unpackaged extension" and choose exported directory
 
 # Usage
 
+You can change [[Json Http Server]] url by right click on the extension and Options.
+
 Just highlight any cardname text on any website to get information
 
 ![image](https://github.com/user-attachments/assets/c4f55f0e-5f6d-48ef-8a29-5981790dab76)
 
 
-You can change [[Json Http Server]] url by right clik on the extension and Options.
+
 
 
 
