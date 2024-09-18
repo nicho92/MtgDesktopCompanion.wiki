@@ -14,7 +14,9 @@ when double click, you will be redirected on the website.
 
 ## Variations
 
-variation will use your selected [dashboard](Plugins#dashboard)to get price history of the selected card
+variation will use your selected [dashboard](Plugins#dashboard)to get price history of the selected card in normal and foil version.
+
+You can print "set release date" on the graph.
 
 
 ![image](https://github.com/user-attachments/assets/b6448d25-499f-4505-bd75-210a3383479b)
