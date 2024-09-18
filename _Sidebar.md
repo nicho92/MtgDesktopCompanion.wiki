@@ -42,9 +42,10 @@ Magic Desktop Companion
 * [[Dashlet]]
 
 **Shops**
-* [[Save your orders and sells]]
-* [[Manage a online web shop]]
-* [[Synchronize products between online website]]
+* [[Create your transactions]]
+* [[import orders]]
+* [[Manage contacts]]
+* [[Manage your external webshop]]
 
 **Builder**
 * [[create your own cards]]
