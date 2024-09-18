@@ -2,7 +2,7 @@ Card's panel is used in many place of the MTGCOmpanion app.
 
 You have essential data about the selected card. 
 
-![image](https://github.com/user-attachments/assets/e6d932b2-d4fb-4b6a-8538-abc75eaff3e3)
+![image](https://github.com/user-attachments/assets/f1c409a2-51fd-48b1-a7e6-ca0745fad14a)
 
 # Tab
 ![image](https://github.com/user-attachments/assets/1f3430b1-f852-48d7-9890-52dda970d386)
