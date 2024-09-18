@@ -1,7 +1,9 @@
-Card's panel has many information available : 
+Card's panel is used in many place of the MTGCOmpanion app.
 
+You have essential data about the selected card. 
 
 ![image](https://github.com/user-attachments/assets/72d4d992-68dd-4fa6-9f4d-aaf8c9e7736d)
+
 
 
 # Toolbar
