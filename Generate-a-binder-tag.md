@@ -20,6 +20,26 @@ Double click on set to add it to the stack
 
 You can remove it by double click on the bottom panel
 
+then click on ![image](https://github.com/user-attachments/assets/a2f7cebd-baf3-4d0e-bc42-2a8572201188) to render
+
+
+# Personnalize 
+
+![image](https://github.com/user-attachments/assets/dca0665f-1e5f-423b-a404-1ab2cf8562f5) add a MTG header
+
+![image](https://github.com/user-attachments/assets/00a90814-d4c1-4e0e-8588-6cbf253d6bf8) manage space between set
+
+![image](https://github.com/user-attachments/assets/265fd405-27cd-463d-a759-bf1d11965c54) border the tag
+
+![image](https://github.com/user-attachments/assets/d95f935a-4bb1-4de1-b6b1-47466b3d72e7) save as PNG file
+
+
+
+
+
+
+
+
 
 
 
