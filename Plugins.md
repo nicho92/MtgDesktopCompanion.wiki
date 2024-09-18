@@ -91,7 +91,7 @@ Indexer will index the whole selected cards provider database, to enable fast se
 
 ### Pricers
 
-pricer plugins will check online shops prices.  Multiple can be active.
+will check online shops prices.  Multiple can be active.
 
 * [[MagicCardMarket]]
 * [[Ebay]]
@@ -120,6 +120,9 @@ Dashboard plugin will get card trading and prices history on online plateform. O
 * [[EchoMTG]]
 
 ### Deck Sniffer
+
+will import decks provided in external website
+
 * [[Aetherhub]]
 * [[Archideckt]]
 * [[DeckStats]]
@@ -136,6 +139,8 @@ Dashboard plugin will get card trading and prices history on online plateform. O
 * [[TappedOut]]
 
 ### Shoppers
+
+will allow you to import transaction on external shop
 
 * [[CardTrader]]
 * [[Magic-ville]]
