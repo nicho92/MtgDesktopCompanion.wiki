@@ -29,6 +29,8 @@ Magic Desktop Companion
 * [[import cards]]
 * [[export cards]]
 * [[Estimate my stock]]
+* [[Get grading information]]
+
 
 **Sealed**
 * [[add Sealed item]]
