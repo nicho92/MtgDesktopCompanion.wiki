@@ -223,5 +223,21 @@ Notifier will allow you to forward any notifications to another plateform
 * [[DorkBox]]
 
 
+### Graders
+
+Will allow you to import grading information from the serial number
+
+* [[PCA]]
+* [[PSA]]
+* [[MTGGrade]]
+* [[European Grading]]
+* [[BGS]]
+* [[CGC]]
+* [[MNT]]
+* [[SCG]]
+* [[MagicCardMarket]]
+* [[CCC Grading]]
+* [[ACG]]
+
 
 
