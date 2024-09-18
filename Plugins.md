@@ -248,6 +248,15 @@ Get tracking data for your transaction
 * [[MondialRelay]]
 
 
+### File Storage
+
+Store file or picture in the app
+
+* [[Memory]]
+* [[Zip]]
+* [[DAO]]
+
+
 
 
 
