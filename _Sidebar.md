@@ -5,6 +5,7 @@ Magic Desktop Companion
 
 **Cards**
 * [[Searching cards]]
+* [[Card's detail panel]]
 * [[prices and variation about cards]]
 
 **Decks**
