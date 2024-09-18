@@ -20,5 +20,22 @@ You have 2 tab on the left :
 
 ![image](https://github.com/user-attachments/assets/513be9af-3b7e-4461-b543-d0426ed4e861) add card to stock with default stock item : see [[define default stock item]]
 
+# Edition tab
+
+this tab show you information about the selected card's set
+
+![image](https://github.com/user-attachments/assets/088651ba-05a9-495a-bf13-51a9eaf04127)
+
+Count value are calculated 
+Total : total "logical" cards of the set . That mean split cards = 2 differents cards.
+
+Official : indicated card's total provide by wizard of the coast ( written on the right part / of the card)
+
+Physical : total "physical" cards of the set. Mean split, merged, ... cards are counted as one.
+
+
+
+
+
 
 
