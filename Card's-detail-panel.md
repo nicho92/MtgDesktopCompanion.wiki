@@ -2,8 +2,14 @@ Card's panel is used in many place of the MTGCOmpanion app.
 
 You have essential data about the selected card. 
 
-![image](https://github.com/user-attachments/assets/72d4d992-68dd-4fa6-9f4d-aaf8c9e7736d)
+![image](https://github.com/user-attachments/assets/e6d932b2-d4fb-4b6a-8538-abc75eaff3e3)
 
+# Tab
+![image](https://github.com/user-attachments/assets/1f3430b1-f852-48d7-9890-52dda970d386)
+
+You have 2 tab on the left : 
+- first is main's cards data
+- second is all properties of the card
 
 
 # Toolbar
