@@ -1,0 +1,14 @@
+# Technical information
+File Location : $USER_HOME/.magicDeskCompanion/wallpaper/Imgur.conf
+Category :WALLPAPER
+Status : STABLE
+Need Authenticator : Yes
+
+
+# Configure the plugin
+WINDOW : _Text_ : all
+SORT : _Text_ : time
+
+
+# Configure the authenticator
+CLIENTID

@@ -1,0 +1,11 @@
+# Technical information
+File Location : $USER_HOME/.magicDeskCompanion/export/PDF.conf
+Category :EXPORT
+Status : STABLE
+Need Authenticator : No
+
+
+# Configure the plugin
+AUTHOR : _Text_ : nicol
+SPACE : _Number_ : 0
+PRINT_CUT_LINE : _Boolean_ : true
