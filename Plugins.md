@@ -123,7 +123,7 @@ Dashboard plugin will get card trading and prices history on online plateform. O
 will import decks provided in external website
 
 * [[Aetherhub]]
-* [[Archideckt]]
+* [[Archidekt]]
 * [[DeckStats]]
 * [[LotusNoir]]
 * [[MTGADecks]] - deprecated
