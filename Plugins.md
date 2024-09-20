@@ -143,7 +143,7 @@ will allow you to import transaction on external shop
 
 * [[CardTrader]]
 * [[Magic-ville]]
-* [[MagicBazar]]
+* [[PlayIn]]
 * [[MagicCardMarket]]
 * [[MagicCorporation]]
 * [[Philibert]]
