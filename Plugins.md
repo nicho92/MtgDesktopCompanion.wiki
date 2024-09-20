@@ -47,7 +47,7 @@ Pricer plugins pull pricing data for cards from various sources. Multiple can be
 * [[MTGStand]]
 * [[Magic Traders]] - Deprecated
 * [[Magic-ville]]
-* [[MagicBazar]]
+* [[PlayIn]]
 * [[MagicCardMarket]]
 * [[MagicCorporation]]
 * [[Mkm]]
