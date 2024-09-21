@@ -1,6 +1,7 @@
 Plugins extend and implement various functions in MTG Companion. There are a number of different categories of plugins, each with their own configuration and purpose. Check the page for the specific plugin for information on how to configure it.
 
 
+
 Some plugins are still under development. If a plugin is in a DEV status be aware that there could be issues with it. 
 
 DEPRECATED one, will be removed in the future
@@ -55,7 +56,7 @@ DEPRECATED one, will be removed in the future
 
 * [MTGPrice](PRICER-MTGPrice)
 
-* [Card Kingdom](PRICER-Card Kingdom)
+* [Card Kingdom](PRICER-Card-Kingdom)
 
 * [StarCityGame](PRICER-StarCityGame)
 
@@ -83,7 +84,7 @@ DEPRECATED one, will be removed in the future
 
  Multiple can be active.
 
-* [MTGCard Maker](EDITOR-MTGCard Maker)
+* [MTGCard Maker](EDITOR-MTGCard-Maker)
 
 * [MtgDesign](EDITOR-MtgDesign)
 
@@ -105,7 +106,7 @@ DEPRECATED one, will be removed in the future
 
 * [Hikari](POOL-Hikari)
 
-* [No Pool](POOL-No Pool)
+* [No Pool](POOL-No-Pool)
 
 * [C3P0](POOL-C3P0)
 
@@ -113,9 +114,9 @@ DEPRECATED one, will be removed in the future
 
  Multiple can be active.
 
-* [Full Scan](STRATEGY-Full Scan)
+* [Full Scan](STRATEGY-Full-Scan)
 
-* [Perceptual hashing](STRATEGY-Perceptual hashing)
+* [Perceptual hashing](STRATEGY-Perceptual-hashing)
 
 ### GED
 
@@ -151,39 +152,39 @@ DEPRECATED one, will be removed in the future
 
  Only one can be active at a time.
 
-* [Most Played cards](DASHLET-Most Played cards)
+* [Most Played cards](DASHLET-Most-Played-cards)
 
 * [Winners/Loosers](DASHLET-Winners/Loosers)
 
-* [Booster Box](DASHLET-Booster Box)
+* [Booster Box](DASHLET-Booster-Box)
 
-* [Editions Prices](DASHLET-Editions Prices)
+* [Editions Prices](DASHLET-Editions-Prices)
 
 * [Trendings](DASHLET-Trendings)
 
-* [Mkm Oversight](DASHLET-Mkm Oversight)
+* [Mkm Oversight](DASHLET-Mkm-Oversight)
 
-* [Magic Indexation Stats](DASHLET-Magic Indexation Stats)
+* [Magic Indexation Stats](DASHLET-Magic-Indexation-Stats)
 
 * [Shopping](DASHLET-Shopping)
 
 * [IFrame](DASHLET-IFrame)
 
-* [Transactions Analyse](DASHLET-Transactions Analyse)
+* [Transactions Analyse](DASHLET-Transactions-Analyse)
 
 * [Balance](DASHLET-Balance)
 
-* [Transactions History](DASHLET-Transactions History)
+* [Transactions History](DASHLET-Transactions-History)
 
-* [Transactions Products Analyse](DASHLET-Transactions Products Analyse)
+* [Transactions Products Analyse](DASHLET-Transactions-Products-Analyse)
 
-* [Card Stock](DASHLET-Card Stock)
+* [Card Stock](DASHLET-Card-Stock)
 
 ### SEALED
 
  Multiple can be active.
 
-* [MTG Companion](SEALED-MTG Companion)
+* [MTG Companion](SEALED-MTG-Companion)
 
 * [MTGJson](SEALED-MTGJson)
 
@@ -191,7 +192,7 @@ DEPRECATED one, will be removed in the future
 
  Only one can be active at a time.
 
-* [Art of Mtg](WALLPAPER-Art of Mtg)
+* [Art of Mtg](WALLPAPER-Art-of-Mtg)
 
 * [File](WALLPAPER-File)
 
@@ -213,7 +214,7 @@ DEPRECATED one, will be removed in the future
 
  Multiple can be active.
 
-* [Personnal Data Set Provider](PROVIDER-Personnal Data Set Provider)
+* [Personnal Data Set Provider](PROVIDER-Personnal-Data-Set-Provider)
 
 * [ScryFall](PROVIDER-ScryFall)
 
@@ -229,7 +230,7 @@ DEPRECATED one, will be removed in the future
 
 * [Memory](CACHE-Memory)
 
-* [No Cache](CACHE-No Cache)
+* [No Cache](CACHE-No-Cache)
 
 * [JCS](CACHE-JCS)
 
@@ -249,7 +250,7 @@ DEPRECATED one, will be removed in the future
 
 * [MTGGrade](GRADING-MTGGrade)
 
-* [European Grading](GRADING-European Grading)
+* [European Grading](GRADING-European-Grading)
 
 * [BGS](GRADING-BGS)
 
@@ -261,7 +262,7 @@ DEPRECATED one, will be removed in the future
 
 * [MagicCardMarket](GRADING-MagicCardMarket)
 
-* [CCC Grading](GRADING-CCC Grading)
+* [CCC Grading](GRADING-CCC-Grading)
 
 * [ACG](GRADING-ACG)
 
@@ -271,7 +272,7 @@ DEPRECATED one, will be removed in the future
 
 * [Gatherer](PICTURE-Gatherer)
 
-* [Personal Set Pictures](PICTURE-Personal Set Pictures)
+* [Personal Set Pictures](PICTURE-Personal-Set-Pictures)
 
 * [ScryFall](PICTURE-ScryFall)
 
@@ -281,7 +282,7 @@ DEPRECATED one, will be removed in the future
 
  Only one can be active at a time.
 
-* [La Poste](TRACKING-La Poste)
+* [La Poste](TRACKING-La-Poste)
 
 * [DHL](TRACKING-DHL)
 
@@ -343,7 +344,7 @@ DEPRECATED one, will be removed in the future
 
 * [ClipBoard](EXPORT-ClipBoard)
 
-* [Price Catalog](EXPORT-Price Catalog)
+* [Price Catalog](EXPORT-Price-Catalog)
 
 * [Cockatrice](EXPORT-Cockatrice)
 
@@ -359,9 +360,9 @@ DEPRECATED one, will be removed in the future
 
 * [OCTGN](EXPORT-OCTGN)
 
-* [DCI Deck Sheet](EXPORT-DCI Deck Sheet)
+* [DCI Deck Sheet](EXPORT-DCI-Deck-Sheet)
 
-* [MKM File](EXPORT-MKM File)
+* [MKM File](EXPORT-MKM-File)
 
 * [Apprentice](EXPORT-Apprentice)
 
@@ -389,7 +390,7 @@ DEPRECATED one, will be removed in the future
 
 * [Webcam](EXPORT-Webcam)
 
-* [MKM CSV File](EXPORT-MKM CSV File)
+* [MKM CSV File](EXPORT-MKM-CSV-File)
 
 * [WooCommerce](EXPORT-WooCommerce)
 
@@ -399,37 +400,37 @@ DEPRECATED one, will be removed in the future
 
 * [Image](EXPORT-Image)
 
-* [Card Kingdom](EXPORT-Card Kingdom)
+* [Card Kingdom](EXPORT-Card-Kingdom)
 
-* [MTGArena Collection](EXPORT-MTGArena Collection)
+* [MTGArena Collection](EXPORT-MTGArena-Collection)
 
 * [MTGStand](EXPORT-MTGStand)
 
-* [Personal Export](EXPORT-Personal Export)
+* [Personal Export](EXPORT-Personal-Export)
 
 * [TCGPlayer](EXPORT-TCGPlayer)
 
 * [CardTrader](EXPORT-CardTrader)
 
-* [CardTrader WantList](EXPORT-CardTrader WantList)
+* [CardTrader WantList](EXPORT-CardTrader-WantList)
 
-* [MTGCompanion Announces](EXPORT-MTGCompanion Announces)
+* [MTGCompanion Announces](EXPORT-MTGCompanion-Announces)
 
 * [LigaMagic](EXPORT-LigaMagic)
 
 * [UrzaGatherer](EXPORT-UrzaGatherer)
 
-* [Magic Album](EXPORT-Magic Album)
+* [Magic Album](EXPORT-Magic-Album)
 
-* [Card Kingdom CSV](EXPORT-Card Kingdom CSV)
+* [Card Kingdom CSV](EXPORT-Card-Kingdom-CSV)
 
 * [Manabox](EXPORT-Manabox)
 
-* [MTGO XML](EXPORT-MTGO XML)
+* [MTGO XML](EXPORT-MTGO-XML)
 
 * [MoxField](EXPORT-MoxField)
 
-* [System ClipBoard](EXPORT-System ClipBoard)
+* [System ClipBoard](EXPORT-System-ClipBoard)
 
 * [CardSphere](EXPORT-CardSphere)
 
@@ -497,31 +498,31 @@ DEPRECATED one, will be removed in the future
 
  Only one can be active at a time.
 
-* [Json Http Server](SERVER-Json Http Server)
+* [Json Http Server](SERVER-Json-Http-Server)
 
-* [Web UI Server](SERVER-Web UI Server)
+* [Web UI Server](SERVER-Web-UI-Server)
 
-* [Alert Trend Server](SERVER-Alert Trend Server)
+* [Alert Trend Server](SERVER-Alert-Trend-Server)
 
-* [Oversight Server](SERVER-Oversight Server)
+* [Oversight Server](SERVER-Oversight-Server)
 
-* [Alert Price Checker](SERVER-Alert Price Checker)
+* [Alert Price Checker](SERVER-Alert-Price-Checker)
 
 * [Discord](SERVER-Discord)
 
-* [CardShake cache server](SERVER-CardShake cache server)
+* [CardShake cache server](SERVER-CardShake-cache-server)
 
-* [MXBean Server](SERVER-MXBean Server)
+* [MXBean Server](SERVER-MXBean-Server)
 
 * [Qwartz](SERVER-Qwartz)
 
 * [WebShop](SERVER-WebShop)
 
-* [Price Web Server](SERVER-Price Web Server)
+* [Price Web Server](SERVER-Price-Web-Server)
 
-* [Web Dashboard Monitor](SERVER-Web Dashboard Monitor)
+* [Web Dashboard Monitor](SERVER-Web-Dashboard-Monitor)
 
-* [Collections web server](SERVER-Collections web server)
+* [Collections web server](SERVER-Collections-web-server)
 
 * [WebTraders](SERVER-WebTraders)
 
@@ -537,7 +538,7 @@ DEPRECATED one, will be removed in the future
 
 * [MagicCardMarket](EXTERNAL_SHOP-MagicCardMarket)
 
-* [MTG Companion](EXTERNAL_SHOP-MTG Companion)
+* [MTG Companion](EXTERNAL_SHOP-MTG-Companion)
 
 * [WooCommerce](EXTERNAL_SHOP-WooCommerce)
 
@@ -545,6 +546,5 @@ DEPRECATED one, will be removed in the future
 
 * [Shopify](EXTERNAL_SHOP-Shopify)
 
-* [CS Cart](EXTERNAL_SHOP-CS Cart)
-
+* [CS Cart](EXTERNAL_SHOP-CS-Cart)
 
