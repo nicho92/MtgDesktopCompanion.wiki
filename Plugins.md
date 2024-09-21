@@ -8,13 +8,13 @@ DEPRECATED one, will be removed in the future
 
 ### GENERATOR
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [Markov](GENERATOR-Markov)
 
 ### COMBO
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [Magic-Ville](COMBO-Magic-Ville)
 
@@ -22,7 +22,7 @@ DEPRECATED one, will be removed in the future
 
 ### SCRIPT
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [Groovy](SCRIPT-Groovy)
 
@@ -32,7 +32,7 @@ DEPRECATED one, will be removed in the future
 
 ### IA
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [ChatGPT](IA-ChatGPT)
 
@@ -44,7 +44,7 @@ DEPRECATED one, will be removed in the future
 
 ### PRICER
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [MagicCardMarket](PRICER-MagicCardMarket)
 
@@ -82,7 +82,7 @@ DEPRECATED one, will be removed in the future
 
 ### EDITOR
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [MTGCard Maker](EDITOR-MTGCard_Maker)
 
@@ -92,7 +92,7 @@ DEPRECATED one, will be removed in the future
 
 ### TOKEN
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [Cockatrice](TOKEN-Cockatrice)
 
@@ -100,7 +100,7 @@ DEPRECATED one, will be removed in the future
 
 ### POOL
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [DBCP2](POOL-DBCP2)
 
@@ -112,7 +112,7 @@ DEPRECATED one, will be removed in the future
 
 ### STRATEGY
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [Full Scan](STRATEGY-Full_Scan)
 
@@ -120,7 +120,7 @@ DEPRECATED one, will be removed in the future
 
 ### GED
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [Memory](GED-Memory)
 
@@ -130,7 +130,7 @@ DEPRECATED one, will be removed in the future
 
 ### NOTIFIER
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [Console](NOTIFIER-Console)
 
@@ -150,7 +150,7 @@ DEPRECATED one, will be removed in the future
 
 ### DASHLET
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [Most Played cards](DASHLET-Most_Played_cards)
 
@@ -182,7 +182,7 @@ DEPRECATED one, will be removed in the future
 
 ### SEALED
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [MTG Companion](SEALED-MTG_Companion)
 
@@ -190,7 +190,7 @@ DEPRECATED one, will be removed in the future
 
 ### WALLPAPER
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [Art of Mtg](WALLPAPER-Art_of_Mtg)
 
@@ -202,7 +202,7 @@ DEPRECATED one, will be removed in the future
 
 ### NEWS
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [RSS](NEWS-RSS)
 
@@ -212,7 +212,7 @@ DEPRECATED one, will be removed in the future
 
 ### PROVIDER
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [Personnal Data Set Provider](PROVIDER-Personnal_Data_Set_Provider)
 
@@ -224,7 +224,7 @@ DEPRECATED one, will be removed in the future
 
 ### CACHE
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [File](CACHE-File)
 
@@ -242,7 +242,7 @@ DEPRECATED one, will be removed in the future
 
 ### GRADING
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [PCA](GRADING-PCA)
 
@@ -268,7 +268,7 @@ DEPRECATED one, will be removed in the future
 
 ### PICTURE
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [Gatherer](PICTURE-Gatherer)
 
@@ -280,7 +280,7 @@ DEPRECATED one, will be removed in the future
 
 ### TRACKING
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [La Poste](TRACKING-La_Poste)
 
@@ -292,13 +292,13 @@ DEPRECATED one, will be removed in the future
 
 ### NETWORK
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [ArtemisMQ](NETWORK-ArtemisMQ)
 
 ### DECKSNIFFER
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [TappedOut](DECKSNIFFER-TappedOut)
 
@@ -330,13 +330,13 @@ DEPRECATED one, will be removed in the future
 
 ### INDEXER
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [Lucene](INDEXER-Lucene)
 
 ### EXPORT
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [Manual](EXPORT-Manual)
 
@@ -446,7 +446,7 @@ DEPRECATED one, will be removed in the future
 
 ### DAO
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [Redis](DAO-Redis)
 
@@ -472,7 +472,7 @@ DEPRECATED one, will be removed in the future
 
 ### DASHBOARD
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [MTGoldFish](DASHBOARD-MTGoldFish)
 
@@ -484,7 +484,7 @@ DEPRECATED one, will be removed in the future
 
 ### SHOPPER
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [Magic-Ville](SHOPPER-Magic-Ville)
 
@@ -496,7 +496,7 @@ DEPRECATED one, will be removed in the future
 
 ### SERVER
 
- Only one can be active at a time.
+ Multiple can be active.
 
 * [Json Http Server](SERVER-Json_Http_Server)
 
@@ -534,7 +534,7 @@ DEPRECATED one, will be removed in the future
 
 ### EXTERNAL_SHOP
 
- Multiple can be active.
+ Only one can be active at a time.
 
 * [MagicCardMarket](EXTERNAL_SHOP-MagicCardMarket)
 
