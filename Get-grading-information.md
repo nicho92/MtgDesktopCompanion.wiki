@@ -1,4 +1,4 @@
-You can indicate Grading information from various [provider](Plugins#graders)
+You can indicate Grading information from various [provider](Plugins#GRADING)
 
 
 ## Grading Tab
