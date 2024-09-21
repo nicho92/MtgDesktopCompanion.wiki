@@ -1,262 +1,550 @@
 Plugins extend and implement various functions in MTG Companion. There are a number of different categories of plugins, each with their own configuration and purpose. Check the page for the specific plugin for information on how to configure it.
 
+
 Some plugins are still under development. If a plugin is in a DEV status be aware that there could be issues with it. 
+
 DEPRECATED one, will be removed in the future
 
-### Cards
-Cards plugins pull the card data for Magic cards. Only one can be active at a time.
+### GENERATOR
+
+ Multiple can be active.
+
+* [Markov](GENERATOR-Markov)
+
+### COMBO
+
+ Only one can be active at a time.
+
+* [Magic-Ville](COMBO-Magic-Ville)
+
+* [SMF](COMBO-SMF)
+
+### SCRIPT
+
+ Only one can be active at a time.
+
+* [Groovy](SCRIPT-Groovy)
+
+* [Javascript](SCRIPT-Javascript)
+
+* [Python](SCRIPT-Python)
+
+### IA
+
+ Multiple can be active.
+
+* [ChatGPT](IA-ChatGPT)
+
+* [ChatSonic](IA-ChatSonic)
+
+* [Json](IA-Json)
+
+* [LLama](IA-LLama)
+
+### PRICER
+
+ Only one can be active at a time.
+
+* [MagicCardMarket](PRICER-MagicCardMarket)
+
+* [Ebay](PRICER-Ebay)
+
+* [Magic-Ville](PRICER-Magic-Ville)
+
+* [TCGPlayer](PRICER-TCGPlayer)
+
+* [MTGPrice](PRICER-MTGPrice)
+
+* [Card Kingdom](PRICER-Card Kingdom)
+
+* [StarCityGame](PRICER-StarCityGame)
+
+* [Parkage](PRICER-Parkage)
+
+* [Mypcards](PRICER-Mypcards)
+
+* [MagicCorporation](PRICER-MagicCorporation)
+
+* [UnderGroundSea](PRICER-UnderGroundSea)
+
+* [MTGStand](PRICER-MTGStand)
+
+* [Mkm](PRICER-Mkm)
+
+* [BigOrBitCards](PRICER-BigOrBitCards)
+
+* [CardTrader](PRICER-CardTrader)
+
+* [CardSphere](PRICER-CardSphere)
+
+* [PlayIn](PRICER-PlayIn)
+
+### EDITOR
+
+ Multiple can be active.
+
+* [MTGCard Maker](EDITOR-MTGCard Maker)
+
+* [MtgDesign](EDITOR-MtgDesign)
+
+* [FunCardMaker](EDITOR-FunCardMaker)
+
+### TOKEN
+
+ Multiple can be active.
+
+* [Cockatrice](TOKEN-Cockatrice)
+
+* [MTGJson](TOKEN-MTGJson)
+
+### POOL
+
+ Multiple can be active.
+
+* [DBCP2](POOL-DBCP2)
+
+* [Hikari](POOL-Hikari)
+
+* [No Pool](POOL-No Pool)
+
+* [C3P0](POOL-C3P0)
+
+### STRATEGY
+
+ Multiple can be active.
+
+* [Full Scan](STRATEGY-Full Scan)
+
+* [Perceptual hashing](STRATEGY-Perceptual hashing)
+
+### GED
+
+ Multiple can be active.
+
+* [Memory](GED-Memory)
+
+* [Zip](GED-Zip)
+
+* [DAO](GED-DAO)
+
+### NOTIFIER
+
+ Only one can be active at a time.
+
+* [Console](NOTIFIER-Console)
+
+* [email](NOTIFIER-email)
+
+* [Tray](NOTIFIER-Tray)
+
+* [Null](NOTIFIER-Null)
+
+* [Swing](NOTIFIER-Swing)
+
+* [Telegram](NOTIFIER-Telegram)
+
+* [Discord](NOTIFIER-Discord)
+
+* [DorkBox](NOTIFIER-DorkBox)
+
+### DASHLET
+
+ Only one can be active at a time.
+
+* [Most Played cards](DASHLET-Most Played cards)
+
+* [Winners/Loosers](DASHLET-Winners/Loosers)
+
+* [Booster Box](DASHLET-Booster Box)
+
+* [Editions Prices](DASHLET-Editions Prices)
+
+* [Trendings](DASHLET-Trendings)
+
+* [Mkm Oversight](DASHLET-Mkm Oversight)
+
+* [Magic Indexation Stats](DASHLET-Magic Indexation Stats)
+
+* [Shopping](DASHLET-Shopping)
+
+* [IFrame](DASHLET-IFrame)
+
+* [Transactions Analyse](DASHLET-Transactions Analyse)
+
+* [Balance](DASHLET-Balance)
+
+* [Transactions History](DASHLET-Transactions History)
+
+* [Transactions Products Analyse](DASHLET-Transactions Products Analyse)
+
+* [Card Stock](DASHLET-Card Stock)
+
+### SEALED
+
+ Multiple can be active.
+
+* [MTG Companion](SEALED-MTG Companion)
+
+* [MTGJson](SEALED-MTGJson)
+
+### WALLPAPER
+
+ Only one can be active at a time.
+
+* [Art of Mtg](WALLPAPER-Art of Mtg)
+
+* [File](WALLPAPER-File)
+
+* [Imgur](WALLPAPER-Imgur)
+
+* [DeviantArt](WALLPAPER-DeviantArt)
+
+### NEWS
+
+ Only one can be active at a time.
+
+* [RSS](NEWS-RSS)
+
+* [Twitter](NEWS-Twitter)
+
+* [MagicCorporation](NEWS-MagicCorporation)
+
+### PROVIDER
+
+ Multiple can be active.
+
+* [Personnal Data Set Provider](PROVIDER-Personnal Data Set Provider)
+
+* [ScryFall](PROVIDER-ScryFall)
+
+* [MTGSQLive](PROVIDER-MTGSQLive)
 
 * [MTGJson5](PROVIDER-MTGJson5)
-* [[MTGSQLive]]
-* [[Personnal Data Set Provider]]
-* [[Scryfall]]
 
+### CACHE
 
-### Pictures
-Pictures plugins get card images. Only one can be active at a time.
+ Multiple can be active.
 
-* [[Deck Master]]
-* [[Gatherer]]
-* [[MagiDex]] - Deprecated
-* [[MythicSpoiler]]
-* [[Personal Set Pictures]]
-* [[ScryFall]]
-* [[Slightlymagic]]
+* [File](CACHE-File)
 
-### Caches
-cache plugins will store picture in memory (or disk).
+* [Memory](CACHE-Memory)
 
-* [[File]]
-* [[Memory]]
-* [[No Cache]]
-* [[JCS]]
-* [[Guava]]
-* [[Cache2k]]
-* [[Caffeine]]
+* [No Cache](CACHE-No Cache)
 
+* [JCS](CACHE-JCS)
 
-### Pricers
-Pricer plugins pull pricing data for cards from various sources. Multiple can be active.
+* [Guava](CACHE-Guava)
 
-* [[BigOrBitCards]]
-* [[Card Kingdom]]
-* [[CardTrader]]
-* [[Channel Fireball]]
-* [[Ebay]]
-* [[MTGPrice]]
-* [[MTGStand]]
-* [[Magic Traders]] - Deprecated
-* [[Magic-ville]]
-* [[PlayIn]]
-* [[MagicCardMarket]]
-* [[MagicCorporation]]
-* [[Mkm]]
-* [[Mypcards]]
-* [[Parkage]]
-* [[StarCityGame]]
-* [[TCGPlayer]]
-* [[UndergroundSea]]
+* [Cache2k](CACHE-Cache2k)
 
+* [Caffeine](CACHE-Caffeine)
 
-### Databases
-Database plugins select the database that will hold the information you enter into MTG Companion. Only one can be active at a time. Be very careful changing this setting. You will need to export your database to the new database in the Configuration tab if you want to change this.
+### GRADING
 
-* [[Derby]]
-* [[Firebird]]
-* [[MariaDB]]
-* [[MongoDB]]
-* [[MySQL]]
-* [[PostGreSQL]]
-* [[SQLite]]
-* [[h2]]
-* [[hSQLdb2]]
-* [[Trino]] - Beta
-* [[Redis]] - Dev
+ Only one can be active at a time.
 
+* [PCA](GRADING-PCA)
 
-### Pools
-Pool will allow you to cache and manage connections to the selected DAO. Only one can be active at a time.
+* [PSA](GRADING-PSA)
 
-* [[DBCP2]]
-* [[Hikari]]
-* [[No Pool]]
-* [[C3P0]]
+* [MTGGrade](GRADING-MTGGrade)
 
-### Indexer
-Indexer will index the whole selected cards provider database, to enable fast search and data indexation. Only one can be active at a time.
+* [European Grading](GRADING-European Grading)
 
-* [[Lucene]]
+* [BGS](GRADING-BGS)
 
+* [CGC](GRADING-CGC)
 
-### Pricers
+* [MNT](GRADING-MNT)
 
-will check online shops prices.  Multiple can be active.
+* [SCG](GRADING-SCG)
 
-* [[MagicCardMarket]]
-* [[Ebay]]
-* [[Magic-Ville]]
-* [[TCGPlayer]]
-* [[MTGPrice]]
-* [[Card Kingdom]]
-* [[StarCityGame]]
-* [[Parkage]]
-* [[Mypcards]]
-* [[MagicCorporation]]
-* [[UnderGroundSea]]
-* [[MTGStand]]
-* [[Mkm]]
-* [[BigOrBitCards]]
-* [[CardTrader]]
-* [[CardSphere]]
-* [[PlayIn]]
+* [MagicCardMarket](GRADING-MagicCardMarket)
 
-### Dashboard
-Dashboard plugin will get card trading and prices history on online plateform. Only one can be active at a time.
+* [CCC Grading](GRADING-CCC Grading)
 
-* [[MTGoldFish]]
-* [[MTGPrice]]
-* [[MTGStocks]]
-* [[EchoMTG]]
+* [ACG](GRADING-ACG)
 
-### Deck Sniffer
+### PICTURE
 
-will import decks provided in external website
+ Multiple can be active.
 
-* [[Aetherhub]]
-* [[Archidekt]]
-* [[DeckStats]]
-* [[LotusNoir]]
-* [[MTGADecks]] - deprecated
-* [[MTGArena]]
-* [[MTGDecks]]
-* [[MTGJson]]
-* [[MTGSalvation]]
-* [[MTGoldFish]]
-* [[Magic-Ville]]
-* [[MoxField]]
-* [[TCGPlayer]]
-* [[TappedOut]]
+* [Gatherer](PICTURE-Gatherer)
 
-### Shoppers
+* [Personal Set Pictures](PICTURE-Personal Set Pictures)
 
-will allow you to import transaction on external shop
+* [ScryFall](PICTURE-ScryFall)
 
-* [[CardTrader]]
-* [[Magic-ville]]
-* [[PlayIn]]
-* [[MagicCardMarket]]
-* [[MagicCorporation]]
-* [[Philibert]]
-* [[WooCommerce]]
+* [Slightlymagic](PICTURE-Slightlymagic)
 
+### TRACKING
 
-### Cards Import/Export
-Import/Export plugins give the ability to add cards from various sites and files and export your collection to various formats.
+ Only one can be active at a time.
 
-* [[Apprentice]]
-* [[Archidekt]]
-* [[CSV]]
-* [[Card Kingdom]]
-* [[Card Kingdom CSV]]
-* [[Card Castle]]
-* [[Card Trader]]
-* [[Card Trader Wantlist]]
-* [[Clipboard]]
-* [[Cockatrice]]
-* [[DCI Deck Sheet]]
-* [[DeckBox]]
-* [[DeckedBuilder]]
-* [[DelverLens]]
-* [[EchoMTG]]
-* [[Forge]]
-* [[Image]]
-* [[Json]]
-* [[LigaMagic]]
-* [[MKM CSV File]]
-* [[MKM File]]
-* [[MTGArena]]
-* [[MTGArena Collection]]
-* [[MTGO]]
-* [[MTGStand]]
-* [[MTGStocks]]
-* [[Magarena]]
-* [[[MagicCardMarket]]](https://github.com/nicho92/MtgDesktopCompanion/wiki/MagicCardMarket#configure-the-importexport-plugin)
-* [[MagicWorkStation]] - Deprecated
-* [[Manual]]
-* [[OCTGN]]
-* [[PDF]]
-* [[Personal Export]]
-* [[Price Catalog]]
-* [[TCGPlayer]]
-* [[Webcam]]
-* [[Website]]
-* [[WooCommerce]]
-* [[XML]]
-* [[XMage]]
-* [[Yaml]]
-* [[ZCart]]
+* [La Poste](TRACKING-La Poste)
 
+* [DHL](TRACKING-DHL)
 
-### External Shops
-Enable external shop for stock management and synchronisation
+* [UPS](TRACKING-UPS)
 
-* [[MagicCardMarket]]
-* [[MTG Companion]]
-* [[WooCommerce]]
-* [[CardTrader]]
-* [[Shopify]]
-* [[CS Cart]]
+* [MondialRelay](TRACKING-MondialRelay)
 
+### NETWORK
 
-### Notifiers
+ Multiple can be active.
 
-Notifier will allow you to forward any notifications to another plateform 
+* [ArtemisMQ](NETWORK-ArtemisMQ)
 
-* [[Console]]
-* [[email]]
-* [[Tray]]
-* [[Null]]
-* [[Swing]]
-* [[Telegram]]
-* [[Discord]]
-* [[DorkBox]]
+### DECKSNIFFER
 
+ Only one can be active at a time.
 
-### Graders
+* [TappedOut](DECKSNIFFER-TappedOut)
 
-Allow you to import grading information from the serial number
+* [MTGoldFish](DECKSNIFFER-MTGoldFish)
 
-* [[PCA]]
-* [[PSA]]
-* [[MTGGrade]]
-* [[European Grading]]
-* [[BGS]]
-* [[CGC]]
-* [[MNT]]
-* [[SCG]]
-* [[MagicCardMarket]]
-* [[CCC Grading]]
-* [[ACG]]
+* [LotusNoir](DECKSNIFFER-LotusNoir)
 
-### Tracking Service 
+* [DeckStats](DECKSNIFFER-DeckStats)
 
-Get tracking data for your transaction
+* [TCGPlayer](DECKSNIFFER-TCGPlayer)
 
-* [[La Poste]]
-* [[DHL]]
-* [[UPS]]
-* [[MondialRelay]]
+* [MTGSalvation](DECKSNIFFER-MTGSalvation)
 
+* [MTGDecks](DECKSNIFFER-MTGDecks)
 
-### File Storage
+* [Aetherhub](DECKSNIFFER-Aetherhub)
 
-Store file or picture in the app
+* [MTGJson](DECKSNIFFER-MTGJson)
 
-* [[Memory]]
-* [[Zip]]
-* [[DAO]]
+* [MTGADecks](DECKSNIFFER-MTGADecks)
 
+* [Archidekt](DECKSNIFFER-Archidekt)
 
+* [Magic-Ville](DECKSNIFFER-Magic-Ville)
 
+* [MTGArena](DECKSNIFFER-MTGArena)
+
+* [MoxField](DECKSNIFFER-MoxField)
+
+### INDEXER
+
+ Multiple can be active.
+
+* [Lucene](INDEXER-Lucene)
+
+### EXPORT
+
+ Only one can be active at a time.
+
+* [Manual](EXPORT-Manual)
+
+* [Website](EXPORT-Website)
+
+* [ClipBoard](EXPORT-ClipBoard)
+
+* [Price Catalog](EXPORT-Price Catalog)
+
+* [Cockatrice](EXPORT-Cockatrice)
+
+* [CSV](EXPORT-CSV)
+
+* [PDF](EXPORT-PDF)
+
+* [MTGO](EXPORT-MTGO)
+
+* [Json](EXPORT-Json)
+
+* [XML](EXPORT-XML)
+
+* [OCTGN](EXPORT-OCTGN)
+
+* [DCI Deck Sheet](EXPORT-DCI Deck Sheet)
+
+* [MKM File](EXPORT-MKM File)
+
+* [Apprentice](EXPORT-Apprentice)
+
+* [MagicCardMarket](EXPORT-MagicCardMarket)
+
+* [XMage](EXPORT-XMage)
+
+* [MagicWorkStation](EXPORT-MagicWorkStation)
+
+* [MTGArena](EXPORT-MTGArena)
+
+* [MTGStocks](EXPORT-MTGStocks)
+
+* [DeckBox](EXPORT-DeckBox)
+
+* [EchoMTG](EXPORT-EchoMTG)
+
+* [CardCastle](EXPORT-CardCastle)
+
+* [Archidekt](EXPORT-Archidekt)
+
+* [DelverLens](EXPORT-DelverLens)
+
+* [DeckedBuilder](EXPORT-DeckedBuilder)
+
+* [Webcam](EXPORT-Webcam)
+
+* [MKM CSV File](EXPORT-MKM CSV File)
+
+* [WooCommerce](EXPORT-WooCommerce)
+
+* [Forge](EXPORT-Forge)
+
+* [Magarena](EXPORT-Magarena)
+
+* [Image](EXPORT-Image)
+
+* [Card Kingdom](EXPORT-Card Kingdom)
+
+* [MTGArena Collection](EXPORT-MTGArena Collection)
+
+* [MTGStand](EXPORT-MTGStand)
+
+* [Personal Export](EXPORT-Personal Export)
+
+* [TCGPlayer](EXPORT-TCGPlayer)
+
+* [CardTrader](EXPORT-CardTrader)
+
+* [CardTrader WantList](EXPORT-CardTrader WantList)
+
+* [MTGCompanion Announces](EXPORT-MTGCompanion Announces)
+
+* [LigaMagic](EXPORT-LigaMagic)
+
+* [UrzaGatherer](EXPORT-UrzaGatherer)
+
+* [Magic Album](EXPORT-Magic Album)
+
+* [Card Kingdom CSV](EXPORT-Card Kingdom CSV)
+
+* [Manabox](EXPORT-Manabox)
+
+* [MTGO XML](EXPORT-MTGO XML)
+
+* [MoxField](EXPORT-MoxField)
+
+* [System ClipBoard](EXPORT-System ClipBoard)
+
+* [CardSphere](EXPORT-CardSphere)
+
+* [MagicManager](EXPORT-MagicManager)
+
+* [ZCart](EXPORT-ZCart)
+
+* [DragonShield](EXPORT-DragonShield)
+
+* [Yaml](EXPORT-Yaml)
+
+* [TCGHome](EXPORT-TCGHome)
+
+### DAO
+
+ Multiple can be active.
+
+* [Redis](DAO-Redis)
+
+* [MySQL](DAO-MySQL)
+
+* [PostGreSQL](DAO-PostGreSQL)
+
+* [MongoDB](DAO-MongoDB)
+
+* [hSQLdb2](DAO-hSQLdb2)
+
+* [MariaDB](DAO-MariaDB)
+
+* [SQLite](DAO-SQLite)
+
+* [h2](DAO-h2)
+
+* [Derby](DAO-Derby)
+
+* [Firebird](DAO-Firebird)
+
+* [TrinoDB](DAO-TrinoDB)
+
+### DASHBOARD
+
+ Multiple can be active.
+
+* [MTGoldFish](DASHBOARD-MTGoldFish)
+
+* [MTGPrice](DASHBOARD-MTGPrice)
+
+* [MTGStocks](DASHBOARD-MTGStocks)
+
+* [EchoMTG](DASHBOARD-EchoMTG)
+
+### SHOPPER
+
+ Only one can be active at a time.
+
+* [Magic-Ville](SHOPPER-Magic-Ville)
+
+* [Philibert](SHOPPER-Philibert)
+
+* [MagicCorporation](SHOPPER-MagicCorporation)
+
+* [PlayIn](SHOPPER-PlayIn)
+
+### SERVER
+
+ Only one can be active at a time.
+
+* [Json Http Server](SERVER-Json Http Server)
+
+* [Web UI Server](SERVER-Web UI Server)
+
+* [Alert Trend Server](SERVER-Alert Trend Server)
+
+* [Oversight Server](SERVER-Oversight Server)
+
+* [Alert Price Checker](SERVER-Alert Price Checker)
+
+* [Discord](SERVER-Discord)
+
+* [CardShake cache server](SERVER-CardShake cache server)
+
+* [MXBean Server](SERVER-MXBean Server)
+
+* [Qwartz](SERVER-Qwartz)
+
+* [WebShop](SERVER-WebShop)
+
+* [Price Web Server](SERVER-Price Web Server)
+
+* [Web Dashboard Monitor](SERVER-Web Dashboard Monitor)
+
+* [Collections web server](SERVER-Collections web server)
+
+* [WebTraders](SERVER-WebTraders)
+
+* [ActiveMQ](SERVER-ActiveMQ)
+
+* [Jolokia](SERVER-Jolokia)
+
+* [Hawtio](SERVER-Hawtio)
+
+### EXTERNAL_SHOP
+
+ Multiple can be active.
+
+* [MagicCardMarket](EXTERNAL_SHOP-MagicCardMarket)
+
+* [MTG Companion](EXTERNAL_SHOP-MTG Companion)
+
+* [WooCommerce](EXTERNAL_SHOP-WooCommerce)
+
+* [CardTrader](EXTERNAL_SHOP-CardTrader)
+
+* [Shopify](EXTERNAL_SHOP-Shopify)
+
+* [CS Cart](EXTERNAL_SHOP-CS Cart)
 
 
