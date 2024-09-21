@@ -1,1 +1,1 @@
-all below plugins are configured in [configuration / Import/export](./Plugins#cards-importexport) PLugins
+all below plugins are configured in [configuration / Import/export](./Plugins#export) PLugins
