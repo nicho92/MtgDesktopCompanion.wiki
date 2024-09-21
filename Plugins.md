@@ -26,7 +26,7 @@ DEPRECATED one, will be removed in the future
 
 * [Groovy](SCRIPT-Groovy)
 
-* [Javascript](SCRIPT-Javascript)
+* [Javascript](SCRIPT-Javascript) - _dev_
 
 * [Python](SCRIPT-Python)
 
@@ -40,29 +40,29 @@ DEPRECATED one, will be removed in the future
 
 * [Json](IA-Json)
 
-* [LLama](IA-LLama)
+* [LLama](IA-LLama) - _dev_
 
 ### PRICER
 
  Multiple can be active.
 
-* [MagicCardMarket](PRICER-MagicCardMarket)
+* [MagicCardMarket](PRICER-MagicCardMarket) - _beta_
 
 * [Ebay](PRICER-Ebay)
 
-* [Magic-Ville](PRICER-Magic-Ville)
+* [Magic-Ville](PRICER-Magic-Ville) - _dev_
 
-* [TCGPlayer](PRICER-TCGPlayer)
+* [TCGPlayer](PRICER-TCGPlayer) - _beta_
 
-* [MTGPrice](PRICER-MTGPrice)
+* [MTGPrice](PRICER-MTGPrice) - _beta_
 
-* [Card Kingdom](PRICER-Card_Kingdom)
+* [Card Kingdom](PRICER-Card_Kingdom) - _beta_
 
 * [StarCityGame](PRICER-StarCityGame)
 
 * [Parkage](PRICER-Parkage)
 
-* [Mypcards](PRICER-Mypcards)
+* [Mypcards](PRICER-Mypcards) - _beta_
 
 * [MagicCorporation](PRICER-MagicCorporation)
 
@@ -70,15 +70,15 @@ DEPRECATED one, will be removed in the future
 
 * [MTGStand](PRICER-MTGStand)
 
-* [Mkm](PRICER-Mkm)
+* [Mkm](PRICER-Mkm) - _beta_
 
 * [BigOrBitCards](PRICER-BigOrBitCards)
 
-* [CardTrader](PRICER-CardTrader)
+* [CardTrader](PRICER-CardTrader) - _dev_
 
 * [CardSphere](PRICER-CardSphere)
 
-* [PlayIn](PRICER-PlayIn)
+* [PlayIn](PRICER-PlayIn) - _beta_
 
 ### EDITOR
 
@@ -86,15 +86,15 @@ DEPRECATED one, will be removed in the future
 
 * [MTGCard Maker](EDITOR-MTGCard_Maker)
 
-* [MtgDesign](EDITOR-MtgDesign)
+* [MtgDesign](EDITOR-MtgDesign) - _beta_
 
-* [FunCardMaker](EDITOR-FunCardMaker)
+* [FunCardMaker](EDITOR-FunCardMaker) - _beta_
 
 ### TOKEN
 
  Only one can be active at a time.
 
-* [Cockatrice](TOKEN-Cockatrice)
+* [Cockatrice](TOKEN-Cockatrice) - _beta_
 
 * [MTGJson](TOKEN-MTGJson)
 
@@ -162,7 +162,7 @@ DEPRECATED one, will be removed in the future
 
 * [Trendings](DASHLET-Trendings)
 
-* [Mkm Oversight](DASHLET-Mkm_Oversight)
+* [Mkm Oversight](DASHLET-Mkm_Oversight) - _dev_
 
 * [Magic Indexation Stats](DASHLET-Magic_Indexation_Stats)
 
@@ -186,7 +186,7 @@ DEPRECATED one, will be removed in the future
 
 * [MTG Companion](SEALED-MTG_Companion)
 
-* [MTGJson](SEALED-MTGJson)
+* [MTGJson](SEALED-MTGJson) - _dev_
 
 ### WALLPAPER
 
@@ -198,7 +198,7 @@ DEPRECATED one, will be removed in the future
 
 * [Imgur](WALLPAPER-Imgur)
 
-* [DeviantArt](WALLPAPER-DeviantArt)
+* [DeviantArt](WALLPAPER-DeviantArt) - _dev_
 
 ### NEWS
 
@@ -206,21 +206,21 @@ DEPRECATED one, will be removed in the future
 
 * [RSS](NEWS-RSS)
 
-* [Twitter](NEWS-Twitter)
+* [Twitter](NEWS-Twitter) - _dev_
 
-* [MagicCorporation](NEWS-MagicCorporation)
+* [MagicCorporation](NEWS-MagicCorporation) - _dev_
 
 ### PROVIDER
 
  Only one can be active at a time.
 
-* [Personnal Data Set Provider](PROVIDER-Personnal_Data_Set_Provider)
+* [Personnal Data Set Provider](PROVIDER-Personnal_Data_Set_Provider) - _dev_
 
-* [ScryFall](PROVIDER-ScryFall)
+* [ScryFall](PROVIDER-ScryFall) - _beta_
 
 * [MTGSQLive](PROVIDER-MTGSQLive)
 
-* [MTGJson5](PROVIDER-MTGJson5)
+* [MTGJson5](PROVIDER-MTGJson5) - _deprecated_
 
 ### CACHE
 
@@ -228,7 +228,7 @@ DEPRECATED one, will be removed in the future
 
 * [File](CACHE-File)
 
-* [Memory](CACHE-Memory)
+* [Memory](CACHE-Memory) - _deprecated_
 
 * [No Cache](CACHE-No_Cache)
 
@@ -246,7 +246,7 @@ DEPRECATED one, will be removed in the future
 
 * [PCA](GRADING-PCA)
 
-* [PSA](GRADING-PSA)
+* [PSA](GRADING-PSA) - _dev_
 
 * [MTGGrade](GRADING-MTGGrade)
 
@@ -272,11 +272,11 @@ DEPRECATED one, will be removed in the future
 
 * [Gatherer](PICTURE-Gatherer)
 
-* [Personal Set Pictures](PICTURE-Personal_Set_Pictures)
+* [Personal Set Pictures](PICTURE-Personal_Set_Pictures) - _dev_
 
 * [ScryFall](PICTURE-ScryFall)
 
-* [Slightlymagic](PICTURE-Slightlymagic)
+* [Slightlymagic](PICTURE-Slightlymagic) - _dev_
 
 ### TRACKING
 
@@ -314,13 +314,13 @@ DEPRECATED one, will be removed in the future
 
 * [MTGDecks](DECKSNIFFER-MTGDecks)
 
-* [Aetherhub](DECKSNIFFER-Aetherhub)
+* [Aetherhub](DECKSNIFFER-Aetherhub) - _dev_
 
 * [MTGJson](DECKSNIFFER-MTGJson)
 
-* [MTGADecks](DECKSNIFFER-MTGADecks)
+* [MTGADecks](DECKSNIFFER-MTGADecks) - _deprecated_
 
-* [Archidekt](DECKSNIFFER-Archidekt)
+* [Archidekt](DECKSNIFFER-Archidekt) - _dev_
 
 * [Magic-Ville](DECKSNIFFER-Magic-Ville)
 
@@ -344,15 +344,15 @@ DEPRECATED one, will be removed in the future
 
 * [ClipBoard](EXPORT-ClipBoard)
 
-* [Price Catalog](EXPORT-Price_Catalog)
+* [Price Catalog](EXPORT-Price_Catalog) - _beta_
 
-* [Cockatrice](EXPORT-Cockatrice)
+* [Cockatrice](EXPORT-Cockatrice) - _dev_
 
-* [CSV](EXPORT-CSV)
+* [CSV](EXPORT-CSV) - _beta_
 
 * [PDF](EXPORT-PDF)
 
-* [MTGO](EXPORT-MTGO)
+* [MTGO](EXPORT-MTGO) - _beta_
 
 * [Json](EXPORT-Json)
 
@@ -362,99 +362,99 @@ DEPRECATED one, will be removed in the future
 
 * [DCI Deck Sheet](EXPORT-DCI_Deck_Sheet)
 
-* [MKM File](EXPORT-MKM_File)
+* [MKM File](EXPORT-MKM_File) - _beta_
 
-* [Apprentice](EXPORT-Apprentice)
+* [Apprentice](EXPORT-Apprentice) - _beta_
 
-* [MagicCardMarket](EXPORT-MagicCardMarket)
+* [MagicCardMarket](EXPORT-MagicCardMarket) - _beta_
 
-* [XMage](EXPORT-XMage)
+* [XMage](EXPORT-XMage) - _beta_
 
-* [MagicWorkStation](EXPORT-MagicWorkStation)
+* [MagicWorkStation](EXPORT-MagicWorkStation) - _deprecated_
 
-* [MTGArena](EXPORT-MTGArena)
+* [MTGArena](EXPORT-MTGArena) - _dev_
 
-* [MTGStocks](EXPORT-MTGStocks)
+* [MTGStocks](EXPORT-MTGStocks) - _dev_
 
-* [DeckBox](EXPORT-DeckBox)
+* [DeckBox](EXPORT-DeckBox) - _beta_
 
 * [EchoMTG](EXPORT-EchoMTG)
 
-* [CardCastle](EXPORT-CardCastle)
+* [CardCastle](EXPORT-CardCastle) - _beta_
 
-* [Archidekt](EXPORT-Archidekt)
+* [Archidekt](EXPORT-Archidekt) - _beta_
 
-* [DelverLens](EXPORT-DelverLens)
+* [DelverLens](EXPORT-DelverLens) - _beta_
 
-* [DeckedBuilder](EXPORT-DeckedBuilder)
+* [DeckedBuilder](EXPORT-DeckedBuilder) - _beta_
 
 * [Webcam](EXPORT-Webcam)
 
-* [MKM CSV File](EXPORT-MKM_CSV_File)
+* [MKM CSV File](EXPORT-MKM_CSV_File) - _beta_
 
 * [WooCommerce](EXPORT-WooCommerce)
 
-* [Forge](EXPORT-Forge)
+* [Forge](EXPORT-Forge) - _beta_
 
-* [Magarena](EXPORT-Magarena)
+* [Magarena](EXPORT-Magarena) - _beta_
 
-* [Image](EXPORT-Image)
+* [Image](EXPORT-Image) - _dev_
 
 * [Card Kingdom](EXPORT-Card_Kingdom)
 
 * [MTGArena Collection](EXPORT-MTGArena_Collection)
 
-* [MTGStand](EXPORT-MTGStand)
+* [MTGStand](EXPORT-MTGStand) - _beta_
 
 * [Personal Export](EXPORT-Personal_Export)
 
-* [TCGPlayer](EXPORT-TCGPlayer)
+* [TCGPlayer](EXPORT-TCGPlayer) - _beta_
 
 * [CardTrader](EXPORT-CardTrader)
 
 * [CardTrader WantList](EXPORT-CardTrader_WantList)
 
-* [MTGCompanion Announces](EXPORT-MTGCompanion_Announces)
+* [MTGCompanion Announces](EXPORT-MTGCompanion_Announces) - _dev_
 
 * [LigaMagic](EXPORT-LigaMagic)
 
-* [UrzaGatherer](EXPORT-UrzaGatherer)
+* [UrzaGatherer](EXPORT-UrzaGatherer) - _dev_
 
-* [Magic Album](EXPORT-Magic_Album)
+* [Magic Album](EXPORT-Magic_Album) - _dev_
 
-* [Card Kingdom CSV](EXPORT-Card_Kingdom_CSV)
+* [Card Kingdom CSV](EXPORT-Card_Kingdom_CSV) - _beta_
 
-* [Manabox](EXPORT-Manabox)
+* [Manabox](EXPORT-Manabox) - _beta_
 
 * [MTGO XML](EXPORT-MTGO_XML)
 
-* [MoxField](EXPORT-MoxField)
+* [MoxField](EXPORT-MoxField) - _beta_
 
 * [System ClipBoard](EXPORT-System_ClipBoard)
 
-* [CardSphere](EXPORT-CardSphere)
+* [CardSphere](EXPORT-CardSphere) - _beta_
 
-* [MagicManager](EXPORT-MagicManager)
+* [MagicManager](EXPORT-MagicManager) - _beta_
 
-* [ZCart](EXPORT-ZCart)
+* [ZCart](EXPORT-ZCart) - _beta_
 
-* [DragonShield](EXPORT-DragonShield)
+* [DragonShield](EXPORT-DragonShield) - _beta_
 
 * [Yaml](EXPORT-Yaml)
 
-* [TCGHome](EXPORT-TCGHome)
+* [TCGHome](EXPORT-TCGHome) - _dev_
 
 ### DAO
 
  Only one can be active at a time.
 
-* [Redis](DAO-Redis)
+* [Redis](DAO-Redis) - _dev_
 
 * [MySQL](DAO-MySQL)
 
 * [PostGreSQL](DAO-PostGreSQL)
 
-* [MongoDB](DAO-MongoDB)
+* [MongoDB](DAO-MongoDB) - _beta_
 
 * [hSQLdb2](DAO-hSQLdb2)
 
@@ -462,13 +462,13 @@ DEPRECATED one, will be removed in the future
 
 * [SQLite](DAO-SQLite)
 
-* [h2](DAO-h2)
+* [h2](DAO-h2) - _beta_
 
 * [Derby](DAO-Derby)
 
-* [Firebird](DAO-Firebird)
+* [Firebird](DAO-Firebird) - _dev_
 
-* [TrinoDB](DAO-TrinoDB)
+* [TrinoDB](DAO-TrinoDB) - _dev_
 
 ### DASHBOARD
 
@@ -476,23 +476,23 @@ DEPRECATED one, will be removed in the future
 
 * [MTGoldFish](DASHBOARD-MTGoldFish)
 
-* [MTGPrice](DASHBOARD-MTGPrice)
+* [MTGPrice](DASHBOARD-MTGPrice) - _dev_
 
-* [MTGStocks](DASHBOARD-MTGStocks)
+* [MTGStocks](DASHBOARD-MTGStocks) - _beta_
 
-* [EchoMTG](DASHBOARD-EchoMTG)
+* [EchoMTG](DASHBOARD-EchoMTG) - _dev_
 
 ### SHOPPER
 
  Multiple can be active.
 
-* [Magic-Ville](SHOPPER-Magic-Ville)
+* [Magic-Ville](SHOPPER-Magic-Ville) - _beta_
 
-* [Philibert](SHOPPER-Philibert)
+* [Philibert](SHOPPER-Philibert) - _beta_
 
-* [MagicCorporation](SHOPPER-MagicCorporation)
+* [MagicCorporation](SHOPPER-MagicCorporation) - _beta_
 
-* [PlayIn](SHOPPER-PlayIn)
+* [PlayIn](SHOPPER-PlayIn) - _beta_
 
 ### SERVER
 
@@ -500,7 +500,7 @@ DEPRECATED one, will be removed in the future
 
 * [Json Http Server](SERVER-Json_Http_Server)
 
-* [Web UI Server](SERVER-Web_UI_Server)
+* [Web UI Server](SERVER-Web_UI_Server) - _dev_
 
 * [Alert Trend Server](SERVER-Alert_Trend_Server)
 
@@ -516,15 +516,15 @@ DEPRECATED one, will be removed in the future
 
 * [Qwartz](SERVER-Qwartz)
 
-* [WebShop](SERVER-WebShop)
+* [WebShop](SERVER-WebShop) - _dev_
 
-* [Price Web Server](SERVER-Price_Web_Server)
+* [Price Web Server](SERVER-Price_Web_Server) - _dev_
 
 * [Web Dashboard Monitor](SERVER-Web_Dashboard_Monitor)
 
 * [Collections web server](SERVER-Collections_web_server)
 
-* [WebTraders](SERVER-WebTraders)
+* [WebTraders](SERVER-WebTraders) - _dev_
 
 * [ActiveMQ](SERVER-ActiveMQ)
 
@@ -546,5 +546,5 @@ DEPRECATED one, will be removed in the future
 
 * [Shopify](EXTERNAL_SHOP-Shopify)
 
-* [CS Cart](EXTERNAL_SHOP-CS_Cart)
+* [CS Cart](EXTERNAL_SHOP-CS_Cart) - _dev_
 
