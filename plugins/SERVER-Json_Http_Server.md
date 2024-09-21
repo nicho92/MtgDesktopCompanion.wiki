@@ -34,7 +34,7 @@ Access-Control-Request-Method : _Text_ : GET,PUT,POST,DELETE,OPTIONS
 
 BLOCKED_IPS : _Text_ : 
 
-JWT_SECRET : _Text_ : csMX8aWn92jMpzxG9Qga4H+3lniLXJlWZueYysT2b8A=
+JWT_SECRET : _Text_ : 
 
 SERVER-PORT : _Number_ : 8080
 
