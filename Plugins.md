@@ -99,24 +99,6 @@ DEPRECATED one, will be removed in the future
 * [Telegram](NOTIFIER-Telegram)
 * [Discord](NOTIFIER-Discord)
 * [DorkBox](NOTIFIER-DorkBox)
-### DASHLET
-
- Multiple can be active.
-
-* [Most Played cards](DASHLET-Most_Played_cards)
-* [Winners/Loosers](DASHLET-Winners/Loosers)
-* [Booster Box](DASHLET-Booster_Box)
-* [Editions Prices](DASHLET-Editions_Prices)
-* [Trendings](DASHLET-Trendings)
-* [Mkm Oversight](DASHLET-Mkm_Oversight) - _dev_
-* [Magic Indexation Stats](DASHLET-Magic_Indexation_Stats)
-* [Shopping](DASHLET-Shopping)
-* [IFrame](DASHLET-IFrame)
-* [Transactions Analyse](DASHLET-Transactions_Analyse)
-* [Balance](DASHLET-Balance)
-* [Transactions History](DASHLET-Transactions_History)
-* [Transactions Products Analyse](DASHLET-Transactions_Products_Analyse)
-* [Card Stock](DASHLET-Card_Stock)
 ### SEALED
 
  Only one can be active at a time.
