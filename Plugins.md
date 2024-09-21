@@ -17,7 +17,6 @@ DEPRECATED one, will be removed in the future
  Multiple can be active.
 
 * [Magic-Ville](COMBO-Magic-Ville)
-
 * [SMF](COMBO-SMF)
 
 ### SCRIPT
