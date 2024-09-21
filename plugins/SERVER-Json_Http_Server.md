@@ -23,9 +23,7 @@ ENABLE_SSL : _Boolean_ : false
 INDEX_ROUTES : _Boolean_ : true
 
 KEYSTORE_PASS : _Text_ : changeit
-
 Access-Control-Allow-Headers : _Text_ : Content-Type,Authorization,X-Requested-With,Content-Length,Accept,Origin
-
 ENABLE_GZIP : _Boolean_ : true
 
 KEYSTORE_URI : _Text_ : $USER_HOME\.magicDeskCompanion\data\jetty.jks
