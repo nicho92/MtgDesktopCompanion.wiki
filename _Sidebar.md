@@ -44,7 +44,7 @@ Magic Desktop Companion
 * [[Dashlet]]
 
 **Shops**
-* [[Create your transactions]]
+* [[Create your transaction]]
 * [[import orders]]
 * [[Manage contacts]]
 * [[Manage your external webshop]]
