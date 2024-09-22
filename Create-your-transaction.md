@@ -27,5 +27,16 @@ This module allow you to manage your transaction of MTG Products.
 
 Firstly, switch to editing mode ![image](https://github.com/user-attachments/assets/b7a7c034-9c4d-4d8d-9808-4382cfc45ff8) to enable button ![image](https://github.com/user-attachments/assets/af545991-3973-414c-9516-a8950cc186f1).
 
+## Add products
+The products tab allow you to add item to your transaction.
+
+![image](https://github.com/user-attachments/assets/af545991-3973-414c-9516-a8950cc186f1) add a card from your stock
+
+![image](https://github.com/user-attachments/assets/85ac6fbd-6237-47c6-93d7-1fab48f6c1ec) add a sealed product from your stock
+
+![image](https://github.com/user-attachments/assets/ec45fe41-c34a-42aa-8763-b7a59be3c342) remove an item
+
+
+
 
 
