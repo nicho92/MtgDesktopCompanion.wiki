@@ -5,9 +5,9 @@ This module allow you to manage your transaction of MTG Products.
 
 ![image](https://github.com/user-attachments/assets/5b8825d9-44d1-4fb8-b563-ca004d145ea3) search of transaction with product of typed name
 
-![image](https://github.com/user-attachments/assets/af545991-3973-414c-9516-a8950cc186f1) create new transaction
+![image](https://github.com/user-attachments/assets/af545991-3973-414c-9516-a8950cc186f1) create new transactions
 
-![image](https://github.com/user-attachments/assets/7eebccbb-5046-47e1-bf08-3f711f184c31) import transaction from shopper
+![image](https://github.com/user-attachments/assets/7eebccbb-5046-47e1-bf08-3f711f184c31) import transaction from [shoppers](Plugins#shopper)
 
 ![image](https://github.com/user-attachments/assets/74a34fd3-ec0a-4717-8327-91769580efaf) reload transactions table
 
