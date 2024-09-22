@@ -25,5 +25,7 @@ This module allow you to manage your transaction of MTG Products.
 
 # Create an empty transaction
 
+Firstly, switch to editing mode ![image](https://github.com/user-attachments/assets/b7a7c034-9c4d-4d8d-9808-4382cfc45ff8) to enable buttons.
+
 
 
