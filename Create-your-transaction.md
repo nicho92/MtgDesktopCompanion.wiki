@@ -11,7 +11,7 @@ This module allow you to manage your transaction of MTG Products.
 
 ![image](https://github.com/user-attachments/assets/74a34fd3-ec0a-4717-8327-91769580efaf) reload transactions table
 
-![image](https://github.com/user-attachments/assets/d54a5751-52d8-4d27-b4b5-73e1385f2966) merge two transaction
+![image](https://github.com/user-attachments/assets/2542332f-53bc-425b-8643-687512c69d58) merge two transaction
 
 ![image](https://github.com/user-attachments/assets/b5e58b02-8b99-43da-b2c8-b87c97964ba4) validate transaction
 
