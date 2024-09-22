@@ -36,6 +36,16 @@ The products tab allow you to add item to your transaction.
 
 ![image](https://github.com/user-attachments/assets/ec45fe41-c34a-42aa-8763-b7a59be3c342) remove an item
 
+## Fill information
+
+use the table to update information about the transaction, like date, or reduction,...
+
+![image](https://github.com/user-attachments/assets/f6693c42-9c2a-4cca-b693-8da6ebf3d2af)
+
+
+
+
+
 
 
 
