@@ -42,6 +42,7 @@ use the table to update information about the transaction, like date, or reducti
 
 ![image](https://github.com/user-attachments/assets/f6693c42-9c2a-4cca-b693-8da6ebf3d2af)
 
+Items qty and total are calculated.
 
 
 
