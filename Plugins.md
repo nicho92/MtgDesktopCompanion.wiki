@@ -10,7 +10,7 @@ DEPRECATED one, will be removed in the future
 
 Graders plugins allow you to import grading information from the serial number. Multiple can be active.
 
-* [PCA](GRADING-PCA)
+* ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/pca.png)[PCA](GRADING-PCA)
 * [PSA](GRADING-PSA) - _dev_
 * [MTGGrade](GRADING-MTGGrade)
 * [European Grading](GRADING-European_Grading)
