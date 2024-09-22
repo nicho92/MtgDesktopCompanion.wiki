@@ -1,0 +1,36 @@
+This module allow you to manage your transaction of MTG Products.
+
+
+# Toolbar
+
+![image](https://github.com/user-attachments/assets/5b8825d9-44d1-4fb8-b563-ca004d145ea3) search of transaction with product of typed name
+
+![image](https://github.com/user-attachments/assets/af545991-3973-414c-9516-a8950cc186f1) create new transaction
+
+![image](https://github.com/user-attachments/assets/7eebccbb-5046-47e1-bf08-3f711f184c31) import transaction from shopper
+
+![image](https://github.com/user-attachments/assets/74a34fd3-ec0a-4717-8327-91769580efaf) reload transactions table
+
+![image](https://github.com/user-attachments/assets/d54a5751-52d8-4d27-b4b5-73e1385f2966) merge two transaction
+
+![image](https://github.com/user-attachments/assets/b5e58b02-8b99-43da-b2c8-b87c97964ba4) validate transaction
+
+![image](https://github.com/user-attachments/assets/ec45fe41-c34a-42aa-8763-b7a59be3c342) delete transaction
+
+![image](https://github.com/user-attachments/assets/84e0d056-08bf-4c74-ab56-304495d6bf6a) change transaction's contact
+
+![image](https://github.com/user-attachments/assets/61527d57-0809-46aa-8904-e07cff91ec92) generate bill
+
+![image](https://github.com/user-attachments/assets/b7a7c034-9c4d-4d8d-9808-4382cfc45ff8) switch to editing mode
+
+
+
+
+
+
+
+
+
+1
+
+
