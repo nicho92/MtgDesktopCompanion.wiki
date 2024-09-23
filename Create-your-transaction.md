@@ -58,12 +58,17 @@ If there is not enought stock, error message will appear.
 ## Add Files
 
 You can store any pictures, file or any files in relation with this transaction.
+Just drag and drop the file in the panel
+
+![image](https://github.com/user-attachments/assets/27cc1919-eaa8-470a-b2e1-8d798b684bea)
+
 
 
 # Tracking your parcel
 
 When your transaction is marked as SENT and a tracking number is filled, you will be able to track your parcel with the selected [Tracker](Plugins#tracking)
 
+![image](https://github.com/user-attachments/assets/aa77256c-f231-4d51-a00e-2e8a3bf09ee1)
 
 
 
