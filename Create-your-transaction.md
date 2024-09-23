@@ -65,9 +65,9 @@ Just drag and drop the file in the panel
 
 ![image](https://github.com/user-attachments/assets/27cc1919-eaa8-470a-b2e1-8d798b684bea)
 
-## generate Bill
+## Generate Bill
 
-This buttons will automaticaly generate a bill in an html file and store it the "File" tab. 
+This button will automaticaly generate a bill in an html file and store it the "File" tab. 
 
 
 
