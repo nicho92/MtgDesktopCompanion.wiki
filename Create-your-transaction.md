@@ -47,7 +47,7 @@ use the table to update information about the transaction, like date, or reducti
 * Payment Method will indicate how is paid the transaction
 * Direction define if you are buyer or seller
 * Source and EXT Transaction ID will allow you to store the external shop / and transaction number.
-
+* Various dates ( creation, payment, send).
 
 ## Validate Transaction
 
