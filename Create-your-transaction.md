@@ -42,12 +42,15 @@ use the table to update information about the transaction, like date, or reducti
 
 ![image](https://github.com/user-attachments/assets/f6693c42-9c2a-4cca-b693-8da6ebf3d2af)
 
+* Reduction : type fee value
 * Items qty and total are calculated.
 * Tracking number will allow you to get parcel information.
 * Payment Method will indicate how is paid the transaction
 * Direction define if you are buyer or seller
 * Source and EXT Transaction ID will allow you to store the external shop / and transaction number.
 * Various dates ( creation, payment, send).
+* Message : juste any textual information
+
 
 ## Validate Transaction
 
