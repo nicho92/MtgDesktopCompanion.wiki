@@ -55,9 +55,14 @@ If you sells cards from your stock, this button will check in your stock and red
 If there is not enought stock, error message will appear.
 
 
-## Track your parcel
+## Add Files
+
+You can store any pictures, file or any files in relation with this transaction.
 
 
+# Tracking your parcel
+
+When your transaction is marked as SENT and a tracking number is filled, you will be able to track your parcel with the selected [Tracker](Plugins#tracking)
 
 
 
