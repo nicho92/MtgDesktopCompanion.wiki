@@ -1,4 +1,4 @@
-You can modify massively item in your stock with the mass modification panel.
+You can modify massively items in your stock with the mass modification panel.
 
 You just have to click ![image](https://github.com/user-attachments/assets/842bd439-ef36-4304-b35d-7340e7e29b73)
 
