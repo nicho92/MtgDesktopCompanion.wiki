@@ -23,6 +23,10 @@ Click ![image](https://github.com/user-attachments/assets/1c2f3926-6bb8-46ec-a55
 After modification done. Click ![image](https://github.com/user-attachments/assets/4569fa81-84fd-4b80-b20a-352bf2c301e4) to save your modification.
 
 
+## Duplication
+
+When you duplicate a card, if you want to automaticaly mark the new one as Foil. Check this box : 
+![image](https://github.com/user-attachments/assets/9208f73f-7a61-4262-b058-e869af1544a5)
 
 
 
