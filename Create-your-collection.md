@@ -8,6 +8,8 @@ To create a collection, simply go to the “Collections” module and click on t
 
 ## Set default collection
 
+Sometimes, you should restart app to make recently added collection visible
+
 The application creates the "Library" collection by default which allows you to calculate the percentage of progress of the collection by sets.
 
 The default collection can be changed in the administration module / Configuration / Main Collection
