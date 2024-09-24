@@ -30,7 +30,7 @@ Magic Desktop Companion
 * [[export cards]]
 * [[Estimate my stock]]
 * [[Get grading information]]
-
+* [[Mass modification tools]]
 
 **Sealed**
 * [[add Sealed item]]
