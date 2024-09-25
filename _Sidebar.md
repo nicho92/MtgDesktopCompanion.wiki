@@ -52,8 +52,15 @@ Magic Desktop Companion
 **Builder**
 * [[create your own cards]]
 
-**Rss**
+**News**
 * [[keep information about your favorite website]]
+
+**Announces**
+* [[create online announce]]
+
+**Scripting**
+* [[create some script]]
+
 
 **Servers**
 * [[MTGDesktop Companion from web services]]
