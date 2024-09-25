@@ -49,7 +49,7 @@ Add accounts for various connections into MTG Companion. See [[Configuring exter
 
 ### Networks
 * Answer or not on online's user query.
-* Connect to lastest [[activeMQ]] server at startup
+* Connect to lastest [[SERVER activeMQ]] server at startup
 
 
 ### Site
