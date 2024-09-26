@@ -48,6 +48,8 @@ Magic Desktop Companion
 * [[import orders]]
 * [[Manage contacts]]
 * [[Manage your external webshop]]
+* [[Configure your embbeded webshop]]
+
 
 **Builder**
 * [[create your own cards]]
