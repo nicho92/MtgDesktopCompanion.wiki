@@ -5,3 +5,15 @@ MTGCompanion create automaticaly the number 1. This one is used as default for y
 
 # Attributs
 
+The form is self sufficient to understand how it works ;)
+
+![image](https://github.com/user-attachments/assets/2fc95661-b832-4c4a-99a0-e5c8194d4aba)
+
+
+Just 2 details : 
+
+Emails acceptation : The user can't receive email from mtgcompanion.
+
+Active : Enable or disable the contact ( it will not be able to authenticate on mtg companion web servers )
+
+
