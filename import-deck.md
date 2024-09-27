@@ -7,7 +7,7 @@ MTGCompanion have many [[plugins]] to get deck directly from online website.
 
 ![image](https://github.com/user-attachments/assets/1075f5f0-f381-4793-a01c-ae9911483715)
 
-You can manage plugins [here](https://github.com/nicho92/MtgDesktopCompanion/wiki/Plugins#deck-sniffer)
+You can manage plugins [here](Plugins#deck-sniffer)
 
 Select Import / Online / Website Menu
 
