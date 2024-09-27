@@ -30,7 +30,7 @@ Magic Desktop Companion
 * [[export cards]]
 * [[Estimate my stock]]
 * [[Get grading information]]
-
+* [[Mass modification tools]]
 
 **Sealed**
 * [[add Sealed item]]
@@ -44,16 +44,25 @@ Magic Desktop Companion
 * [[Dashlet]]
 
 **Shops**
-* [[Create your transactions]]
+* [[Create your transaction]]
 * [[import orders]]
 * [[Manage contacts]]
-* [[Manage your external webshop]]
+* [[Manage your external webshop]] _DEV_
+* [[Configure your embbeded webshop]]
+
 
 **Builder**
 * [[create your own cards]]
 
-**Rss**
+**News**
 * [[keep information about your favorite website]]
+
+**Announces**
+* [[create online announce]]
+
+**Scripting**
+* [[create some script]]
+
 
 **Servers**
 * [[MTGDesktop Companion from web services]]

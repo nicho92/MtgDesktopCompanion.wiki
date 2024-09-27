@@ -49,7 +49,7 @@ Add accounts for various connections into MTG Companion. See [[Configuring exter
 
 ### Networks
 * Answer or not on online's user query.
-* Connect to lastest [[activeMQ]] server at startup
+* Connect to lastest [[SERVER activeMQ]] server at startup
 
 
 ### Site
@@ -76,4 +76,4 @@ Add accounts for various connections into MTG Companion. See [[Configuring exter
 
 This tab contains a list of servers and their status. You can start and stop servers from this screen by pressing the button next to it. Error information will show in the box next to the server. If the server is greyed out you will need to activate the module for the server in the Plugins -> Servers tab.
 
-Check the [[Servers]] page for more information on server.
+Check the [Servers](Plugins#server) page for more information on server.
