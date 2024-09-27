@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 org.quartz.plugin.jobInitializer.failOnFileNotFound|don't startup if any error on the jobs initialization|Boolean|true|[true,false]|
 org.quartz.threadPool.threadCount|number of thread in the pool|Number|3|[Any value from 1]|

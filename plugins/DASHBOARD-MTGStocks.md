@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 GET_FOIL|load foil prices|Boolean|false|[true,false]|
 INTEREST_TYPE|select if you want price from market or average|Text|week|[MARKET,AVERAGE]|

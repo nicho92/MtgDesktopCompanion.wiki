@@ -12,6 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 ARENA_LOG_FILE|File where is stored data|Text|$USER_HOME\AppData\LocalLow\Wizards Of The Coast\MTGA\Player.log||

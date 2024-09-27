@@ -12,6 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 DIRECTORY|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion.test\data\privateSets||

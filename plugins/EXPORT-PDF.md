@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 PRINT_CUT_LINE|mark the cutline between cards|Boolean|false|[true,false]|
 SPACE|set padding between cards|Number|0|[Any value from 0]|

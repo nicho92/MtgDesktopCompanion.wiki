@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 THREAD_PAUSE|Timeout in minute between each query. Used when external source block for ddos|Number|2000|[Any value from 2000]|
 TIMEOUT_MINUTE|Timeout in minute when server will do the job|Number|1440|[Any value from 1]|

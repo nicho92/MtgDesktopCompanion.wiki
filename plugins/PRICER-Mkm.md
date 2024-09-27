@@ -12,6 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 EXPIRE_FILE_DAYS|Number of day when the file will be updated|Number|1|[Any value from 1]|

@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 WEB_ENABLE|set to true to enable web console|Boolean|true|[true,false]|
 PASS|password of the connected user|Text|pass||

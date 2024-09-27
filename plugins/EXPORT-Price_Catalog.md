@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 PRICER|select pricer to pull price. See [Pricer plugins](Plugins#pricer)|Text|mkm||
 PROPERTIES_CARD|choose cards attributs you want to export. Separated by comma|Text|name,edition,number,types,border,frameEffects||

@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 SLEEVE_ID|The Sleeve ID|Number|0||
 SHARED|Mark the deck as shared|Boolean|false|[true,false]|

@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 COPYRIGHT|Bottom card information|Text|(c)2024-Wizards of the coast||
 LAYOUT_OLD_MODERN|choose the layout of the card|Text|modern|[old,modern]|

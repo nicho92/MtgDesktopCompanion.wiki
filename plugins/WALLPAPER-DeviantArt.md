@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 MATURE|set to true if you want to return mature content|Boolean|false|[true,false]|
 LIMIT|Max results to return|Number|50|[Any value between 5 and 150]|

@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 jcs.default.cacheattributes.MemoryCacheName||Text|org.apache.commons.jcs.engine.memory.lru.LRUMemoryCache||
 jcs.default.elementattributes.IsRemote|By default, can elements in this region be sent to a remote cache if one is available.|Boolean|true|[true,false]|

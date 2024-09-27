@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 KEYSTORE_URI|location of certificate keystore|Text|$USER_HOME\.magicDeskCompanion.test\data\jetty.jks||
 AUTOSTART|Run server at startup|Boolean|false|[true,false]|

@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 FROM|the sender email.|Text|me@server.com||
 SMTP|the smtp server name or ip|Text|smtp.server.com||

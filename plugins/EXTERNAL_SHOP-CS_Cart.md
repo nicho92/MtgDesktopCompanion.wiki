@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 ID_PAYMENT_VISA|default id payment for VISA|Text|||
 ID_CATEG_DRAFT_PACK|default id category for 3 boosters pack|Text|||

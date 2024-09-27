@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 MAP_CATEG_TYPE|set mapping for category with type of product|Text|SEALED=,CARD=,BOX=,BOOSTER=,LOTS=,BUNDLE=,STARTER=,SET=,CONSTRUCTPACK=,PRERELEASEPACK=,CHALLENGERDECK=,FATPACK=,DECK=,COMMANDER_DECK=,CASE=,DRAFT_PACK=,WELCOME=||
 

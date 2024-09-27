@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 PASS|password of user to connect|Text|redispw||
 PORT|listening port of the redis server|Number|6379|[Any value between 1024 and 65535]|

@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 MAX_RESULT|max results|Number|25|[Any value from 5]|
 LOG|Enable twitter's api log|Boolean|false|[true,false]|

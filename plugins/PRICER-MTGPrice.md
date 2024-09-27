@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 MAX|Max results to return|Number|5|[Any value from 1]|
 

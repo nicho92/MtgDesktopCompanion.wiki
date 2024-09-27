@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 dataSource.prepStmtCacheSqlLimit|Only for MYSQL/MariaDB dao. This is the maximum length of a prepared SQL statement that the driver will cache. The MySQL default is 256. In our experience, especially with ORM frameworks like Hibernate, this default is well below the threshold of generated statement lengths.|Number|2048|[Any value from 256]|
 initializationFailTimeout|his property controls whether the pool will "fail fast" if the pool cannot be seeded with an initial connection successfully. Any positive number is taken to be the number of milliseconds to attempt to acquire an initial connection; the application thread will be blocked during this period. If a connection cannot be acquired before this timeout occurs, an exception will be thrown.A value less than zero will bypass any initial connection attempt, and the pool will start immediately while trying to obtain connections in the backgroun|Number|1|[-1,0,1]|

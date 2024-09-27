@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 WINDOW|Change the date range of the request if the sort is top|Text|all|[day, week,month,year,all]|
 SORT|The default sorter of the results|Text|time|[time,viral,top]|

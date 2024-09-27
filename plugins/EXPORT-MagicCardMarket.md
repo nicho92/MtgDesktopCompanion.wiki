@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 QUALITY|Default quality of uploaded card|Text|GD|[MT,NM,EX,GD,LP,PL,PO]|
 MAX_WANTLIST_SIZE|Max size of want list|Number|150|[Any value between 2 and 150]|

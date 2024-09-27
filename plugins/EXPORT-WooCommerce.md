@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 CATEGORY_ID|Woocommerce category id you want to import|Text|||
 STOCK_MANAGEMENT|enable (or note) the stock management of the product|Boolean|true|[true,false]|

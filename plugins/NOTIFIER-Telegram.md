@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 CHANNEL|ID of the channel where notification is send. See https://neliosoftware.com/content/help/how-do-i-get-the-channel-id-in-telegram/ to get this information|Text|||
 

@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 PASS|password of the connected user|Text|||
 SERVERPORT|listening port of the database|Number|8080|[Any value between 1024 and 65535]|

@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 DIRECTORY|File where is stored data|Text|$USER_HOME\.magicDeskCompanion.test\data\cachePics||
 FORMAT|File format where image are saved|Text|png|[PNG,JPG,BMP]|

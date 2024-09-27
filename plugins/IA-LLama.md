@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 TEMPERATURE|You can think of temperature like randomness, with 0 being least random (or most deterministic) and 2 being most random (least deterministic)|Number|0|[Any value between 0 and 2]|
 MAX_TOKEN|Maximum size of the prompt|Number|2000|[Any value between 50 and 5000]|

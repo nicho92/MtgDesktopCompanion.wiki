@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 PORT|listening port for webserver|Number|8778|[Any value from 80]|
 PASS|password for the user allowed to connect to jolokia|Text|jolokia||

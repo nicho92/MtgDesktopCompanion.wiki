@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 LOCATION|Where you leaves|Text|Fill It||
 DCI_NUMBER|Your DCI number|Number|0000000000||

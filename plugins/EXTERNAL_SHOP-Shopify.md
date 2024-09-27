@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 DEFAULT_VENDOR||Text|MTGCompanion|[default vendor name]|
 SET_OPTION_NUMBER||Number|2|[set category number]|

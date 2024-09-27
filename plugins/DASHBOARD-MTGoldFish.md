@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 FORMAT|paper = price of physical cards, online= price of MTGO cards|Text|paper|[paper,online]|
 DAILY_WEEKLY|wow = shakes of the week, dod = shakes of the days|Text|wow|[wow,dod]|

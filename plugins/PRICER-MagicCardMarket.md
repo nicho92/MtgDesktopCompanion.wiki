@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 COMMONCHECK|set to true if you want to check price of common rarity cards|Boolean|false|[true,false]|
 AUTOMATIC_ADD_CARD_ALERT|set to true if you want to automaticaly add product to your online cart when card is found|Boolean|false|[true,false]|

@@ -12,7 +12,7 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 ACTOR|filter orders you bought or sell |Text|seller|[seller,buyer]|
 STATE|filter states of orders to import. Separated by comma|Text|paid|[bought,paid,sent,received,lost,cancelled]|

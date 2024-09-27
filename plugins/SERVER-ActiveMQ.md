@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Value|
+| Key | Description | Type | Default Value | Allowed Values|
 | ------- | ------------------ |-------|-------|-------|
 ADRESSES|defaults adresses of messaging|Text|trade,news||
 AUTOSTART|Run server at startup|Boolean|false|[true,false]|
