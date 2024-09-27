@@ -14,7 +14,6 @@ Magic Desktop Companion
 * [[import deck]]
 * [[export your deck]]
 * [[create a deck from draft]]
-* [[check your stock]]
 
 
 **Game**
