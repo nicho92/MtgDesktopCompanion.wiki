@@ -28,7 +28,7 @@ all below plugins are configured in [configuration / Import/export](https://gith
 
 # Import from manual text
 
-![image](https://github.com/user-attachments/assets/17f13266-08ec-41ec-960a-645021707da7) use [[Manual]] plugin for import
+![image](https://github.com/user-attachments/assets/17f13266-08ec-41ec-960a-645021707da7) use [[EXPORT Manual]] plugin for import
 
 
 
