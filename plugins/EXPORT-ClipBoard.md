@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/ClipBoard.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/ClipBoard.conf
 
 Category :EXPORT
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-CLEAN_AFTER_IMPORT : _Boolean_ : true
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+CLEAN_AFTER_IMPORT| set to true if you want to empty the clipboard after import|Boolean|true|[true,false]|

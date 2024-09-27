@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/provider/ScryFall.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/provider/ScryFall.conf
 
 Category :PROVIDER
 
@@ -12,7 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-LOAD_RULING : _Boolean_ : false
-
-MULTILANG : _Boolean_ : false
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+LOAD_RULING|Set to true if you want to load rulings data. take longer time to load|Boolean|false|[true,false]|

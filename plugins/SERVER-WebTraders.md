@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/server/WebTraders.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/server/WebTraders.conf
 
 Category :SERVER
 
@@ -12,21 +12,14 @@ Need Authenticator : No
 
 # Configure the plugin
 
-KEYSTORE_URI : _Text_ : $USER_HOME\.magicDeskCompanion\data\jetty.jks
-
-AUTOSTART : _Boolean_ : false
-
-SERVER-SSL-PORT : _Number_ : 443
-
-SERVER-PORT : _Number_ : 80
-
-REST_BACKEND_URI : _Url_ : http://localhost:8080
-
-KEYSTORE_PASS : _Text_ : changeit
-
-ALLOW_LIST_DIR : _Boolean_ : false
-
-JSONSERVER_START : _Boolean_ : true
-
-SSL_ENABLED : _Boolean_ : false
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+KEYSTORE_URI|location of certificate keystore|Text|$USER_HOME\.magicDeskCompanion.test\data\jetty.jks||
+AUTOSTART|Run server at startup|Boolean|false|[true,false]|
+SERVER-SSL-PORT|listening port for https|Number|443|[Any value from 443]|
+SERVER-PORT|listening port for webserver|Number|80|[Any value from 80]|
+REST_BACKEND_URI|frontal endpoint of Json Http Server|Url|http://localhost:8080||
+KEYSTORE_PASS|password for the keystore|Text|changeit||
+ALLOW_LIST_DIR|alow root directory listing|Boolean|false|[true,false]|
+JSONSERVER_START|Run Json Http server on startup.|Boolean|true|[true,false]|
+SSL_ENABLED|Run server with ssl|Boolean|false|[true,false]|

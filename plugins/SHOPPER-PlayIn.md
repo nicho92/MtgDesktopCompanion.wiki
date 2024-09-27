@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/shopper/PlayIn.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/shopper/PlayIn.conf
 
 Category :SHOPPER
 

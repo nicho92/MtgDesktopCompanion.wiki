@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/grading/CGC.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/grading/CGC.conf
 
 Category :GRADING
 

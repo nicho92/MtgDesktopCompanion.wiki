@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/dashboard/MTGPrice.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/dashboard/MTGPrice.conf
 
 Category :DASHBOARD
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PERIOD : _Text_ : WEEKLY
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PERIOD|choose periode for cards update WEEKLY or DAILY|Text|WEEKLY||

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/tracking/UPS.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/tracking/UPS.conf
 
 Category :TRACKING
 

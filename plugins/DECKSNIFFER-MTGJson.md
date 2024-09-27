@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MTGJson.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/MTGJson.conf
 
 Category :DECKSNIFFER
 

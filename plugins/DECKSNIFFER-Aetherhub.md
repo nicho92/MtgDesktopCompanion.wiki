@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/Aetherhub.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/Aetherhub.conf
 
 Category :DECKSNIFFER
 

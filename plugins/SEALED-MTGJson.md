@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/sealed/MTGJson.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/sealed/MTGJson.conf
 
 Category :SEALED
 

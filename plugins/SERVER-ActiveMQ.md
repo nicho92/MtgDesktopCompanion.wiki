@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/server/ActiveMQ.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/server/ActiveMQ.conf
 
 Category :SERVER
 
@@ -12,17 +12,12 @@ Need Authenticator : No
 
 # Configure the plugin
 
-ADRESSES : _Text_ : trade,news
-
-AUTOSTART : _Boolean_ : false
-
-LISTENERS_TCP : _Text_ : tcp://172.30.160.1:61616
-
-SECURITY_ENABLED : _Boolean_ : false
-
-ENABLE_JMX_MNG : _Boolean_ : true
-
-RETENTION_DAYS : _Number_ : 7
-
-LOG_DIR : _Text_ : $USER_HOME\.magicDeskCompanion\data\activemq
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+ADRESSES|defaults adresses of messaging|Text|trade,news||
+AUTOSTART|Run server at startup|Boolean|false|[true,false]|
+LISTENERS_TCP|listening endoints.Separated by comma|Text|tcp://172.20.224.1:61616||
+SECURITY_ENABLED|Sets whether security is enabled for this server.|Boolean|false|[true,false]|
+ENABLE_JMX_MNG|enable the jmx console management|Boolean|true|[true,false]|
+RETENTION_DAYS|retention days for the log|Number|7|[Any value from 1]|
+LOG_DIR|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion.test\data\activemq||

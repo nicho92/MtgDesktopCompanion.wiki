@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/Manual.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/Manual.conf
 
 Category :EXPORT
 

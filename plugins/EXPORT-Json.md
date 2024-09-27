@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/Json.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/Json.conf
 
 Category :EXPORT
 

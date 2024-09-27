@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/LotusNoir.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/LotusNoir.conf
 
 Category :DECKSNIFFER
 
@@ -12,7 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-MAX_PAGE : _Number_ : 2
-
-URL : _Url_ : http://www.lotusnoir.info/magic/decks/
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+MAX_PAGE|number of page to query|Number|2|[Any value between 1 and 10]|

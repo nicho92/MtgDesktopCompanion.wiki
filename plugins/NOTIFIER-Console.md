@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/notifier/Console.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/notifier/Console.conf
 
 Category :NOTIFIER
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/Image.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/Image.conf
 
 Category :EXPORT
 
@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-SORTER : _Text_ : ColorSorter
-
-FORMAT : _Text_ : png
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+FORMAT|File format for the image|Text|PNG|[PNG,JPG]|
+SORTER|how is sorted your export|Text|ColorSorter|[ColorSorter,CardNameSorter,NumberSorter,RaritySorter,TypesSorter,CmcSorter]|

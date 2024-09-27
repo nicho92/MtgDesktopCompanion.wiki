@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/Price Catalog.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/Price Catalog.conf
 
 Category :EXPORT
 
@@ -12,9 +12,9 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PRICER : _Text_ : mkm
-
-PROPERTIES_CARD : _Text_ : name,edition,number,types,border,frameEffects
-
-DECIMAL_SEPARATOR : _Text_ : ,
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PRICER|select pricer to pull price. See [Pricer plugins](Plugins#pricer)|Text|mkm||
+PROPERTIES_CARD|choose cards attributs you want to export. Separated by comma|Text|name,edition,number,types,border,frameEffects||
+DECIMAL_SEPARATOR|Decimal separator format|Text|,||
+SEPARATOR|Item separator used for export|Text|,||

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/news/MagicCorporation.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/news/MagicCorporation.conf
 
 Category :NEWS
 
@@ -12,7 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PAGINATION : _Number_ : 15
-
-SITE : _Url_ : http://www.magiccorporation.com/
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PAGINATION|number of item by page|Number|15|[Any value between 2 and 20]|

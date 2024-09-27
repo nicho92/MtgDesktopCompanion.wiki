@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/notifier/Telegram.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/notifier/Telegram.conf
 
 Category :NOTIFIER
 
@@ -12,8 +12,9 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-CHANNEL : _Text_ : 
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+CHANNEL|ID of the channel where notification is send. See https://neliosoftware.com/content/help/how-do-i-get-the-channel-id-in-telegram/ to get this information|Text|||
 
 
 # Configure the authenticator

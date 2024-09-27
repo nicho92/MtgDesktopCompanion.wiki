@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/pricer/MTGPrice.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/pricer/MTGPrice.conf
 
 Category :PRICER
 
@@ -12,12 +12,9 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-WEBSITE : _Url_ : https://www.mtgprice.com/
-
-MAX : _Number_ : 5
-
-WS_URL : _Url_ : https://www.mtgprice.com/api
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+MAX|Max results to return|Number|5|[Any value from 1]|
 
 
 # Configure the authenticator

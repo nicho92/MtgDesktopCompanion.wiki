@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/dao/MongoDB.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/dao/MongoDB.conf
 
 Category :DAO
 
@@ -12,17 +12,12 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PARAMETERS : _Text_ : 
-
-SERVERPORT : _Text_ : 27017
-
-SERVERNAME : _Text_ : localhost
-
-DRIVER : _Text_ : mongodb://
-
-DB_NAME : _Text_ : mtgdesktopcompanion
-
-LOGIN : _Text_ : login
-
-PASS : _Text_ : 
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PASS|password of the connected user|Text|||
+SERVERPORT|listening port of the database|Number|27017|[Any value between 1024 and 65535]|
+DRIVER|Mongo server protocol. Use mongodb:// for standard network. Use mongodb+srv:// for atlas|Text|mongodb://|[mongodb://,mongodb+srv://]|
+DB_NAME|database name|Text|mtgdesktopcompanion||
+LOGIN|user allowed to connect to the database|Text|login||
+PARAMETERS|MongoDB parameters append to the url|Text|||
+SERVERNAME|servername or ip of the server|Text|localhost||

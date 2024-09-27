@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/grading/MagicCardMarket.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/grading/MagicCardMarket.conf
 
 Category :GRADING
 

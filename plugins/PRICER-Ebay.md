@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/pricer/Ebay.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/pricer/Ebay.conf
 
 Category :PRICER
 
@@ -12,14 +12,12 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-MAX : _Number_ : 10
-
-CCG_CATEG_ID : _Number_ : 183454
-
-EBAY_MARKETPLACE : _Text_ : EBAY_US
-
-FIXEDPRICE_ONLY : _Boolean_ : false
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+EBAY_MARKETPLACE|choose country market place. Type EBAY_XXX where is is the country code|Text|EBAY_US|[EBAY_AT,EBAY_AU,EBAY_BE,EBAY_CA,EBAY_CH,EBAY_DE,EBAY_ES,EBAY_FR,EBAY_GB,EBAY_HK,EBAY_IE,EBAY_IT,EBAY_NL,EBAY_PL,EBAY_SG,EBAY_US]|
+CCG_CATEG_ID|The id of TCG ebay category|Number|183454|[Any value from -1]|
+MAX|max results to return|Number|10|[Any value from 5]|
+FIXEDPRICE_ONLY|chose if you want to filter to fixed price items|Boolean|false|[true,false]|
 
 
 # Configure the authenticator

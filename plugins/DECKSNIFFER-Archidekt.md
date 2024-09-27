@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/Archidekt.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/Archidekt.conf
 
 Category :DECKSNIFFER
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PAGE_SIZE : _Number_ : 50
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PAGE_SIZE|number of items per page to query|Number|50|[Any value between 50 and 100]|

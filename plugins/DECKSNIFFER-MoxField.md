@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MoxField.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/MoxField.conf
 
 Category :DECKSNIFFER
 

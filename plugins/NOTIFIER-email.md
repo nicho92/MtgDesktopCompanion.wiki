@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/notifier/email.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/notifier/email.conf
 
 Category :NOTIFIER
 
@@ -12,17 +12,12 @@ Need Authenticator : No
 
 # Configure the plugin
 
-SMTP_LOGIN : _Text_ : login
-
-PORT : _Number_ : 25
-
-SEND_TO : _Text_ : you@server.com
-
-SMTP : _Text_ : smtp.server.com
-
-FROM : _Text_ : me@server.com
-
-SSL : _Boolean_ : true
-
-SMTP_PASS : _Text_ : password
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+FROM|the sender email.|Text|me@server.com||
+SMTP|the smtp server name or ip|Text|smtp.server.com||
+SEND_TO|the destination mail for notification|Text|you@server.com||
+PORT|the smtp port|Number|25|[Any value from 25]|
+SMTP_LOGIN|allowed user for the smtp server|Text|login||
+SMTP_PASS|password for the authentication|Text|password||
+SSL|the smtp server use SSL|Boolean|true|[true,false]|

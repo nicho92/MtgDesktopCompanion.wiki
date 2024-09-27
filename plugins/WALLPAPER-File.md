@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/wallpaper/File.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/wallpaper/File.conf
 
 Category :WALLPAPER
 
@@ -12,7 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PREF_SIZE : _Text_ : 
-
-DIRECTORY : _Text_ : .
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+DIRECTORY|Directory where are stored files|Text|D:\programmation\GIT\MtgDesktopCompanion\.||

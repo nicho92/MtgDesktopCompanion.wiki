@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/token/Cockatrice.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/token/Cockatrice.conf
 
 Category :TOKEN
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-URL : _Url_ : https://raw.githubusercontent.com/Cockatrice/Magic-Token/master/tokens.xml
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+URL|The url where the cockatrice tokens file is stored|Url|https://raw.githubusercontent.com/Cockatrice/Magic-Token/master/tokens.xml||

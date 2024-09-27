@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/dao/TrinoDB.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/dao/TrinoDB.conf
 
 Category :DAO
 
@@ -12,15 +12,11 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PASS : _Text_ : 
-
-SERVERPORT : _Number_ : 8080
-
-DB_NAME : _Text_ : catalog/schema
-
-LOGIN : _Text_ : trino
-
-PARAMS : _Text_ : 
-
-SERVERNAME : _Text_ : localhost
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PASS|password of the connected user|Text|||
+SERVERPORT|listening port of the database|Number|8080|[Any value between 1024 and 65535]|
+DB_NAME|database name|Text|catalog/schema||
+LOGIN|user allowed to connect to the database|Text|trino||
+PARAMS|JDBC parameters append to the url|Text|||
+SERVERNAME|server name or ip where database is stored|Text|localhost||

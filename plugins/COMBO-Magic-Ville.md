@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/combo/Magic-Ville.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/combo/Magic-Ville.conf
 
 Category :COMBO
 

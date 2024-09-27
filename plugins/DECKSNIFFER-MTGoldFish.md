@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MTGoldFish.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/MTGoldFish.conf
 
 Category :DECKSNIFFER
 
@@ -12,11 +12,8 @@ Need Authenticator : No
 
 # Configure the plugin
 
-MAX_PAGE : _Number_ : 2
-
-METAGAME : _Boolean_ : false
-
-URL : _Url_ : https://www.mtggoldfish.com/
-
-SUPPORT : _Text_ : paper
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+MAX_PAGE|number of page to query|Number|2|[Any value between 1 and 10]|
+SUPPORT|get physical decks or MTGO|Text|paper|[paper,online]|
+METAGAME|load metagames deck (true) or user's deck (false)|Boolean|false|[true,false]|

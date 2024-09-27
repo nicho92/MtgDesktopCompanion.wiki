@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/Yaml.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/Yaml.conf
 
 Category :EXPORT
 

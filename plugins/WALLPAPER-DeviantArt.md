@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/wallpaper/DeviantArt.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/wallpaper/DeviantArt.conf
 
 Category :WALLPAPER
 
@@ -12,10 +12,10 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-MATURE : _Boolean_ : false
-
-LIMIT : _Number_ : 50
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+MATURE|set to true if you want to return mature content|Boolean|false|[true,false]|
+LIMIT|Max results to return|Number|50|[Any value between 5 and 150]|
 
 
 # Configure the authenticator

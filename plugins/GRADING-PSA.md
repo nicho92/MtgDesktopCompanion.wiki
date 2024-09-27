@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/grading/PSA.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/grading/PSA.conf
 
 Category :GRADING
 

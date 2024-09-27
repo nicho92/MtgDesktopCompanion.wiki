@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/server/MXBean Server.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/server/MXBean Server.conf
 
 Category :SERVER
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-AUTOSTART : _Boolean_ : false
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+AUTOSTART|Run server at startup|Boolean|false|[true,false]|

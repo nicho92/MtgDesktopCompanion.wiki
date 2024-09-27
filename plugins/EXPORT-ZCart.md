@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/ZCart.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/ZCart.conf
 
 Category :EXPORT
 
@@ -12,9 +12,8 @@ Need Authenticator : No
 
 # Configure the plugin
 
-ACTIVE : _Boolean_ : TRUE
-
-SEPARATOR : _Text_ : ,
-
-CATEGORY_CARD_ID : _Text_ : 1
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+ACTIVE|set product active or not|Boolean|true|[true,false]|
+SEPARATOR|Item separator used for export|Text|,||
+CATEGORY_CARD_ID|set default category|Number|1||

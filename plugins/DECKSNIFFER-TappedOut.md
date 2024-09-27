@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/TappedOut.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/TappedOut.conf
 
 Category :DECKSNIFFER
 

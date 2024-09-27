@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/pricer/Parkage.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/pricer/Parkage.conf
 
 Category :PRICER
 

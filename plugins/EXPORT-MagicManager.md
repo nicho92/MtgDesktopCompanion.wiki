@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/MagicManager.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/MagicManager.conf
 
 Category :EXPORT
 
@@ -12,7 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-SEPARATOR : _Text_ : ,
-
-MAX_ITEMS : _Number_ : 2000
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+SEPARATOR|Item separator used for export|Text|,||

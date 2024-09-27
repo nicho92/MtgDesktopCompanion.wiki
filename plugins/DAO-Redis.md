@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/dao/Redis.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/dao/Redis.conf
 
 Category :DAO
 
@@ -12,11 +12,9 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PORT : _Number_ : 6379
-
-SERVER : _Text_ : localhost
-
-PASS : _Text_ : redispw
-
-LOGIN : _Text_ : default
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PASS|password of user to connect|Text|redispw||
+PORT|listening port of the redis server|Number|6379|[Any value between 1024 and 65535]|
+SERVER|servername of ip of the server|Text|localhost||
+LOGIN|username allowed to connect|Text|default||

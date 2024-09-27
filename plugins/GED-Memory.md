@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/ged/Memory.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/ged/Memory.conf
 
 Category :GED
 

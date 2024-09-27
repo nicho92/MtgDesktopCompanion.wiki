@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/server/Qwartz.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/server/Qwartz.conf
 
 Category :SERVER
 
@@ -12,19 +12,13 @@ Need Authenticator : No
 
 # Configure the plugin
 
-org.quartz.plugin.jobInitializer.failOnFileNotFound : _Boolean_ : true
-
-org.quartz.threadPool.threadCount : _Number_ : 3
-
-org.quartz.plugin.jobInitializer.class : _Text_ : org.quartz.plugins.xml.XMLSchedulingDataProcessorPlugin
-
-AUTOSTART : _Boolean_ : false
-
-org.quartz.scheduler.instanceName : _Text_ : MTGCompanion-schedule
-
-org.quartz.plugin.jobInitializer.scanInterval : _Number_ : 60
-
-org.quartz.plugin.jobInitializer.fileNames : _Text_ : $USER_HOME\.magicDeskCompanion\data\quartz-config.xml
-
-org.quartz.jobStore.class : _Text_ : org.quartz.simpl.RAMJobStore
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+org.quartz.plugin.jobInitializer.failOnFileNotFound|don't startup if any error on the jobs initialization|Boolean|true|[true,false]|
+org.quartz.threadPool.threadCount|number of thread in the pool|Number|3|[Any value from 1]|
+org.quartz.plugin.jobInitializer.class|Class implementation of config file processor|Text|org.quartz.plugins.xml.XMLSchedulingDataProcessorPlugin||
+AUTOSTART|Run server at startup|Boolean|false|[true,false]|
+org.quartz.scheduler.instanceName|the instance name of qwartz|Text|MTGCompanion-schedule||
+org.quartz.plugin.jobInitializer.scanInterval|Timeout in second where new jobs are scanned|Number|60|[Any value from 10]|
+org.quartz.plugin.jobInitializer.fileNames|path to the config file|Text|$USER_HOME\.magicDeskCompanion.test\data\quartz-config.xml||
+org.quartz.jobStore.class|class implementation used for the jobs|Text|org.quartz.simpl.RAMJobStore||

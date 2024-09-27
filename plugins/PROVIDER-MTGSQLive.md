@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/provider/MTGSQLive.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/provider/MTGSQLive.conf
 
 Category :PROVIDER
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-FORCE_RELOAD : _Boolean_ : false
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+FORCE_RELOAD|force data reloading at initialisation. Will be back to false after update|Boolean|false|[true,false]|

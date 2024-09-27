@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/PDF.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/PDF.conf
 
 Category :EXPORT
 
@@ -12,9 +12,8 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PRINT_CUT_LINE : _Boolean_ : true
-
-AUTHOR : _Text_ : nicol
-
-SPACE : _Number_ : 0
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PRINT_CUT_LINE|mark the cutline between cards|Boolean|false|[true,false]|
+SPACE|set padding between cards|Number|0|[Any value from 0]|
+AUTHOR| the Author of the PDF File|Text|nicol||

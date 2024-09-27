@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/pricer/Magic-Ville.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/pricer/Magic-Ville.conf
 
 Category :PRICER
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-MAX : _Number_ : 5
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+MAX|max results to return|Number|5|[Any value between 1 and 25]|

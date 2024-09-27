@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/dao/h2.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/dao/h2.conf
 
 Category :DAO
 
@@ -12,21 +12,14 @@ Need Authenticator : No
 
 # Configure the plugin
 
-WEB_ENABLE : _Boolean_ : true
-
-PASS : _Text_ : pass
-
-SERVERPORT : _Text_ : 
-
-MODE : _Text_ : file
-
-WEB_PORT : _Number_ : 8082
-
-DB_NAME : _Text_ : mtgdesktopclient
-
-LOGIN : _Text_ : SA
-
-PARAMS : _Text_ : 
-
-SERVERNAME : _Text_ : $USER_HOME\.magicDeskCompanion\data
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+WEB_ENABLE|set to true to enable web console|Boolean|true|[true,false]|
+PASS|password of the connected user|Text|pass||
+SERVERPORT|listening port of the database|Text||[Any value between 1024 and 65535]|
+MODE|select storage mode. File will persiste data on drive, mem will store data in memory|Text|file|[file,mem]|
+WEB_PORT|set web console port if enable|Number|8082|[Any value between 1024 and 65535]|
+DB_NAME|database name|Text|mtgdesktopclient||
+LOGIN|user allowed to connect to the database|Text|SA||
+PARAMS|JDBC parameters append to the url|Text|||
+SERVERNAME|server name or ip where database is stored|Text|$USER_HOME\.magicDeskCompanion.test\data||

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/strategy/Full Scan.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/strategy/Full Scan.conf
 
 Category :STRATEGY
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-DATA : _Text_ : $USER_HOME\.magicDeskCompanion\data\recog
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+DATA|File where is stored data|Text|$USER_HOME\.magicDeskCompanion.test\data\recog||

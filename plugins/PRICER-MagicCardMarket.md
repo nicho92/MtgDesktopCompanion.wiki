@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/pricer/MagicCardMarket.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/pricer/MagicCardMarket.conf
 
 Category :PRICER
 
@@ -12,22 +12,16 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-COMMONCHECK : _Boolean_ : false
-
-AUTOMATIC_ADD_CARD_ALERT : _Boolean_ : false
-
-MAX : _Number_ : 10
-
-IS_EXACT : _Text_ : 
-
-LANGUAGE_ID : _Text_ : 
-
-MIN_CONDITION : _Text_ : 
-
-FILTER_COUNTRY : _Text_ : EN,FR
-
-USER_ARTICLE : _Boolean_ : true
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+COMMONCHECK|set to true if you want to check price of common rarity cards|Boolean|false|[true,false]|
+AUTOMATIC_ADD_CARD_ALERT|set to true if you want to automaticaly add product to your online cart when card is found|Boolean|false|[true,false]|
+MAX|Max result to return|Number|10|[Any value between 1 and 20]|
+IS_EXACT|set to 1 f you want to search with the exact cardname|Text||[,1]|
+LANGUAGE_ID|1 - English, 2 - French, 3 - German,4 - Spanish, 5 - Italian,6 - Simplified Chinese,7 - Japanese, 8 - Portuguese, 9 - Russian,10 - Korean,11 - Traditional Chinese|Number|1|[Any value between 1 and 11]|
+MIN_CONDITION||Text|Minimum condition for filter.  (MT for Mint > NM for Near Mint > EX for Exellent > GD for Good > LP for Light Played > PL for Played > PO for Poor). Separated by comma|[MT,NM,EX,EX,GD,LP,PL,PO]|
+FILTER_COUNTRY| Filter users country for results. Separated by comma|Text|EN,FR||
+USER_ARTICLE|Set to true if you want to check prices from users stock. False will return average|Boolean|true|[true,false]|
 
 
 # Configure the authenticator

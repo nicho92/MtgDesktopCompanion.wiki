@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/CardTrader WantList.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/CardTrader WantList.conf
 
 Category :EXPORT
 

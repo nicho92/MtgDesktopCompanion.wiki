@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/CSV.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/CSV.conf
 
 Category :EXPORT
 
@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-SEPARATOR : _Text_ : ;
-
-extraProperties : _Text_ : id,cost,supertypes,types,subtypes,layout,showCase,fullArt,extendedArt
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+SEPARATOR|Item separator used for export|Text|;||
+extraProperties|choose cards extra attributs you want to export. Separated by comma|Text|id,cost,supertypes,types,subtypes,layout,showCase,fullArt,extendedArt||

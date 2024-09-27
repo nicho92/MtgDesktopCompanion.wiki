@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/wallpaper/Imgur.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/wallpaper/Imgur.conf
 
 Category :WALLPAPER
 
@@ -12,10 +12,10 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-SORT : _Text_ : time
-
-WINDOW : _Text_ : all
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+WINDOW|Change the date range of the request if the sort is top|Text|all|[day, week,month,year,all]|
+SORT|The default sorter of the results|Text|time|[time,viral,top]|
 
 
 # Configure the authenticator

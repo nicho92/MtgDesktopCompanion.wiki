@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/token/MTGJson.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/token/MTGJson.conf
 
 Category :TOKEN
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PROVIDER : _Text_ : MTGSQLive
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PROVIDER|The MTGJson provider name.|Text|MTGSQLive|[MTGSQLive,MTGJson5]|

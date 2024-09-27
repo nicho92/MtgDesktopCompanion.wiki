@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/pricer/Mypcards.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/pricer/Mypcards.conf
 
 Category :PRICER
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/editor/FunCardMaker.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/editor/FunCardMaker.conf
 
 Category :EDITOR
 
@@ -12,9 +12,8 @@ Need Authenticator : No
 
 # Configure the plugin
 
-COPYRIGHT : _Text_ : (c)2021-Wizards of the coast
-
-HYBRIDE : _Text_ : 
-
-LAYOUT_OLD_MODERN : _Text_ : modern
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+COPYRIGHT|Bottom card information|Text|(c)2024-Wizards of the coast||
+LAYOUT_OLD_MODERN|choose the layout of the card|Text|modern|[old,modern]|
+HYBRIDE|information about hybrid card|Text|||

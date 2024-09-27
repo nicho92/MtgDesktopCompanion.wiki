@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/pool/No Pool.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/pool/No Pool.conf
 
 Category :POOL
 

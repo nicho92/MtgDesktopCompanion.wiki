@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/provider/Personnal Data Set Provider.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/provider/Personnal Data Set Provider.conf
 
 Category :PROVIDER
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-DIRECTORY : _Text_ : $USER_HOME\.magicDeskCompanion\data\privateSets
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+DIRECTORY|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion.test\data\privateSets||

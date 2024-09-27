@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/news/Twitter.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/news/Twitter.conf
 
 Category :NEWS
 
@@ -12,10 +12,10 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-LOG : _Boolean_ : false
-
-MAX_RESULT : _Number_ : 25
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+MAX_RESULT|max results|Number|25|[Any value from 5]|
+LOG|Enable twitter's api log|Boolean|false|[true,false]|
 
 
 # Configure the authenticator

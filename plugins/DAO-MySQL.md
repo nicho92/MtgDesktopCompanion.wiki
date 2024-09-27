@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/dao/MySQL.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/dao/MySQL.conf
 
 Category :DAO
 
@@ -12,15 +12,11 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PASS : _Text_ : pass
-
-SERVERPORT : _Number_ : 3306
-
-DB_NAME : _Text_ : mtgdesktopclient
-
-LOGIN : _Text_ : login
-
-PARAMS : _Text_ : ?useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC&autoReconnect=true&useServerPrepStmts=TRUE
-
-SERVERNAME : _Text_ : localhost
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PASS|password of the connected user|Text|pass||
+SERVERPORT|listening port of the database|Number|3306|[Any value between 1024 and 65535]|
+DB_NAME|database name|Text|mtgdesktopclient||
+LOGIN|user allowed to connect to the database|Text|login||
+PARAMS|JDBC parameters append to the url|Text|?useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC&autoReconnect=true&useServerPrepStmts=TRUE||
+SERVERNAME|server name or ip where database is stored|Text|localhost||

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/tracking/DHL.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/tracking/DHL.conf
 
 Category :TRACKING
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-API_KEY : _Text_ : demo-key
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+API_KEY|API key|Text|demo-key||

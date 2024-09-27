@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/dao/SQLite.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/dao/SQLite.conf
 
 Category :DAO
 
@@ -12,15 +12,11 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PASS : _Text_ : pass
-
-SERVERPORT : _Text_ : 
-
-DB_NAME : _Text_ : 
-
-LOGIN : _Text_ : SA
-
-PARAMS : _Text_ : 
-
-SERVERNAME : _Text_ : $USER_HOME\.magicDeskCompanion\data\mtgcompanion.sqlite
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PASS|password of the connected user|Text|pass||
+SERVERPORT|listening port of the database|Text||[Any value between 1024 and 65535]|
+DB_NAME|database name|Text|||
+LOGIN|user allowed to connect to the database|Text|SA||
+PARAMS|JDBC parameters append to the url|Text|||
+SERVERNAME|File where is stored data|Text|$USER_HOME\.magicDeskCompanion.test\data\mtgcompanion.sqlite||

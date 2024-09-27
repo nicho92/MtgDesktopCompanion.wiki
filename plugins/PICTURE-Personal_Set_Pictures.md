@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/picture/Personal Set Pictures.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/picture/Personal Set Pictures.conf
 
 Category :PICTURE
 
@@ -12,7 +12,7 @@ Need Authenticator : No
 
 # Configure the plugin
 
-FORMAT : _Text_ : PNG
-
-PICS_DIR : _Text_ : $USER_HOME\.magicDeskCompanion\data\privateSets\pics
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+FORMAT|Image format for storage|Text|PNG|[PNG,JPG,BMP]|
+PICS_DIR|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion.test\data\privateSets\pics||

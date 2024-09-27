@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/external_shop/MagicCardMarket.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/external_shop/MagicCardMarket.conf
 
 Category :EXTERNAL_SHOP
 
@@ -12,12 +12,11 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-STATE : _Text_ : paid
-
-ACTOR : _Text_ : seller
-
-ID_GAME : _Number_ : 1
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+ACTOR|filter orders you bought or sell |Text|seller|[seller,buyer]|
+STATE|filter states of orders to import. Separated by comma|Text|paid|[bought,paid,sent,received,lost,cancelled]|
+ID_GAME|set ID Game. let 1 for MTG|Number|1|[Any value between 1 and 21]|
 
 
 # Configure the authenticator

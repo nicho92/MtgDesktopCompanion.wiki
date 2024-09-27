@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/notifier/Null.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/notifier/Null.conf
 
 Category :NOTIFIER
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/server/Json Http Server.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/server/Json Http Server.conf
 
 Category :SERVER
 
@@ -12,37 +12,22 @@ Need Authenticator : No
 
 # Configure the plugin
 
-AUTOSTART : _Boolean_ : false
-
-Access-Control-Allow-Origin : _Text_ : *
-
-THREADS : _Number_ : 8
-
-ENABLE_SSL : _Boolean_ : false
-
-INDEX_ROUTES : _Boolean_ : true
-
-KEYSTORE_PASS : _Text_ : changeit
-
-Access-Control-Allow-Headers : _Text_ : Content-Type,Authorization,X-Requested-With,Content-Length,Accept,Origin
-
-ENABLE_GZIP : _Boolean_ : true
-
-KEYSTORE_URI : _Text_ : $USER_HOME\.magicDeskCompanion\data\jetty.jks
-
-Access-Control-Request-Method : _Text_ : GET,PUT,POST,DELETE,OPTIONS
-
-BLOCKED_IPS : _Text_ : 
-
-JWT_SECRET : _Text_ : 
-
-SERVER-PORT : _Number_ : 8080
-
-PRETTY_PRINT : _Boolean_ : false
-
-TIMEOUT_CACHE_MINUTES : _Number_ : 720
-
-JWT_EXPIRATION_MINUTES : _Number_ : 60
-
-JWT_REFRESH_EXPIRATION_MINUTES : _Number_ : 21600
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+AUTOSTART|Run server at startup|Boolean|false|[true,false]|
+Access-Control-Allow-Origin|fill the Access-Control-Allow-Origin header|Text|*||
+THREADS|Max thread to run|Number|8|[Any value between 0 and 8]|
+ENABLE_SSL|set to true if you want to set the server on https. Need to feel the Keystore fields|Boolean|false|[true,false]|
+INDEX_ROUTES|set to true to enable endpoints visibility on index page|Boolean|true|[true,false]|
+KEYSTORE_PASS|password to open the keystore|Text|changeit||
+Access-Control-Allow-Headers|Fill the Access-Control-Allow-Headers header|Text|Content-Type,Authorization,X-Requested-With,Content-Length,Accept,Origin||
+ENABLE_GZIP|set to true to compress stream returned by the server|Boolean|true|[true,false]|
+KEYSTORE_URI|File where are stored certificates|Text|$USER_HOME\.magicDeskCompanion.test\data\jetty.jks||
+Access-Control-Request-Method|allow http request method, separated by comma|Text|GET,PUT,POST,DELETE,OPTIONS|[GET,PUT,POST,DELETE,OPTIONS]|
+BLOCKED_IPS|blocked IP. will return 403. Separated by comma|Text|||
+JWT_SECRET|JWT server secret token|Text|jTY6mNYssldBTYA2xIunhPhObscuYdPCULBzLfETk/A=||
+SERVER-PORT|listening port for webserver|Number|8080|[Any value from 80]|
+PRETTY_PRINT|set to true if you want to print human readable json. Set to false in production|Boolean|false|[true,false]|
+TIMEOUT_CACHE_MINUTES|Timeout in minute for server cache management|Number|720|[Any value from 0]|
+JWT_EXPIRATION_MINUTES|Expiration of the user token in minute|Number|60|[Any value from 1]|
+JWT_REFRESH_EXPIRATION_MINUTES|Expiration of the user refresh token in minutes|Number|21600|[Any value from 2]|

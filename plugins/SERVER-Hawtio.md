@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/server/Hawtio.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/server/Hawtio.conf
 
 Category :SERVER
 
@@ -12,9 +12,8 @@ Need Authenticator : No
 
 # Configure the plugin
 
-AUTOSTART : _Boolean_ : false
-
-PORT : _Number_ : 8082
-
-AUTHENTICATION : _Boolean_ : false
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PORT|listening port for webserver|Number|8082|[Any value from 80]|
+AUTOSTART|Run server at startup|Boolean|false|[true,false]|
+AUTHENTICATION|enable or not hawt authentication|Boolean|false|[true,false]|

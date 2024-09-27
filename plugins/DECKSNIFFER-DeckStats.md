@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/DeckStats.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/DeckStats.conf
 
 Category :DECKSNIFFER
 
@@ -12,9 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-URL : _Url_ : https://deckstats.net/decks/f/
-
-TIMEOUT : _Number_ : 0
-
-MAX_PAGE : _Number_ : 2
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+MAX_PAGE|number of page to query|Number|2|[Any value between 1 and 10]|

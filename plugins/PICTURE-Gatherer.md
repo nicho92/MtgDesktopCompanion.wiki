@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/picture/Gatherer.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/picture/Gatherer.conf
 
 Category :PICTURE
 
@@ -12,5 +12,5 @@ Need Authenticator : No
 
 # Configure the plugin
 
-SET_SIZE : _Text_ : medium
+Nothing to do
 

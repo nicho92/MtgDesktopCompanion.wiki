@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MTGArena.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/MTGArena.conf
 
 Category :DECKSNIFFER
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-ARENA_LOG_FILE : _Text_ : $USER_HOME\AppData\LocalLow\Wizards Of The Coast\MTGA\Player.log
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+ARENA_LOG_FILE|File where is stored data|Text|$USER_HOME\AppData\LocalLow\Wizards Of The Coast\MTGA\Player.log||

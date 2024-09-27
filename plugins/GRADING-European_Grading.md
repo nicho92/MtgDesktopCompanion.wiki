@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/grading/European Grading.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/grading/European Grading.conf
 
 Category :GRADING
 

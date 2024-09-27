@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/Cockatrice.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/Cockatrice.conf
 
 Category :EXPORT
 
@@ -12,5 +12,5 @@ Need Authenticator : No
 
 # Configure the plugin
 
-DEFAULT_PRICE : _Number_ : 0
+Nothing to do
 

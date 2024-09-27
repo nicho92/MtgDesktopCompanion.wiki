@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/tracking/La Poste.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/tracking/La Poste.conf
 
 Category :TRACKING
 
@@ -12,8 +12,9 @@ Need Authenticator : Yes
 
 # Configure the plugin
 
-LANG : _Text_ : en_EN
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+LANG|ISO code of the result|Text|en_EN||
 
 
 # Configure the authenticator

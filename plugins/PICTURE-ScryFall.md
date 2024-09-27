@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/picture/ScryFall.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/picture/ScryFall.conf
 
 Category :PICTURE
 
@@ -12,9 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-CERT_SERV : _Text_ : scryfall.com
-
-ICON_SET_SIZE : _Text_ : medium
-
-PIC_SIZE : _Text_ : large
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PIC_SIZE|Image quality to download from scryfall|Text|large|[large,normal,small]|

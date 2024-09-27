@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/Webcam.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/Webcam.conf
 
 Category :EXPORT
 

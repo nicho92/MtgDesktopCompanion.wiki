@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/DelverLens.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/DelverLens.conf
 
 Category :EXPORT
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-SEPARATOR : _Text_ : ;
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+SEPARATOR|Item separator used for export|Text|;||

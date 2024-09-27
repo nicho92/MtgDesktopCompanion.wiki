@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/notifier/DorkBox.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/notifier/DorkBox.conf
 
 Category :NOTIFIER
 
@@ -12,5 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-DARK : _Boolean_ : true
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+DARK|use dark mode|Boolean|false|[true,false]|

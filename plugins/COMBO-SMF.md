@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/combo/SMF.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/combo/SMF.conf
 
 Category :COMBO
 

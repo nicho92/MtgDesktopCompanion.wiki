@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/dao/Firebird.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/dao/Firebird.conf
 
 Category :DAO
 
@@ -12,15 +12,11 @@ Need Authenticator : No
 
 # Configure the plugin
 
-PASS : _Text_ : pass
-
-SERVERPORT : _Number_ : 3050
-
-DB_NAME : _Text_ : mtgdesktopclient
-
-LOGIN : _Text_ : SYSDBA
-
-PARAMS : _Text_ : 
-
-SERVERNAME : _Text_ : localhost
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+PASS|password of the connected user|Text|pass||
+SERVERPORT|listening port of the database|Number|3050|[Any value between 1024 and 65535]|
+DB_NAME|database name|Text|mtgdesktopclient||
+LOGIN|user allowed to connect to the database|Text|SYSDBA||
+PARAMS|JDBC parameters append to the url|Text|||
+SERVERNAME|server name or ip where database is stored|Text|localhost||

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/sealed/MTG Companion.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/sealed/MTG Companion.conf
 
 Category :SEALED
 

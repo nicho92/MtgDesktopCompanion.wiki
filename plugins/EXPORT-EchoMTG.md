@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/export/EchoMTG.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/export/EchoMTG.conf
 
 Category :EXPORT
 

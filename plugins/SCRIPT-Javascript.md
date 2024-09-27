@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/script/Javascript.conf
+File Location : $USER_HOME/.magicDeskCompanion.test/script/Javascript.conf
 
 Category :SCRIPT
 
@@ -12,7 +12,6 @@ Need Authenticator : No
 
 # Configure the plugin
 
-ENGINE : _Text_ : rhino
-
-DIR : _Text_ : $USER_HOME\.magicDeskCompanion\data\scripts
-
+| Key | Description | Type | Default Value | Allowed Value|
+| ------- | ------------------ |-------|-------|-------|
+DIR|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion.test\data\scripts||
