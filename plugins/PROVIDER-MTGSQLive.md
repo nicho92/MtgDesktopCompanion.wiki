@@ -14,4 +14,6 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-FORCE_RELOAD|force data reloading at initialisation. Will be back to false after update|Boolean|false|[true,false]|
+FORCE_RELOAD|force data reloading at initialisation. Will be back to false after update|Boolean|false|true
+false
+|

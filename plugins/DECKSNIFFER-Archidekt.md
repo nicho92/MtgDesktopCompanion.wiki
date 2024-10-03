@@ -14,4 +14,5 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-PAGE_SIZE|number of items per page to query|Number|50|[Any value between 50 and 100]|
+PAGE_SIZE|number of items per page to query|Number|50|Any value between 50 and 100
+|

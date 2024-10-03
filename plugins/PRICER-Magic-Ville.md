@@ -14,4 +14,5 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-MAX|max results to return|Number|5|[Any value between 1 and 25]|
+MAX|max results to return|Number|5|Any value between 1 and 25
+|

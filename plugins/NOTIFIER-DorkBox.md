@@ -14,4 +14,6 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-DARK|use dark mode|Boolean|false|[true,false]|
+DARK|use dark mode|Boolean|false|true
+false
+|

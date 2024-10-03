@@ -14,6 +14,12 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-FORMAT|paper = price of physical cards, online= price of MTGO cards|Text|paper|[paper,online]|
-DAILY_WEEKLY|wow = shakes of the week, dod = shakes of the days|Text|wow|[wow,dod]|
-SET_EnumExtra|if true, all extra cards will be loaded|Boolean|true|[true,false]|
+FORMAT|paper = price of physical cards, online= price of MTGO cards|Text|paper|paper
+online
+|
+DAILY_WEEKLY|wow = shakes of the week, dod = shakes of the days|Text|wow|wow
+dod
+|
+SET_EnumExtra|if true, all extra cards will be loaded|Boolean|true|true
+false
+|
