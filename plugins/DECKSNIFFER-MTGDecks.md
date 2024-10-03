@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-MAX_PAGE|number of page to query|Number|2|Any value between 1 and 10,|
+MAX_PAGE|number of page to query|Number|2|Any value between 1 and 10\\|

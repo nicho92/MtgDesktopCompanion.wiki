@@ -14,5 +14,5 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-FORMAT|File format where image are saved|Text|png|PNG,JPG,BMP,|
+FORMAT|File format where image are saved|Text|png|PNG\\JPG\\BMP\\|
 DIRECTORY|File where is stored data|Text|$USER_HOME\.magicDeskCompanion\data\cachePics||

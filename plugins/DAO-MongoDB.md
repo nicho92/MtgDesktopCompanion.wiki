@@ -15,8 +15,8 @@ Need Authenticator : No
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 PASS|password of the connected user|Text|||
-SERVERPORT|listening port of the database|Text|27017|Any value between 1024 and 65535,|
-DRIVER|Mongo server protocol. Use mongodb:// for standard network. Use mongodb+srv:// for atlas|Text|mongodb://|mongodb://,mongodb+srv://,|
+SERVERPORT|listening port of the database|Text|27017|Any value between 1024 and 65535\\|
+DRIVER|Mongo server protocol. Use mongodb:// for standard network. Use mongodb+srv:// for atlas|Text|mongodb://|mongodb://\\mongodb+srv://\\|
 DB_NAME|database name|Text|mtgdesktopcompanion||
 LOGIN|user allowed to connect to the database|Text|login||
 PARAMETERS|MongoDB parameters append to the url|Text|||

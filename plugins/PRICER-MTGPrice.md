@@ -14,7 +14,7 @@ Need Authenticator : Yes
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-MAX|Max results to return|Number|5|Any value from 1,|
+MAX|Max results to return|Number|5|Any value from 1\\|
 
 
 # Configure the authenticator

@@ -14,8 +14,8 @@ Need Authenticator : Yes
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-LIMIT|Max results to return|Number|50|Any value between 5 and 150,|
-MATURE|set to true if you want to return mature content|Boolean|false|true,false,|
+MATURE|set to true if you want to return mature content|Boolean|false|true\\false\\|
+LIMIT|Max results to return|Number|50|Any value between 5 and 150\\|
 
 
 # Configure the authenticator
