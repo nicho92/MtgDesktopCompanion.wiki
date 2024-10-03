@@ -14,10 +14,10 @@ Need Authenticator : Yes
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-EBAY_MARKETPLACE|choose country market place. Type EBAY_XXX where is is the country code|Text|EBAY_US|EBAY_AT\\EBAY_AU\\EBAY_BE\\EBAY_CA\\EBAY_CH\\EBAY_DE\\EBAY_ES\\EBAY_FR\\EBAY_GB\\EBAY_HK\\EBAY_IE\\EBAY_IT\\EBAY_NL\\EBAY_PL\\EBAY_SG\\EBAY_US\\|
-FIXEDPRICE_ONLY|chose if you want to filter to fixed price items|Boolean|false|true\\false\\|
-MAX|max results to return|Number|10|Any value from 5\\|
-CCG_CATEG_ID|The id of TCG ebay category|Number|183454|Any value from -1\\|
+FIXEDPRICE_ONLY|chose if you want to filter to fixed price items|Boolean|false|true<br>false<br>|
+MAX|max results to return|Number|10|Any value from 5<br>|
+CCG_CATEG_ID|The id of TCG ebay category|Number|183454|Any value from -1<br>|
+EBAY_MARKETPLACE|choose country market place. Type EBAY_XXX where is is the country code|Text|EBAY_US|EBAY_AT<br>EBAY_AU<br>EBAY_BE<br>EBAY_CA<br>EBAY_CH<br>EBAY_DE<br>EBAY_ES<br>EBAY_FR<br>EBAY_GB<br>EBAY_HK<br>EBAY_IE<br>EBAY_IT<br>EBAY_NL<br>EBAY_PL<br>EBAY_SG<br>EBAY_US<br>|
 
 
 # Configure the authenticator

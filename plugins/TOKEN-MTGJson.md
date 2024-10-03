@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-PROVIDER|The MTGJson provider name.|Text|MTGSQLive|MTGSQLive\\MTGJson5\\|
+PROVIDER|The MTGJson provider name.|Text|MTGSQLive|MTGSQLive<br>MTGJson5<br>|

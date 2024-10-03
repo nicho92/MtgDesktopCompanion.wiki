@@ -14,8 +14,8 @@ Need Authenticator : Yes
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-MAX_RESULT|max results|Number|25|Any value from 5\\|
-LOG|Enable twitter's api log|Boolean|false|true\\false\\|
+LOG|Enable twitter's api log|Boolean|false|true<br>false<br>|
+MAX_RESULT|max results|Number|25|Any value from 5<br>|
 
 
 # Configure the authenticator

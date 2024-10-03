@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-AUTOSTART|Run server at startup|Boolean|false|true\\false\\|
+AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|

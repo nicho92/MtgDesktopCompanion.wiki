@@ -15,7 +15,7 @@ Need Authenticator : No
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 PASS|password of the connected user|Text|||
-SERVERPORT|listening port of the database|Number|8080|Any value between 1024 and 65535\\|
+SERVERPORT|listening port of the database|Number|8080|Any value between 1024 and 65535<br>|
 DB_NAME|database name|Text|catalog/schema||
 LOGIN|user allowed to connect to the database|Text|trino||
 PARAMS|JDBC parameters append to the url|Text|||

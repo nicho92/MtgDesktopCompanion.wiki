@@ -15,11 +15,11 @@ Need Authenticator : No
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 KEYSTORE_URI|location of certificate keystore|Text|$USER_HOME\.magicDeskCompanion\data\jetty.jks||
-AUTOSTART|Run server at startup|Boolean|false|true\\false\\|
-SERVER-SSL-PORT|listening port for https|Number|443|Any value from 443\\|
-SERVER-PORT|listening port for webserver|Number|80|Any value from 80\\|
+AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
+SERVER-SSL-PORT|listening port for https|Number|443|Any value from 443<br>|
+SERVER-PORT|listening port for webserver|Number|80|Any value from 80<br>|
 REST_BACKEND_URI|frontal endpoint of Json Http Server|Url|http://localhost:8080||
 KEYSTORE_PASS|password for the keystore|Text|changeit||
-ALLOW_LIST_DIR|alow root directory listing|Boolean|false|true\\false\\|
-JSONSERVER_START|Run Json Http server on startup.|Boolean|true|true\\false\\|
-SSL_ENABLED|Run server with ssl|Boolean|false|true\\false\\|
+ALLOW_LIST_DIR|alow root directory listing|Boolean|false|true<br>false<br>|
+JSONSERVER_START|Run Json Http server on startup.|Boolean|true|true<br>false<br>|
+SSL_ENABLED|Run server with ssl|Boolean|false|true<br>false<br>|

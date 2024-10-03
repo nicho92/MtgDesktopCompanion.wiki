@@ -14,5 +14,5 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-FORMAT|File format for the image|Text|PNG|PNG\\JPG\\|
-SORTER|how is sorted your export|Text|ColorSorter|ColorSorter\\CardNameSorter\\NumberSorter\\RaritySorter\\TypesSorter\\CmcSorter\\|
+FORMAT|File format for the image|Text|PNG|PNG<br>JPG<br>|
+SORTER|how is sorted your export|Text|ColorSorter|ColorSorter<br>CardNameSorter<br>NumberSorter<br>RaritySorter<br>TypesSorter<br>CmcSorter<br>|

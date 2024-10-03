@@ -15,8 +15,8 @@ Need Authenticator : No
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 PASS|password of the connected user|Text|pass||
-SERVERPORT|listening port of the database|Text||Any value between 1024 and 65535\\|
-MODE|select storage mode. File will persiste data on drive, mem will store data in memory|Text|file|file\\mem\\|
+SERVERPORT|listening port of the database|Text||Any value between 1024 and 65535<br>|
+MODE|select storage mode. File will persiste data on drive, mem will store data in memory|Text|file|file<br>mem<br>|
 DB_NAME|database name|Text|mtgdesktopclient||
 LOGIN|user allowed to connect to the database|Text|SA||
 PARAMS|JDBC parameters append to the url|Text|;sql.lowercase_ident=true||
