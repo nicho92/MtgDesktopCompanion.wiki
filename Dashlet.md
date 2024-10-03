@@ -109,7 +109,7 @@ this dashlet use dashboard to get most played cards by format / types.
 
 ## Shopping
 
-this dashlet will search for you best prices for memory stored cards ( when you use this button ![image](https://github.com/user-attachments/assets/e48e174e-4f62-48be-8663-702f5e087ec4) ) from the selected pricer
+this dashlet will search for you best prices for memory stored cards ( when you use this button ![image](https://github.com/user-attachments/assets/e48e174e-4f62-48be-8663-702f5e087ec4) ) from the selected [pricer](Plugins#Pricer)
 
 ![image](https://github.com/user-attachments/assets/b776f331-b8d8-4368-bb14-0c7042bcd872)
 
