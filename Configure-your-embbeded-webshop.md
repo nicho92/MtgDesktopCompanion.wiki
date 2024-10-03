@@ -7,8 +7,23 @@ The configuration is stored in the $HOME/.magicDeskCompanion/webshop-conf.json c
 ![image](https://github.com/user-attachments/assets/8a804e0b-3fb4-459d-ba25-8cafa6ebfe37)
 
 
-
 # General configuration
+
+this panel is used to personnalize your website ( title, subtitle, ...) 
+
+* Site's title : Title of the site.
+* Banner's title : Used for welcome panel
+* Banner's text : a welcome message. 
+* About : message subtitle
+* Website URL : link to access your website. Fill with your DNS.
+* Analytics ID : set your Google tag access for Google Analytics.
+* Enable Portfolio : will enable portfolio on product page. Supported by [Files Plugin](Plugins#ged)
+
+
+
+
+
+
 
 # Slides for header
 
