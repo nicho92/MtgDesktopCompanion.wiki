@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/decksniffer/MTGADecks.conf
+File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MTGADecks.conf
 
 Category :DECKSNIFFER
 

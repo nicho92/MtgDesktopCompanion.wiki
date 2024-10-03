@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/editor/MtgDesign.conf
+File Location : $USER_HOME/.magicDeskCompanion/editor/MtgDesign.conf
 
 Category :EDITOR
 
@@ -13,7 +13,7 @@ Need Authenticator : Yes
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 designer|The name of the designer|Text|nicol||
 
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/CardTrader.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/CardTrader.conf
 
 Category :EXPORT
 

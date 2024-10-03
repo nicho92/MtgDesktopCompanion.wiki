@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/tracking/MondialRelay.conf
+File Location : $USER_HOME/.magicDeskCompanion/tracking/MondialRelay.conf
 
 Category :TRACKING
 

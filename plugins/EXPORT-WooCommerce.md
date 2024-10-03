@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/WooCommerce.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/WooCommerce.conf
 
 Category :EXPORT
 
@@ -13,7 +13,7 @@ Need Authenticator : Yes
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 CATEGORY_ID|Woocommerce category id you want to import|Text|||
 STOCK_MANAGEMENT|enable (or note) the stock management of the product|Boolean|true|[true,false]|
 DEFAULT_STATUT|select default status of the exported product|Text|private|[private,public]|

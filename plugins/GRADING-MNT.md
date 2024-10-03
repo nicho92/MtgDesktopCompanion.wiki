@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/grading/MNT.conf
+File Location : $USER_HOME/.magicDeskCompanion/grading/MNT.conf
 
 Category :GRADING
 

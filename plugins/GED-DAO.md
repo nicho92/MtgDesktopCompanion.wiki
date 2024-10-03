@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/ged/DAO.conf
+File Location : $USER_HOME/.magicDeskCompanion/ged/DAO.conf
 
 Category :GED
 

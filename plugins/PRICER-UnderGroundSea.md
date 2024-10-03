@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/pricer/UnderGroundSea.conf
+File Location : $USER_HOME/.magicDeskCompanion/pricer/UnderGroundSea.conf
 
 Category :PRICER
 

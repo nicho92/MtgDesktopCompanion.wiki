@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/shopper/Philibert.conf
+File Location : $USER_HOME/.magicDeskCompanion/shopper/Philibert.conf
 
 Category :SHOPPER
 

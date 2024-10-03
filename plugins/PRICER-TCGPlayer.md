@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/pricer/TCGPlayer.conf
+File Location : $USER_HOME/.magicDeskCompanion/pricer/TCGPlayer.conf
 
 Category :PRICER
 
@@ -13,5 +13,5 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 MAX|number of results to return|Number|10|[Any value from 1]|

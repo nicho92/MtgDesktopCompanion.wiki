@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/grading/SCG.conf
+File Location : $USER_HOME/.magicDeskCompanion/grading/SCG.conf
 
 Category :GRADING
 

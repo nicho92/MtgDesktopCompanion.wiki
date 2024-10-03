@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/MTGO XML.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/MTGO XML.conf
 
 Category :EXPORT
 

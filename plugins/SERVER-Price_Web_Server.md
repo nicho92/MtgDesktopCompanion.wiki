@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/server/Price Web Server.conf
+File Location : $USER_HOME/.magicDeskCompanion/server/Price Web Server.conf
 
 Category :SERVER
 
@@ -13,8 +13,8 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
-KEYSTORE_URI|location of certificate keystore|Text|$USER_HOME\.magicDeskCompanion.test\data\jetty.jks||
+|------|---------------|-------|-----------------|------------------|
+KEYSTORE_URI|location of certificate keystore|Text|$USER_HOME\.magicDeskCompanion\data\jetty.jks||
 AUTOSTART|Run server at startup|Boolean|false|[true,false]|
 SERVER-SSL-PORT|listening port for https|Number|443|[Any value from 443]|
 SERVER-PORT|listening port for webserver|Number|80|[Any value from 80]|

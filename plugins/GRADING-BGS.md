@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/grading/BGS.conf
+File Location : $USER_HOME/.magicDeskCompanion/grading/BGS.conf
 
 Category :GRADING
 

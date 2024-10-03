@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/server/Discord.conf
+File Location : $USER_HOME/.magicDeskCompanion/server/Discord.conf
 
 Category :SERVER
 
@@ -13,7 +13,7 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 THUMBNAIL_IMAGE|how is integrate the card picture in the response|Text|THUMBNAIL|[THUMBNAIL,IMAGE]|
 BLOCKED_USERS|enter here the usernames that are blocked by the bot. The bot will not respond to their queries. Separated by a comma.|Text|||
 AUTOSTART|Run bot at startup|Boolean|false|[true,false]|

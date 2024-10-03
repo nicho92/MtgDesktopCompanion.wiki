@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/editor/MTGCard Maker.conf
+File Location : $USER_HOME/.magicDeskCompanion/editor/MTGCard Maker.conf
 
 Category :EDITOR
 

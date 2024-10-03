@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/news/RSS.conf
+File Location : $USER_HOME/.magicDeskCompanion/news/RSS.conf
 
 Category :NEWS
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/MagicCardMarket.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/MagicCardMarket.conf
 
 Category :EXPORT
 
@@ -13,11 +13,11 @@ Need Authenticator : Yes
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 QUALITY|Default quality of uploaded card|Text|GD|[MT,NM,EX,GD,LP,PL,PO]|
-MAX_WANTLIST_SIZE|Max size of want list|Number|150|[Any value between 2 and 150]|
-LANGUAGES|1 - English, 2 - French, 3 - German,4 - Spanish, 5 - Italian,6 - Simplified Chinese,7 - Japanese, 8 - Portuguese, 9 - Russian,10 - Korean,11 - Traditional Chinese|Number|1|[Any value between 1 and 11]|
 STOCK_USE|i don't remember the use XD|Boolean|true|[true,false]|
+LANGUAGES|1 - English, 2 - French, 3 - German,4 - Spanish, 5 - Italian,6 - Simplified Chinese,7 - Japanese, 8 - Portuguese, 9 - Russian,10 - Korean,11 - Traditional Chinese|Number|1|[Any value between 1 and 11]|
+MAX_WANTLIST_SIZE|Max size of want list|Number|150|[Any value between 2 and 150]|
 
 
 # Configure the authenticator

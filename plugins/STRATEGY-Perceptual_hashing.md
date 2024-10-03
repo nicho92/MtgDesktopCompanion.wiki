@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/strategy/Perceptual hashing.conf
+File Location : $USER_HOME/.magicDeskCompanion/strategy/Perceptual hashing.conf
 
 Category :STRATEGY
 
@@ -13,6 +13,6 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 LIMIT_TO_TOP_N_HASH_MATCH|maximum MatchResult|Number|500|[Any value from 10]|
-DATA|File where is stored data|Text|$USER_HOME\.magicDeskCompanion.test\data\recog||
+DATA|File where is stored data|Text|$USER_HOME\.magicDeskCompanion\data\recog||

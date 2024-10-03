@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/grading/ACG.conf
+File Location : $USER_HOME/.magicDeskCompanion/grading/ACG.conf
 
 Category :GRADING
 

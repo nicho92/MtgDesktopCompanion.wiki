@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/shopper/Magic-Ville.conf
+File Location : $USER_HOME/.magicDeskCompanion/shopper/Magic-Ville.conf
 
 Category :SHOPPER
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/MKM File.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/MKM File.conf
 
 Category :EXPORT
 
@@ -13,5 +13,5 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 SEPARATOR|Item separator used for export|Text| ||

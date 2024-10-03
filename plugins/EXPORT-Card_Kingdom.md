@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/Card Kingdom.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/Card Kingdom.conf
 
 Category :EXPORT
 

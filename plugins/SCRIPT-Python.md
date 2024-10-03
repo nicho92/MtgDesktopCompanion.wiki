@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/script/Python.conf
+File Location : $USER_HOME/.magicDeskCompanion/script/Python.conf
 
 Category :SCRIPT
 
@@ -13,5 +13,5 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
-DIR|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion.test\data\scripts||
+|------|---------------|-------|-----------------|------------------|
+DIR|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion\data\scripts||

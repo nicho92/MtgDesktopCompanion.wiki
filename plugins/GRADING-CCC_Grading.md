@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/grading/CCC Grading.conf
+File Location : $USER_HOME/.magicDeskCompanion/grading/CCC Grading.conf
 
 Category :GRADING
 

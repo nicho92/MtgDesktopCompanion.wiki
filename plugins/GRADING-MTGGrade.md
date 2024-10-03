@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/grading/MTGGrade.conf
+File Location : $USER_HOME/.magicDeskCompanion/grading/MTGGrade.conf
 
 Category :GRADING
 

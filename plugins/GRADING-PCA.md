@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/grading/PCA.conf
+File Location : $USER_HOME/.magicDeskCompanion/grading/PCA.conf
 
 Category :GRADING
 

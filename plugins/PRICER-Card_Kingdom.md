@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/pricer/Card Kingdom.conf
+File Location : $USER_HOME/.magicDeskCompanion/pricer/Card Kingdom.conf
 
 Category :PRICER
 

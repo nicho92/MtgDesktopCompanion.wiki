@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/pricer/MTGStand.conf
+File Location : $USER_HOME/.magicDeskCompanion/pricer/MTGStand.conf
 
 Category :PRICER
 

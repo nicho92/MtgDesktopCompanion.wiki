@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/network/ArtemisMQ.conf
+File Location : $USER_HOME/.magicDeskCompanion/network/ArtemisMQ.conf
 
 Category :NETWORK
 

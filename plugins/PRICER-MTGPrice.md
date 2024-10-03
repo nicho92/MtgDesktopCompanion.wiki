@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/pricer/MTGPrice.conf
+File Location : $USER_HOME/.magicDeskCompanion/pricer/MTGPrice.conf
 
 Category :PRICER
 
@@ -13,7 +13,7 @@ Need Authenticator : Yes
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 MAX|Max results to return|Number|5|[Any value from 1]|
 
 

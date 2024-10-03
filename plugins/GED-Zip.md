@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/ged/Zip.conf
+File Location : $USER_HOME/.magicDeskCompanion/ged/Zip.conf
 
 Category :GED
 
@@ -13,5 +13,5 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
-ROOT|File where is stored data|Text|$USER_HOME\.magicDeskCompanion.test\data\ged.zip||
+|------|---------------|-------|-----------------|------------------|
+ROOT|File where is stored data|Text|$USER_HOME\.magicDeskCompanion\data\ged.zip||

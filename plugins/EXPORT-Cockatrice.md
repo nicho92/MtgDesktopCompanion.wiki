@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/Cockatrice.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/Cockatrice.conf
 
 Category :EXPORT
 

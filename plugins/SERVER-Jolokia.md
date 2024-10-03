@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/server/Jolokia.conf
+File Location : $USER_HOME/.magicDeskCompanion/server/Jolokia.conf
 
 Category :SERVER
 
@@ -13,7 +13,7 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 PORT|listening port for webserver|Number|8778|[Any value from 80]|
 PASS|password for the user allowed to connect to jolokia|Text|jolokia||
 AUTOSTART|Run server at startup|Boolean|false|[true,false]|

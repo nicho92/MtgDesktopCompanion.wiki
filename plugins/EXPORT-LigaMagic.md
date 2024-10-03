@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/LigaMagic.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/LigaMagic.conf
 
 Category :EXPORT
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/external_shop/CardTrader.conf
+File Location : $USER_HOME/.magicDeskCompanion/external_shop/CardTrader.conf
 
 Category :EXTERNAL_SHOP
 

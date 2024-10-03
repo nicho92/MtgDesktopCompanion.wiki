@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/notifier/Tray.conf
+File Location : $USER_HOME/.magicDeskCompanion/notifier/Tray.conf
 
 Category :NOTIFIER
 

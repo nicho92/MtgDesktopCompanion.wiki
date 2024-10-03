@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/ia/Json.conf
+File Location : $USER_HOME/.magicDeskCompanion/ia/Json.conf
 
 Category :IA
 

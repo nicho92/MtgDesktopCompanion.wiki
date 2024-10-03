@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/picture/Gatherer.conf
+File Location : $USER_HOME/.magicDeskCompanion/picture/Gatherer.conf
 
 Category :PICTURE
 

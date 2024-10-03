@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/System ClipBoard.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/System ClipBoard.conf
 
 Category :EXPORT
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/dashboard/EchoMTG.conf
+File Location : $USER_HOME/.magicDeskCompanion/dashboard/EchoMTG.conf
 
 Category :DASHBOARD
 

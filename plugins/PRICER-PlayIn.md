@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/pricer/PlayIn.conf
+File Location : $USER_HOME/.magicDeskCompanion/pricer/PlayIn.conf
 
 Category :PRICER
 

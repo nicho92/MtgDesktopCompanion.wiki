@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/shopper/MagicCorporation.conf
+File Location : $USER_HOME/.magicDeskCompanion/shopper/MagicCorporation.conf
 
 Category :SHOPPER
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/pricer/MagicCorporation.conf
+File Location : $USER_HOME/.magicDeskCompanion/pricer/MagicCorporation.conf
 
 Category :PRICER
 

@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/cache/Guava.conf
+File Location : $USER_HOME/.magicDeskCompanion/cache/Guava.conf
 
 Category :CACHE
 
@@ -13,6 +13,6 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
-EXPIRATION_MINUTE|timeout in minute when cache will remove expired items|Number|10|[Any value from 0]|
+|------|---------------|-------|-----------------|------------------|
 MAX_ITEM|number of items stored in the cache|Number|1000|[Any value from 0]|
+EXPIRATION_MINUTE|timeout in minute when cache will remove expired items|Number|10|[Any value from 0]|

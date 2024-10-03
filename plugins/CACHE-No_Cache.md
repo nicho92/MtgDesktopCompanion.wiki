@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/cache/No Cache.conf
+File Location : $USER_HOME/.magicDeskCompanion/cache/No Cache.conf
 
 Category :CACHE
 

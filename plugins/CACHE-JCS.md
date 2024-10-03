@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/cache/JCS.conf
+File Location : $USER_HOME/.magicDeskCompanion/cache/JCS.conf
 
 Category :CACHE
 
@@ -13,10 +13,10 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 jcs.default.cacheattributes.MemoryCacheName||Text|org.apache.commons.jcs.engine.memory.lru.LRUMemoryCache||
 jcs.default.elementattributes.IsRemote|By default, can elements in this region be sent to a remote cache if one is available.|Boolean|true|[true,false]|
-jcs.auxiliary.DC.attributes.DiskPath|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion.test\data\jcsCache||
+jcs.auxiliary.DC.attributes.DiskPath|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion\data\jcsCache||
 jcs.default.outputCache.cacheattributes.DiskUsagePatternName|Under the swap pattern, data is only put to disk when the max memory size is reached. Since items puled from disk are put into memory, if the memory cache is full and you get an item off disk, the lest recently used item will be spooled to disk. If you have a low memory hit ration, you end up thrashing. The UPDATE usage pattern allows items to go to disk on an update. It disables the swap. This allows you to persist all items to disk. If you are using the JDBC disk cache for instance, you can put all the items on disk while using the memory cache for performance, and not worry about losing data from a system crash or improper shutdown. Also, since all items are on disk, there is no need to swap to disk. This prevents the possibility of thrashing.|Text|org.apache.commons.jcs.engine.ElementAttributes|[UPDATE,SWAP]|
 jcs.default.cacheattributes.MaxMemoryIdleTimeSeconds|This is only used if you are using the memory shrinker. If this value is set above -1, then if an item has not been accessed in this number of seconds, it will be spooled to disk if the disk is available. You can register an event handler on this event.|Number|3600|[Any value from 3600]|
 jcs.default.elementattributes.IsSpool|By default, can elements in this region be sent to a disk cache if one is available.|Boolean|true|[true,false]|

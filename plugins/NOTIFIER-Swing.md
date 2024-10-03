@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/notifier/Swing.conf
+File Location : $USER_HOME/.magicDeskCompanion/notifier/Swing.conf
 
 Category :NOTIFIER
 

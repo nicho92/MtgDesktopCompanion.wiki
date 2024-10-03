@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/pricer/BigOrBitCards.conf
+File Location : $USER_HOME/.magicDeskCompanion/pricer/BigOrBitCards.conf
 
 Category :PRICER
 

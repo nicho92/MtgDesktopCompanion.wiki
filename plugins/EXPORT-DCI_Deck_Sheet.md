@@ -1,6 +1,6 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion.test/export/DCI Deck Sheet.conf
+File Location : $USER_HOME/.magicDeskCompanion/export/DCI Deck Sheet.conf
 
 Category :EXPORT
 
@@ -13,7 +13,7 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|------|---------------|-------|-----------------|------------------|
 LOCATION|Where you leaves|Text|Fill It||
 DCI_NUMBER|Your DCI number|Number|0000000000||
 DATE_FORMAT|Date format for the sheet. Will use current date|Text|dd/MM/YYYY||
