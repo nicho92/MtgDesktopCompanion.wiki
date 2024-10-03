@@ -19,13 +19,12 @@ this panel is used to personnalize your website ( title, subtitle, ...)
 * Analytics ID : set your Google tag access for Google Analytics.
 * Enable Portfolio : will enable portfolio on product page. Supported by [Files Plugin](Plugins#ged)
 
-
-
-
-
-
-
 # Slides for header
+
+Add or remove pictures link used for main page slider.
+![image](https://github.com/user-attachments/assets/f18627bb-186c-409a-99b7-c9900ef026ae)
+just type the URL and press ENTER to add it
+
 
 # CSS
 
