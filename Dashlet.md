@@ -113,13 +113,17 @@ this dashlet will search for you best prices for memory stored cards ( when you 
 
 ![image](https://github.com/user-attachments/assets/b776f331-b8d8-4368-bb14-0c7042bcd872)
 
-
-
-
-
-
 # Tools
 
 ## IFrame
 
 ## Indexations Stats
+
+This dashlet extract some statistics from the cards provider.
+
+You should have a indexed cards database ( see [indexer](Plugins#Indexer) ) and [Database Indexation](Configuring-your-application#databases). 
+
+![image](https://github.com/user-attachments/assets/43f993d7-5b30-4102-9a42-21871bdcb308)
+
+
+
