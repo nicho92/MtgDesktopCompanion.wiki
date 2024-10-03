@@ -13,5 +13,5 @@ Need Authenticator : No
 # Configure the plugin
 
 | Key | Description | Type | Default Value | Allowed Values|
-| ------- | ------------------ |-------|-------|-------|
+|-------|------------------|-------|-------|-------|
 URL|The url where the cockatrice tokens file is stored|Url|https://raw.githubusercontent.com/Cockatrice/Magic-Token/master/tokens.xml||

@@ -103,10 +103,27 @@ get X valuable variations
 
 ## Most Played Card
 
+this dashlet use dashboard to get most played cards by format / types. 
+
+![image](https://github.com/user-attachments/assets/20fdd64b-86b0-475f-acb9-32974efd42b9)
+
 ## Shopping
+
+this dashlet will search for you best prices for memory stored cards ( when you use this button ![image](https://github.com/user-attachments/assets/e48e174e-4f62-48be-8663-702f5e087ec4) ) from the selected [pricer](Plugins#Pricer)
+
+![image](https://github.com/user-attachments/assets/b776f331-b8d8-4368-bb14-0c7042bcd872)
 
 # Tools
 
 ## IFrame
 
 ## Indexations Stats
+
+This dashlet extract some statistics from the cards provider.
+
+You should have a indexed cards database ( see [indexer](Plugins#Indexer) ) and [Database Indexation](Configuring-your-application#databases). 
+
+![image](https://github.com/user-attachments/assets/43f993d7-5b30-4102-9a42-21871bdcb308)
+
+
+
