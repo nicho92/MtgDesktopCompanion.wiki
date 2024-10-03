@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-LOAD_RULING|Set to true if you want to load rulings data. take longer time to load|Boolean|false|true false |
+LOAD_RULING|Set to true if you want to load rulings data. take longer time to load|Boolean|false|true,false,|

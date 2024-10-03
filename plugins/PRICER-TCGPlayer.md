@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-MAX|number of results to return|Number|10|Any value from 1 |
+MAX|number of results to return|Number|10|Any value from 1,|

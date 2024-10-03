@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-EXPIRE_FILE_DAYS|Number of day when the file will be updated|Number|1|Any value from 1 |
+EXPIRE_FILE_DAYS|Number of day when the file will be updated|Number|1|Any value from 1,|

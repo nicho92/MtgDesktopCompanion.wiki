@@ -14,5 +14,5 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-LIMIT_TO_TOP_N_HASH_MATCH|maximum MatchResult|Number|500|Any value from 10 |
+LIMIT_TO_TOP_N_HASH_MATCH|maximum MatchResult|Number|500|Any value from 10,|
 DATA|File where is stored data|Text|$USER_HOME\.magicDeskCompanion\data\recog||

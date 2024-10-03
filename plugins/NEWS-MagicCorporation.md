@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-PAGINATION|number of item by page|Number|15|Any value between 2 and 20 |
+PAGINATION|number of item by page|Number|15|Any value between 2 and 20,|

@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-PIC_SIZE|Image quality to download from scryfall|Text|large|large normal small |
+PIC_SIZE|Image quality to download from scryfall|Text|large|large,normal,small,|

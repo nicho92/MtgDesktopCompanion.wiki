@@ -14,20 +14,20 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-AUTOSTART|Run server at startup|Boolean|false|true false |
+AUTOSTART|Run server at startup|Boolean|false|true,false,|
 Access-Control-Allow-Origin|fill the Access-Control-Allow-Origin header|Text|*||
-THREADS|Max thread to run|Number|8|Any value between 0 and 8 |
-ENABLE_SSL|set to true if you want to set the server on https. Need to feel the Keystore fields|Boolean|false|true false |
-INDEX_ROUTES|set to true to enable endpoints visibility on index page|Boolean|true|true false |
+THREADS|Max thread to run|Number|8|Any value between 0 and 8,|
+ENABLE_SSL|set to true if you want to set the server on https. Need to feel the Keystore fields|Boolean|false|true,false,|
+INDEX_ROUTES|set to true to enable endpoints visibility on index page|Boolean|true|true,false,|
 KEYSTORE_PASS|password to open the keystore|Text|changeit||
 Access-Control-Allow-Headers|Fill the Access-Control-Allow-Headers header|Text|Content-Type,Authorization,X-Requested-With,Content-Length,Accept,Origin||
-ENABLE_GZIP|set to true to compress stream returned by the server|Boolean|true|true false |
+ENABLE_GZIP|set to true to compress stream returned by the server|Boolean|true|true,false,|
 KEYSTORE_URI|File where are stored certificates|Text|$USER_HOME\.magicDeskCompanion\data\jetty.jks||
-Access-Control-Request-Method|allow http request method, separated by comma|Text|GET,PUT,POST,DELETE,OPTIONS|GET PUT POST DELETE OPTIONS |
+Access-Control-Request-Method|allow http request method, separated by comma|Text|GET,PUT,POST,DELETE,OPTIONS|GET,PUT,POST,DELETE,OPTIONS,|
 BLOCKED_IPS|blocked IP. will return 403. Separated by comma|Text|||
-JWT_SECRET|JWT server secret token|Text|e8O9K7KnuOujtI2lSjMwbrJZ5M5/aiyYa7ExOxVLhTE=||
-SERVER-PORT|listening port for webserver|Number|8080|Any value from 80 |
-PRETTY_PRINT|set to true if you want to print human readable json. Set to false in production|Boolean|false|true false |
-TIMEOUT_CACHE_MINUTES|Timeout in minute for server cache management|Number|720|Any value from 0 |
-JWT_EXPIRATION_MINUTES|Expiration of the user token in minute|Number|60|Any value from 1 |
-JWT_REFRESH_EXPIRATION_MINUTES|Expiration of the user refresh token in minutes|Number|21600|Any value from 2 |
+JWT_SECRET|JWT server secret token|Text|Ng4+ujorglRgFlCKD1SF5bYuyn8cGI8A35Bm6dMUu1g=||
+SERVER-PORT|listening port for webserver|Number|8080|Any value from 80,|
+PRETTY_PRINT|set to true if you want to print human readable json. Set to false in production|Boolean|false|true,false,|
+TIMEOUT_CACHE_MINUTES|Timeout in minute for server cache management|Number|720|Any value from 0,|
+JWT_EXPIRATION_MINUTES|Expiration of the user token in minute|Number|60|Any value from 1,|
+JWT_REFRESH_EXPIRATION_MINUTES|Expiration of the user refresh token in minutes|Number|21600|Any value from 2,|

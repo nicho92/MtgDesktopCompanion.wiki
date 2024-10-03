@@ -15,7 +15,7 @@ Need Authenticator : No
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 PASS|password of the connected user|Text|pass||
-SERVERPORT|listening port of the database|Text||Any value between 1024 and 65535 |
+SERVERPORT|listening port of the database|Text||Any value between 1024 and 65535,|
 DB_NAME|database name|Text|derbyDB||
 LOGIN|user allowed to connect to the database|Text|login||
 PARAMS|JDBC parameters append to the url|Text|||

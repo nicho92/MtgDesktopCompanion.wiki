@@ -14,6 +14,6 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
+PRINT_CUT_LINE|mark the cutline between cards|Boolean|false|true,false,|
+SPACE|set padding between cards|Number|0|Any value from 0,|
 AUTHOR| the Author of the PDF File|Text|nicol||
-SPACE|set padding between cards|Number|0|Any value from 0 |
-PRINT_CUT_LINE|mark the cutline between cards|Boolean|false|true false |

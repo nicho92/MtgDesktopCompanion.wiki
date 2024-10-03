@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-CLEAN_AFTER_IMPORT| set to true if you want to empty the clipboard after import|Boolean|true|true false |
+CLEAN_AFTER_IMPORT| set to true if you want to empty the clipboard after import|Boolean|true|true,false,|
