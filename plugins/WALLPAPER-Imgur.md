@@ -14,16 +14,8 @@ Need Authenticator : Yes
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-WINDOW|Change the date range of the request if the sort is top|Text|all|day
- week
-month
-year
-all
-|
-SORT|The default sorter of the results|Text|time|time
-viral
-top
-|
+SORT|The default sorter of the results|Text|time|time viral top |
+WINDOW|Change the date range of the request if the sort is top|Text|all|day  week month year all |
 
 
 # Configure the authenticator

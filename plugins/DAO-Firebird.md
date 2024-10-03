@@ -15,8 +15,7 @@ Need Authenticator : No
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 PASS|password of the connected user|Text|pass||
-SERVERPORT|listening port of the database|Number|3050|Any value between 1024 and 65535
-|
+SERVERPORT|listening port of the database|Number|3050|Any value between 1024 and 65535 |
 DB_NAME|database name|Text|mtgdesktopclient||
 LOGIN|user allowed to connect to the database|Text|SYSDBA||
 PARAMS|JDBC parameters append to the url|Text|||

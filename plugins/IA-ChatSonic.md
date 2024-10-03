@@ -14,12 +14,8 @@ Need Authenticator : Yes
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-ENABLE_MEMORY|ChatSonic can maintain the context of your conversations just like you would with a person. It remembers past questions or comments in your conversation and can easily answer follow-up questions.|Boolean|true|true
-false
-|
-GOOGLE_RESULTS|use google search for result|Boolean|false|true
-false
-|
+ENABLE_MEMORY|ChatSonic can maintain the context of your conversations just like you would with a person. It remembers past questions or comments in your conversation and can easily answer follow-up questions.|Boolean|true|true false |
+GOOGLE_RESULTS|use google search for result|Boolean|false|true false |
 
 
 # Configure the authenticator

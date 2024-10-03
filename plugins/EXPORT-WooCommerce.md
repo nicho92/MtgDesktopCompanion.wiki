@@ -15,20 +15,12 @@ Need Authenticator : Yes
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 CATEGORY_ID|Woocommerce category id you want to import|Text|||
-STOCK_MANAGEMENT|enable (or note) the stock management of the product|Boolean|true|true
-false
-|
-DEFAULT_STATUT|select default status of the exported product|Text|private|private
-public
-|
-BATCH_SIZE|number of items by batch if threshold is reached|Number|75|Any value between 50 and 100
-|
+STOCK_MANAGEMENT|enable (or note) the stock management of the product|Boolean|true|true false |
+DEFAULT_STATUT|select default status of the exported product|Text|private|private public |
+BATCH_SIZE|number of items by batch if threshold is reached|Number|75|Any value between 50 and 100 |
 CARD_LANG_DESCRIPTION|Choose lang for the card's data|Text|English||
-BATCH_THRESHOLD|items threshold when api will use the batch endpoint|Number|50|Any value from 2
-|
-CATEGORY_EDITION_MAPPING|create a category for each card's set|Boolean|true|true
-false
-|
+BATCH_THRESHOLD|items threshold when api will use the batch endpoint|Number|50|Any value from 2 |
+CATEGORY_EDITION_MAPPING|create a category for each card's set|Boolean|true|true false |
 
 
 # Configure the authenticator

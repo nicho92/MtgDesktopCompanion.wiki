@@ -14,8 +14,6 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-ACTIVE|set product active or not|Boolean|true|true
-false
-|
+ACTIVE|set product active or not|Boolean|true|true false |
 SEPARATOR|Item separator used for export|Text|,||
 CATEGORY_CARD_ID|set default category|Text|1||

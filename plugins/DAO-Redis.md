@@ -15,7 +15,6 @@ Need Authenticator : No
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 PASS|password of user to connect|Text|redispw||
-PORT|listening port of the redis server|Number|6379|Any value between 1024 and 65535
-|
+PORT|listening port of the redis server|Number|6379|Any value between 1024 and 65535 |
 SERVER|servername of ip of the server|Text|localhost||
 LOGIN|username allowed to connect|Text|default||

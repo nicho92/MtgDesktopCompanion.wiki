@@ -14,6 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-MODE|Choose announce mode. to Buy or to Sell||SELL|BUY
-SELL
-|
+MODE|Choose announce mode. to Buy or to Sell||SELL|BUY SELL |
