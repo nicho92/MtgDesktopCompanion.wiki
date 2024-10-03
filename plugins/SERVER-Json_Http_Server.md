@@ -25,7 +25,7 @@ ENABLE_GZIP|set to true to compress stream returned by the server|Boolean|true|[
 KEYSTORE_URI|File where are stored certificates|Text|$USER_HOME\.magicDeskCompanion.test\data\jetty.jks||
 Access-Control-Request-Method|allow http request method, separated by comma|Text|GET,PUT,POST,DELETE,OPTIONS|[GET,PUT,POST,DELETE,OPTIONS]|
 BLOCKED_IPS|blocked IP. will return 403. Separated by comma|Text|||
-JWT_SECRET|JWT server secret token|Text|nlc5Z/x7+eme87pAEFoD0i8lTxtF/xsgMgysWeeZoz0=||
+JWT_SECRET|JWT server secret token|Text|a random key||
 SERVER-PORT|listening port for webserver|Number|8080|[Any value from 80]|
 PRETTY_PRINT|set to true if you want to print human readable json. Set to false in production|Boolean|false|[true,false]|
 TIMEOUT_CACHE_MINUTES|Timeout in minute for server cache management|Number|720|[Any value from 0]|
