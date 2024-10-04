@@ -117,6 +117,12 @@ this dashlet will search for you best prices for memory stored cards ( when you 
 
 ## IFrame
 
+Iframe dashlet is a embbeded browser for your dashboard. May be used when you want to get a bookmark of websites
+
+![image](https://github.com/user-attachments/assets/86752ef6-ff92-40b0-a007-b719acae2833)
+
+
+
 ## Indexations Stats
 
 This dashlet extract some statistics from the cards provider.
