@@ -26,7 +26,7 @@ maxIdle|The maximum number of connections that can remain idle in the pool, with
 maxWaitMILLIS|The maximum number of milliseconds that the pool will wait (when there are no available connections) for a connection to be returned before throwing an exception, or -1 to wait indefinitely.|Number|PT-0.001S|Any value from -1<br>|
 maxOpenPreparedStatements|The maximum number of open statements that can be allocated from the statement pool at the same time, or negative for no limit.|Number|-1|Any value from 1<br>|
 enableAutoCommitOnReturn|If true, connections being returned to the pool will be checked and configured with Connection.setAutoCommit(true) if the auto commit setting is false when the connection is returned.||true|true<br>false<br>|
-jmxName|Registers the DataSource as JMX MBean under specified name. The name has to conform to the JMX Object Name Syntax (see javadoc).|Text|org.magic.api:type=Pool,name=DBCP2||
+jmxName|Registers the DataSource as JMX MBean under specified name. The name has to conform to the JMX Object Name Syntax (see javadoc).|Array|org.magic.api:type=Pool,name=DBCP2||
 defaultAutoCommit|The default auto-commit state of connections created by this pool. If not set then the setAutoCommit method will not be called.|Boolean|true|true<br>false<br>|
 minIdle|The minimum number of connections that can remain idle in the pool, without extra ones being created, or zero to create none.|Number|0|Any value from -1<br>|
 defaultReadOnly|The default read-only state of connections created by this pool. If not set then the setReadOnly method will not be called. (Some drivers don't support read only mode, ex: Informix)|Boolean|false|true<br>false<br>|

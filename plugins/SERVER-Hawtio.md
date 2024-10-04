@@ -14,6 +14,6 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
+PORT|listening port for webserver|Number|8082|Any value from 80<br>|
 AUTHENTICATION|enable or not hawt authentication|Boolean|false|true<br>false<br>|
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
-PORT|listening port for webserver|Number|8082|Any value from 80<br>|

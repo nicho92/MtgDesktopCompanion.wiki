@@ -4,66 +4,11 @@ Plugins extend and implement various functions in MTG Companion. There are a num
  Some plugins are still under development. If a plugin is in a DEV status be aware that there could be issues with it.
 
  DEPRECATED one, will be removed in the future
-### GENERATOR
+### INDEXER
 
- Help your to have right syntax card's body for your builder. Only one can be active at a time.
+Indexer will index the whole selected cards provider database, to enable fast search and data indexation.. Only one can be active at a time.
 
-* [Markov](GENERATOR-Markov)
-### COMBO
-
- Pull combo for magic cards. Multiple can be active.
-
-* [Magic-Ville](COMBO-Magic-Ville)
-* [SMF](COMBO-SMF)
-### SCRIPT
-
-Scripts engines for scripting tasks module. Multiple can be active.
-
-* [Groovy](SCRIPT-Groovy)
-* [Javascript](SCRIPT-Javascript) - _dev_
-* [Python](SCRIPT-Python)
-### IA
-
-help you to get information about cards, or build decks. Only one can be active at a time.
-
-* [ChatGPT](IA-ChatGPT)
-* [ChatSonic](IA-ChatSonic)
-* [Json](IA-Json)
-* [LLama](IA-LLama) - _dev_
-### PRICER
-
-Pricer plugins pull pricing data for cards from various sources. Multiple can be active.
-
-* [BigOrBitCards](PRICER-BigOrBitCards)
-* [Card Kingdom](PRICER-Card_Kingdom) - _beta_
-* [CardSphere](PRICER-CardSphere)
-* [CardTrader](PRICER-CardTrader) - _dev_
-* [Ebay](PRICER-Ebay)
-* [MTGPrice](PRICER-MTGPrice) - _beta_
-* [MTGStand](PRICER-MTGStand)
-* [Magic-Ville](PRICER-Magic-Ville) - _dev_
-* [MagicCardMarket](PRICER-MagicCardMarket) - _beta_
-* [MagicCorporation](PRICER-MagicCorporation)
-* [Mkm](PRICER-Mkm) - _beta_
-* [Mypcards](PRICER-Mypcards) - _beta_
-* [Parkage](PRICER-Parkage)
-* [PlayIn](PRICER-PlayIn) - _beta_
-* [StarCityGame](PRICER-StarCityGame)
-* [TCGPlayer](PRICER-TCGPlayer) - _beta_
-* [UnderGroundSea](PRICER-UnderGroundSea)
-### EDITOR
-
- Rendering your card's creation. Only one can be active at a time.
-
-* [FunCardMaker](EDITOR-FunCardMaker) - _beta_
-* [MTGCard Maker](EDITOR-MTGCard_Maker)
-* [MtgDesign](EDITOR-MtgDesign) - _beta_
-### TOKEN
-
-Token plugins pull the token product data for Magic cards. Only one can be active at a time.
-
-* [Cockatrice](TOKEN-Cockatrice) - _beta_
-* [MTGJson](TOKEN-MTGJson)
+* [Lucene](INDEXER-Lucene)
 ### POOL
 
 Pool will allow you to cache and manage connections to the selected DAO. Only one can be active at a time.
@@ -72,37 +17,29 @@ Pool will allow you to cache and manage connections to the selected DAO. Only on
 * [DBCP2](POOL-DBCP2)
 * [Hikari](POOL-Hikari)
 * [No Pool](POOL-No_Pool)
-### STRATEGY
+### GENERATOR
 
-technical plugin for card recognition. Only one can be active at a time.
+ Help your to have right syntax card's body for your builder. Only one can be active at a time.
 
-* [Full Scan](STRATEGY-Full_Scan)
-* [Perceptual hashing](STRATEGY-Perceptual_hashing)
-### GED
+* [Markov](GENERATOR-Markov)
+### EXTERNAL_SHOP
 
-Store files or pictures in the app. Only one can be active at a time.
+external shop can interact with your stock  and synchronisation from your onlines stores. Only one can be active at a time.
 
-* [DAO](GED-DAO)
-* [Memory](GED-Memory)
-* [Zip](GED-Zip)
-### NOTIFIER
+* [CS Cart](EXTERNAL_SHOP-CS_Cart) - _dev_
+* [CardTrader](EXTERNAL_SHOP-CardTrader)
+* [MTG Companion](EXTERNAL_SHOP-MTG_Companion)
+* [MagicCardMarket](EXTERNAL_SHOP-MagicCardMarket)
+* [Shopify](EXTERNAL_SHOP-Shopify)
+* [WooCommerce](EXTERNAL_SHOP-WooCommerce)
+### PICTURE
 
-Notifier will allow you to forward any notifications to another plateform. Multiple can be active.
+Pictures plugins will get card's images. Only one can be active at a time.
 
-* [Console](NOTIFIER-Console)
-* [Discord](NOTIFIER-Discord)
-* [DorkBox](NOTIFIER-DorkBox)
-* [Null](NOTIFIER-Null)
-* [Swing](NOTIFIER-Swing)
-* [Telegram](NOTIFIER-Telegram)
-* [Tray](NOTIFIER-Tray)
-* [email](NOTIFIER-email)
-### SEALED
-
-Sealed plugins pull the sealed product data for Magic cards. Only one can be active at a time.
-
-* [MTG Companion](SEALED-MTG_Companion)
-* [MTGJson](SEALED-MTGJson) - _dev_
+* [Gatherer](PICTURE-Gatherer)
+* [Personal Set Pictures](PICTURE-Personal_Set_Pictures) - _dev_
+* [ScryFall](PICTURE-ScryFall)
+* [Slightlymagic](PICTURE-Slightlymagic) - _dev_
 ### WALLPAPER
 
  External wallpapers for your computer or your simulator background. Multiple can be active.
@@ -111,32 +48,28 @@ Sealed plugins pull the sealed product data for Magic cards. Only one can be act
 * [DeviantArt](WALLPAPER-DeviantArt) - _dev_
 * [File](WALLPAPER-File)
 * [Imgur](WALLPAPER-Imgur)
-### NEWS
+### SHOPPER
 
-Retrieves news from external MTG online websites. Multiple can be active.
+Shoppers allow you to import transaction on external shop. Multiple can be active.
 
-* [MagicCorporation](NEWS-MagicCorporation) - _dev_
-* [RSS](NEWS-RSS)
-* [Twitter](NEWS-Twitter) - _dev_
-### PROVIDER
+* [Magic-Ville](SHOPPER-Magic-Ville) - _beta_
+* [MagicCorporation](SHOPPER-MagicCorporation) - _beta_
+* [Philibert](SHOPPER-Philibert) - _beta_
+* [PlayIn](SHOPPER-PlayIn) - _beta_
+### SCRIPT
 
-Cards plugins pull the card data for Magic cards. Only one can be active at a time.
+Scripts engines for scripting tasks module. Multiple can be active.
 
-* [MTGJson5](PROVIDER-MTGJson5) - _deprecated_
-* [MTGSQLive](PROVIDER-MTGSQLive)
-* [Personnal Data Set Provider](PROVIDER-Personnal_Data_Set_Provider) - _dev_
-* [ScryFall](PROVIDER-ScryFall) - _beta_
-### CACHE
+* [Groovy](SCRIPT-Groovy)
+* [Javascript](SCRIPT-Javascript) - _dev_
+* [Python](SCRIPT-Python)
+### GED
 
-Cache plugins will store picture in memory (or disk).. Only one can be active at a time.
+Store files or pictures in the app. Only one can be active at a time.
 
-* [Cache2k](CACHE-Cache2k)
-* [Caffeine](CACHE-Caffeine)
-* [File](CACHE-File)
-* [Guava](CACHE-Guava)
-* [JCS](CACHE-JCS)
-* [Memory](CACHE-Memory) - _deprecated_
-* [No Cache](CACHE-No_Cache)
+* [DAO](GED-DAO)
+* [Memory](GED-Memory)
+* [Zip](GED-Zip)
 ### GRADING
 
 Graders plugins allow you to import grading information from the serial number. Multiple can be active.
@@ -152,50 +85,25 @@ Graders plugins allow you to import grading information from the serial number. 
 * [PCA](GRADING-PCA)
 * [PSA](GRADING-PSA) - _dev_
 * [SCG](GRADING-SCG)
-### PICTURE
-
-Pictures plugins will get card's images. Only one can be active at a time.
-
-* [Gatherer](PICTURE-Gatherer)
-* [Personal Set Pictures](PICTURE-Personal_Set_Pictures) - _dev_
-* [ScryFall](PICTURE-ScryFall)
-* [Slightlymagic](PICTURE-Slightlymagic) - _dev_
-### TRACKING
-
-Tracker plugin get parcel's tracking for your transactions. Multiple can be active.
-
-* [DHL](TRACKING-DHL)
-* [La Poste](TRACKING-La_Poste)
-* [MondialRelay](TRACKING-MondialRelay)
-* [UPS](TRACKING-UPS)
 ### NETWORK
 
 Will connecte you to external MTGCompanion messaging service. Only one can be active at a time.
 
 * [ArtemisMQ](NETWORK-ArtemisMQ)
-### DECKSNIFFER
+### IA
 
-DeckSniffer plugin imports decks provided in external website. Multiple can be active.
+help you to get information about cards, or build decks. Only one can be active at a time.
 
-* [Aetherhub](DECKSNIFFER-Aetherhub) - _dev_
-* [Archidekt](DECKSNIFFER-Archidekt) - _dev_
-* [DeckStats](DECKSNIFFER-DeckStats)
-* [LotusNoir](DECKSNIFFER-LotusNoir)
-* [MTGADecks](DECKSNIFFER-MTGADecks) - _deprecated_
-* [MTGArena](DECKSNIFFER-MTGArena)
-* [MTGDecks](DECKSNIFFER-MTGDecks)
-* [MTGJson](DECKSNIFFER-MTGJson)
-* [MTGSalvation](DECKSNIFFER-MTGSalvation)
-* [MTGoldFish](DECKSNIFFER-MTGoldFish)
-* [Magic-Ville](DECKSNIFFER-Magic-Ville)
-* [MoxField](DECKSNIFFER-MoxField)
-* [TCGPlayer](DECKSNIFFER-TCGPlayer)
-* [TappedOut](DECKSNIFFER-TappedOut)
-### INDEXER
+* [ChatGPT](IA-ChatGPT)
+* [ChatSonic](IA-ChatSonic)
+* [Json](IA-Json)
+* [LLama](IA-LLama) - _dev_
+### TOKEN
 
-Indexer will index the whole selected cards provider database, to enable fast search and data indexation.. Only one can be active at a time.
+Token plugins pull the token product data for Magic cards. Only one can be active at a time.
 
-* [Lucene](INDEXER-Lucene)
+* [Cockatrice](TOKEN-Cockatrice) - _beta_
+* [MTGJson](TOKEN-MTGJson)
 ### EXPORT
 
 Import/Export plugins give the ability to add cards from various sites and files and export your collection to various formats. Multiple can be active.
@@ -253,6 +161,107 @@ Import/Export plugins give the ability to add cards from various sites and files
 * [XMage](EXPORT-XMage) - _beta_
 * [Yaml](EXPORT-Yaml)
 * [ZCart](EXPORT-ZCart) - _beta_
+### PRICER
+
+Pricer plugins pull pricing data for cards from various sources. Multiple can be active.
+
+* [BigOrBitCards](PRICER-BigOrBitCards)
+* [Card Kingdom](PRICER-Card_Kingdom) - _beta_
+* [CardSphere](PRICER-CardSphere)
+* [CardTrader](PRICER-CardTrader) - _dev_
+* [Ebay](PRICER-Ebay)
+* [MTGStand](PRICER-MTGStand)
+* [Magic-Ville](PRICER-Magic-Ville) - _dev_
+* [MagicCardMarket](PRICER-MagicCardMarket) - _beta_
+* [MagicCorporation](PRICER-MagicCorporation)
+* [Mkm](PRICER-Mkm) - _beta_
+* [Mypcards](PRICER-Mypcards) - _beta_
+* [Parkage](PRICER-Parkage)
+* [PlayIn](PRICER-PlayIn) - _beta_
+* [StarCityGame](PRICER-StarCityGame)
+* [TCGPlayer](PRICER-TCGPlayer) - _beta_
+* [UnderGroundSea](PRICER-UnderGroundSea)
+### NEWS
+
+Retrieves news from external MTG online websites. Multiple can be active.
+
+* [MagicCorporation](NEWS-MagicCorporation) - _dev_
+* [RSS](NEWS-RSS)
+* [Twitter](NEWS-Twitter) - _dev_
+### COMBO
+
+ Pull combo for magic cards. Multiple can be active.
+
+* [Magic-Ville](COMBO-Magic-Ville)
+* [SMF](COMBO-SMF)
+### CACHE
+
+Cache plugins will store picture in memory (or disk).. Only one can be active at a time.
+
+* [Cache2k](CACHE-Cache2k)
+* [Caffeine](CACHE-Caffeine)
+* [File](CACHE-File)
+* [Guava](CACHE-Guava)
+* [JCS](CACHE-JCS)
+* [Memory](CACHE-Memory) - _deprecated_
+* [No Cache](CACHE-No_Cache)
+### STRATEGY
+
+technical plugin for card recognition. Only one can be active at a time.
+
+* [Full Scan](STRATEGY-Full_Scan)
+* [Perceptual hashing](STRATEGY-Perceptual_hashing)
+### SEALED
+
+Sealed plugins pull the sealed product data for Magic cards. Only one can be active at a time.
+
+* [MTG Companion](SEALED-MTG_Companion)
+* [MTGJson](SEALED-MTGJson) - _dev_
+### DASHBOARD
+
+Dashboard plugin will get card trading and prices history on online plateform. Only one can be active at a time.
+
+* [EchoMTG](DASHBOARD-EchoMTG) - _dev_
+* [MTGPrice](DASHBOARD-MTGPrice) - _dev_
+* [MTGStocks](DASHBOARD-MTGStocks) - _beta_
+* [MTGoldFish](DASHBOARD-MTGoldFish)
+### EDITOR
+
+ Rendering your card's creation. Only one can be active at a time.
+
+* [FunCardMaker](EDITOR-FunCardMaker) - _beta_
+* [MTGCard Maker](EDITOR-MTGCard_Maker)
+* [MtgDesign](EDITOR-MtgDesign) - _beta_
+### DECKSNIFFER
+
+DeckSniffer plugin imports decks provided in external website. Multiple can be active.
+
+* [Aetherhub](DECKSNIFFER-Aetherhub) - _dev_
+* [Archidekt](DECKSNIFFER-Archidekt) - _dev_
+* [DeckStats](DECKSNIFFER-DeckStats)
+* [LotusNoir](DECKSNIFFER-LotusNoir)
+* [MTGADecks](DECKSNIFFER-MTGADecks) - _deprecated_
+* [MTGArena](DECKSNIFFER-MTGArena)
+* [MTGDecks](DECKSNIFFER-MTGDecks)
+* [MTGJson](DECKSNIFFER-MTGJson)
+* [MTGSalvation](DECKSNIFFER-MTGSalvation)
+* [MTGoldFish](DECKSNIFFER-MTGoldFish)
+* [Magic-Ville](DECKSNIFFER-Magic-Ville)
+* [MoxField](DECKSNIFFER-MoxField)
+* [TCGPlayer](DECKSNIFFER-TCGPlayer)
+* [TappedOut](DECKSNIFFER-TappedOut)
+### NOTIFIER
+
+Notifier will allow you to forward any notifications to another plateform. Multiple can be active.
+
+* [Console](NOTIFIER-Console)
+* [Discord](NOTIFIER-Discord)
+* [DorkBox](NOTIFIER-DorkBox)
+* [Null](NOTIFIER-Null)
+* [Swing](NOTIFIER-Swing)
+* [Telegram](NOTIFIER-Telegram)
+* [Tray](NOTIFIER-Tray)
+* [email](NOTIFIER-email)
 ### DAO
 
 Database plugins select the database that will hold the information you enter into MTG Companion. Only one can be active at a time. Be very careful changing this setting. You will need to export your database to the new database in the Configuration tab if you want to change this. Only one can be active at a time.
@@ -268,22 +277,6 @@ Database plugins select the database that will hold the information you enter in
 * [TrinoDB](DAO-TrinoDB) - _dev_
 * [h2](DAO-h2) - _beta_
 * [hSQLdb2](DAO-hSQLdb2)
-### DASHBOARD
-
-Dashboard plugin will get card trading and prices history on online plateform. Only one can be active at a time.
-
-* [EchoMTG](DASHBOARD-EchoMTG) - _dev_
-* [MTGPrice](DASHBOARD-MTGPrice) - _dev_
-* [MTGStocks](DASHBOARD-MTGStocks) - _beta_
-* [MTGoldFish](DASHBOARD-MTGoldFish)
-### SHOPPER
-
-Shoppers allow you to import transaction on external shop. Multiple can be active.
-
-* [Magic-Ville](SHOPPER-Magic-Ville) - _beta_
-* [MagicCorporation](SHOPPER-MagicCorporation) - _beta_
-* [Philibert](SHOPPER-Philibert) - _beta_
-* [PlayIn](SHOPPER-PlayIn) - _beta_
 ### SERVER
 
 Enable background service for your companion. Multiple can be active.
@@ -305,13 +298,19 @@ Enable background service for your companion. Multiple can be active.
 * [Web UI Server](SERVER-Web_UI_Server) - _dev_
 * [WebShop](SERVER-WebShop) - _dev_
 * [WebTraders](SERVER-WebTraders) - _dev_
-### EXTERNAL_SHOP
+### PROVIDER
 
-external shop can interact with your stock  and synchronisation from your onlines stores. Only one can be active at a time.
+Cards plugins pull the card data for Magic cards. Only one can be active at a time.
 
-* [CS Cart](EXTERNAL_SHOP-CS_Cart) - _dev_
-* [CardTrader](EXTERNAL_SHOP-CardTrader)
-* [MTG Companion](EXTERNAL_SHOP-MTG_Companion)
-* [MagicCardMarket](EXTERNAL_SHOP-MagicCardMarket)
-* [Shopify](EXTERNAL_SHOP-Shopify)
-* [WooCommerce](EXTERNAL_SHOP-WooCommerce)
+* [MTGJson5](PROVIDER-MTGJson5) - _deprecated_
+* [MTGSQLive](PROVIDER-MTGSQLive)
+* [Personnal Data Set Provider](PROVIDER-Personnal_Data_Set_Provider) - _dev_
+* [ScryFall](PROVIDER-ScryFall) - _beta_
+### TRACKING
+
+Tracker plugin get parcel's tracking for your transactions. Multiple can be active.
+
+* [DHL](TRACKING-DHL)
+* [La Poste](TRACKING-La_Poste)
+* [MondialRelay](TRACKING-MondialRelay)
+* [UPS](TRACKING-UPS)

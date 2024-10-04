@@ -14,5 +14,5 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-MAX_ITEM|number of items stored in the cache|Number|1000|Any value from 0<br>|
 EXPIRATION_MINUTE|timeout in minute when cache will remove expired items|Number|10|Any value from 0<br>|
+MAX_ITEM|number of items stored in the cache|Number|1000|Any value from 0<br>|

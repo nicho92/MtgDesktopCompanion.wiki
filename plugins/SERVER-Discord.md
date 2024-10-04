@@ -22,4 +22,4 @@ RESULTS_SHAKES|the number of max results returned by the bot on cardshakes query
 SHOW_COLLECTIONS|return the collections where the searched card is present|Boolean|true|true<br>false<br>|
 EXTERNAL_LINK|if you want to redirect the response with a external link. Bot will complete the url with scryfallID|Url|https://my.mtgcompanion.org/prices-ui/pages/index.html?id=||
 ACTIVITY|textual complement of the bot activity|Text|bees flying||
-PRICE_KEYWORDS|keywords parsed in query message that will activate price search|Text|price,prix,how much,cost||
+PRICE_KEYWORDS|keywords parsed in query message that will activate price search|Array|price,prix,how much,cost||
