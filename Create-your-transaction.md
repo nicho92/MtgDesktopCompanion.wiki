@@ -76,6 +76,8 @@ This button will automaticaly generate a bill in an html file and store it the "
 
 When your transaction is marked as SENT and a tracking number is filled, you will be able to track your parcel with the selected [Tracker](Plugins#tracking)
 
+If the Tracker detects that the package is delivered, it will mark the transaction as “delivered”
+
 ![image](https://github.com/user-attachments/assets/aa77256c-f231-4d51-a00e-2e8a3bf09ee1)
 
 
