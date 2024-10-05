@@ -15,7 +15,7 @@ this panel is used to personnalize your website ( title, subtitle, ...)
 * Banner's title : Used for welcome panel
 * Banner's text : a welcome message. 
 * About : message subtitle
-* Website URL : link to access your website. Fill with your DNS.
+* Website URL : link to access your website. Fill with your domain name server.
 * Analytics ID : set your Google tag access for Google Analytics.
 * Enable Portfolio : will enable portfolio on product page. Supported by [Files Plugin](Plugins#ged)
 
