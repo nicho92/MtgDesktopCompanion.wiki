@@ -48,11 +48,23 @@ Choose here the collections you want to expose for sells.
 * Transactions automatic validations : If true, the order will be automaticaly checked. Will skip the "NEW" status for "IN PROGRESS" when stock's check is done. 
 * Enable sealed product stock sells : If true, sealed item present in " Sell product in stock in collections" will be display for sell
 
-
-
-
-
 # Products highlighting and reductions
+
+## Highlight 
+* Choose top product : Choose a selected product to highlight on the welcome page 
+* Automatic top procut : if true, you let the system calculate it with mostly sells product in mtgcompanion transaction.
+
+## Paginations 
+* show last X stocks : how many products you want to display on the welcome page
+* List Product pagination : How many products you display per page. 
+
+## Reductions 
+* apply percent reduction : automaticaly apply a reduction to stock price . Good to use on black friday ;)
+
+
+
+
+ 
 
 # Shipping and delivery calculation
 
