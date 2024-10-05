@@ -4,7 +4,7 @@ File Location : $USER_HOME/.magicDeskCompanion/news/Twitter.conf
 
 Category :NEWS
 
-Status : DEV
+Status : BUGGED ( Error with Slf4j deprecated Class used by twitter4j api).
 
 Need Authenticator : Yes
 
