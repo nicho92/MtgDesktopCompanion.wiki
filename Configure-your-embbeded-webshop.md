@@ -65,7 +65,7 @@ Choose here the collections you want to expose for sells.
 
 * Average delivery days : Display this information when customer orders. Only informative.
 
-* Shippment cost rules : Type here a javascript formula to calculate the shipping cost . Must end with `shippingCost;`. 
+* Shippment cost rules : Type here a javascript formula to calculate the shipping cost . Must end with `shippingCost;`. You can use the `total` variable to make your calculation. It represent the cost of the transaction.
 
 
 
