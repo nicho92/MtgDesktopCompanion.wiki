@@ -48,8 +48,8 @@ Magic Desktop Companion
 * [[Create your transaction]]
 * [[import orders]]
 * [[Manage contacts]]
-* [[Manage your external webshop]] _DEV_
-* [[Configure your embbeded webshop]]
+* [[Manage your external webshop]] 
+* [[Configure your embbeded webshop]] _DEV_
 
 
 **Builder**
