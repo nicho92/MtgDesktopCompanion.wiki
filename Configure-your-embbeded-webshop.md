@@ -25,10 +25,20 @@ Add or remove pictures link used for main page slider.
 ![image](https://github.com/user-attachments/assets/f18627bb-186c-409a-99b7-c9900ef026ae)
 just type the URL and press ENTER to add it
 
-
 # CSS
 
+With this editor you can personnalize your webstore with custom CSS code. You can type anything you wan here
+See [this page](https://developer.mozilla.org/en-US/docs/Web/CSS) for help
+
 # Main contact
+
+Choose here the contact information 
+![image](https://github.com/user-attachments/assets/94fb3125-08a6-4d7b-b4e7-ba86b964463b)
+It will be used for footer of the website 
+![image](https://github.com/user-attachments/assets/177b66a0-2fa4-450e-88f3-57df6c93d9aa)
+
+See [[Manage contacts]] to create your own contact 
+
 
 # Stocks access
 
