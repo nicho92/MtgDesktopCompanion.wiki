@@ -67,11 +67,13 @@ Choose here the collections you want to expose for sells.
 
 * Shippment cost rules : Type here a javascript formula to calculate the shipping cost . Must end with `shippingCost;`. You can use the `total` variable to make your calculation. It represent the cost of the transaction.
 
-
-
-
-
 # Payment configuration
+
+* ClientID paypal : used for the Paypal Payment integration. See [this page for help](https://www.paypal.com/us/cshelp/article/how-do-i-find-my-secure-merchant-id-on-my-paypal-account-help538)
+* line paypalme : if you allow paypal.me payment, type the url here.
+* IBAN : if you want to allow bank transfert. type your banq account here
+
+
 
 # Server console
 
