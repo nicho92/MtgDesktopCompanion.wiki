@@ -49,7 +49,7 @@ Magic Desktop Companion
 * [[import orders]]
 * [[Manage contacts]]
 * [[Manage your external webshop]] _DEV_
-* [[Configure your embbeded webshop]] _DEV_
+* [[Configure your embbeded webshop]]
 
 
 **Builder**
