@@ -73,9 +73,12 @@ Choose here the collections you want to expose for sells.
 * line paypalme : if you allow paypal.me payment, type the url here.
 * IBAN : if you want to allow bank transfert. type your banq account here
 
-
-
 # Server console
+
+This box is only to start / stop the webshop server. 
+
+Clear cache will remove the json cache data.
+
 
 
 
