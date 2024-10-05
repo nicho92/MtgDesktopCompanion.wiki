@@ -61,12 +61,15 @@ Choose here the collections you want to expose for sells.
 ## Reductions 
 * apply percent reduction : automaticaly apply a reduction to stock price . Good to use on black friday ;)
 
-
-
-
- 
-
 # Shipping and delivery calculation
+
+* Average delivery days : Display this information when customer orders. Only informative.
+
+* Shippment cost rules : Type here a javascript formula to calculate the shipping cost . Must end with `shippingCost;`. 
+
+
+
+
 
 # Payment configuration
 
