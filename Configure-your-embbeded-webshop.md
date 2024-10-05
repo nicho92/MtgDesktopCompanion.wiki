@@ -39,8 +39,18 @@ It will be used for footer of the website
 
 See [[Manage contacts]] to create your own contact 
 
-
 # Stocks access
+
+Choose here the collections you want to expose for sells.
+
+* Sell product in stock in collections : Choose here the collections you wish to display to sell the cards. Multiple choices possible.
+* Enable needed products : Choose here the collections you wish to display to buy the cards. Multiple choices possible.
+* Transactions automatic validations : If true, the order will be automaticaly checked. Will skip the "NEW" status for "IN PROGRESS" when stock's check is done. 
+* Enable sealed product stock sells : If true, sealed item present in " Sell product in stock in collections" will be display for sell
+
+
+
+
 
 # Products highlighting and reductions
 
