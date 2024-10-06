@@ -1,8 +1,8 @@
-This module is a simple RSS reader from website stream. 
+This module is a simple RSS reader from website stream by using the [News Plugins](Plugins#news)
 
 ![image](https://github.com/user-attachments/assets/abee2fee-f52a-4fc3-9248-99571dbfed68)
 
-This module use [News Plugins](Plugins#news)
+
 
 
 # ToolBar
