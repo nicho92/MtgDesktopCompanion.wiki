@@ -1,1 +1,1 @@
-MTGCompanion allow you to make some script to run when you want, or automat them with [[Server Scripting]]
+MTGCompanion allow you to make some script to run when you want, or automat them with [[SERVER Qwartz]]
