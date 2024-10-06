@@ -3,7 +3,17 @@ The card generator module will use [editor plugins](Plugins#editor) to rendering
 
 # ToolBar
 
+![image](https://github.com/user-attachments/assets/24dfcf2a-9f79-4f6e-b330-9b1de130ee17) : Choose the set to save the card.
 
+![image](https://github.com/user-attachments/assets/0f9e37c4-a604-4b26-a18f-b56df5c3b8b5) : create a new card
+
+![image](https://github.com/user-attachments/assets/59fac66e-29e1-464d-b18e-d07d9b151394) : Generate a card from an IA prompt. See [IA](Plugins#ia)
+
+![image](https://github.com/user-attachments/assets/b569315f-1401-4031-9b21-b669a7a671ab) : save the card
+
+![image](https://github.com/user-attachments/assets/c7419ea3-225e-427d-b254-b19c10bc34bb) : rendering the card
+
+![image](https://github.com/user-attachments/assets/06503563-4d4e-4ea6-b129-f9776c4d6e53) : remove the current card
 
 
 # Edit your card
