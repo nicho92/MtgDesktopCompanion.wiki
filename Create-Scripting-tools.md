@@ -10,18 +10,17 @@ Script engine embed shortcut to Plugins :
 
 * `dao` to get the [current database](Plugins#DAO)
 * `provider` to get the [current provider](Plugins#provider)
-* `picture` to get the [current picture provider](Plugins#pictures)
-* `indexer` to get the MTGCardsIndexer.class
-* `generator` to get the MTGTextGenerator.class
-* `pricers` to get the MTGPricesProvider.class
-* `dashboard` (MTGDashBoard.class
-* `sniffers` to get the MTGDeckSniffer.class
-* `cache` to get the MTGPictureCache.class
-* `shoppers` to get the MTGShopper.class
-* `importexporters` to get the MTGCardsExport.class
-* `controler` to get the MTGControler.getInstance()
-* `servers` to get the MTGServer.class
-* `externalShop` to get the MTGExternalShop.class
+* `picture` to get the [current picture provider](Plugins#picture)
+* `indexer` to get the [current indexer](Plugins#indexer)
+* `importexporters` to get the list of enabled [export](Plugins#export)
+* `generator` to get the [current generator](Plugins#generator)
+* `pricers` to get the list of enabled [pricers](Plugins#pricer)
+* `dashboard` to get the [current dashboard](Plugins#dashboard)
+* `sniffers` to get the list of enabled [Deck Sniffers](Plugins#decksniffer)
+* `cache` to get the [current cache](Plugins#cache)
+* `servers` to get the list of the enabled [servers](Plugins#server)
+* `shoppers` to get the list of the enabled [shoppers](Plugins#shopper)
+* `externalShop` to get the list of the enabled [external shoppers](Plugins#EXTERNAL_SHOP)
 
 
 #Run patch
