@@ -39,7 +39,7 @@ You can choose multiple of each.
 
 ## Oracle Text
 
-The oracle editor embbed en small helper to get right syntax on your card redaction. 
+The oracle editor embbed en small helper to get right syntax on your card redaction. It use the selected [generator plugin](Plugins#generator).
 You can click on the term you want , then the helper will suggest you logical content from your text .
 
 ![image](https://github.com/user-attachments/assets/98391ae0-5b14-45ac-be1c-25a8aeab309c)
