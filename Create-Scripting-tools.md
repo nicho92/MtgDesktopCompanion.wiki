@@ -1,10 +1,10 @@
 MTGCompanion allow you to make some script to run when you want, or automat them with [[SERVER Qwartz]]
 
 
-#Toolbar
+# Toolbar
 
 
-#Use variables
+# Use variables
 
 Script engine embed shortcut to Plugins : 
 
@@ -23,13 +23,13 @@ Script engine embed shortcut to Plugins :
 * `externalShop` to get the list of the enabled [external shoppers](Plugins#EXTERNAL_SHOP)
 
 
-#Run patch
+# Run patch
 
 use this module when patchnote indicate " please run this script ", when you setup a new version.
 
 Just copy/past the script in the editor, or download / open it. 
 
-#Run Script
+# Run Script
 
 
 
