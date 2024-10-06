@@ -34,7 +34,7 @@ You can choose multiple of each.
 
 * First is used to set super type ( like Legendary, Snow Covered, ...). 
 * Second is for the card type ( Creature, Sorcery, .... ) 
-* The third one is a free handed sub type : Just use the small text box to set your differents subtype : 
+* The third one are a free handed sub types : Just use the text box and press enter to set your differents subtypes : 
 ![image](https://github.com/user-attachments/assets/f46be4c4-85fd-4f4e-9515-1309f9582085)
 
 
