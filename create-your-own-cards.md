@@ -8,7 +8,7 @@ The storage is used with :
 * [[PROVIDER Personnal_Data_Set_Provider]] for the card data storage
 * [[PICTURE Personal_Set_Pictures]] for the pictures storage
 
-# Create a SET
+# Manage a SET
 
 
 
