@@ -59,12 +59,11 @@ Magic Desktop Companion
 **News**
 * [[keep information about your favorite website]]
 
-**Announces**
-* [[create online announce]]
-
 **Scripting**
 * [[Create Scripting tools]]
 
+**Announces**
+* [[create online announce]]
 
 **Servers**
 * [[MTGDesktop Companion from web services]]
