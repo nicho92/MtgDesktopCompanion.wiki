@@ -26,6 +26,12 @@ This module use [News Plugins](Plugins#news)
 
 # Navigation
 
+Select the news provider on the tree
+
+Select the article on the table
+
+Use embedded browser to read ( or double click on the article table to open the browser).
+
 
 
 
