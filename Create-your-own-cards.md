@@ -47,14 +47,27 @@ You can click on the term you want , then the helper will suggest you logical co
 click on ![image](https://github.com/user-attachments/assets/ace5d750-b791-4d76-91a5-0dcda44ca5f4) to generate a completly random oracle text
 
 
-You have also a small mana symbol help to integrate them in your text : 
+You have also a mana symbols helper to integrate them in your text : 
 ![image](https://github.com/user-attachments/assets/4091a10e-69d9-4e4d-8b5c-a3fab321d765)
-
-
-
 
 
 ## Choose Picture
 
+Depending on the [chosen plugin](Plugins#editor), you will be able to use URL or Image button.
+
+* URL : Selected plugin can renderer card with an URL of a card on the web.
+* Image :  Selected plugin can renderer card with local image card.
+
+
 # Rendering
+
+Some renderer can use some metadata to customize your card : like Foil, Text size or promo type.
+
+When finished, just click on ![image](https://github.com/user-attachments/assets/c7419ea3-225e-427d-b254-b19c10bc34bb) to rendering your card
+
+![image](https://github.com/user-attachments/assets/8e8b001d-670b-4a33-8000-0023cf84df01)
+
+
+
+
 
