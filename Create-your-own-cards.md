@@ -67,7 +67,10 @@ When finished, just click on ![image](https://github.com/user-attachments/assets
 
 ![image](https://github.com/user-attachments/assets/8e8b001d-670b-4a33-8000-0023cf84df01)
 
+you can also see the json format rendering by clicking on ![image](https://github.com/user-attachments/assets/84f74c80-04a0-4ba0-b00a-f8139ff21b52). 
 
+When finish click on ![image](https://github.com/user-attachments/assets/b569315f-1401-4031-9b21-b669a7a671ab)
 
+Go back to the Set panel , and [reload set structure](Create-your-personal-set#manage-a-set) to set the card with good number
 
 
