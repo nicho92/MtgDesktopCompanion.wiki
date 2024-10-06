@@ -19,7 +19,22 @@ The storage is used with :
 ![image](https://github.com/user-attachments/assets/c7419ea3-225e-427d-b254-b19c10bc34bb) : refresh set structure ( ordering and numerotation)
 
 
+## Set form
 
+use this form to edit Set data : 
+
+![image](https://github.com/user-attachments/assets/42d7a02b-74ef-4103-9165-8dce2a365036)
+
+Count values will be automaticaly calculated
+
+## Cards table 
+
+when you select a set, the bottom table will show you cards of the set. Just double click to open it
+
+![image](https://github.com/user-attachments/assets/a88cc93a-a2e6-4c69-8633-5368c71a74a2)
+
+
+# Create a card
 
 
 
