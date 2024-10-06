@@ -10,6 +10,14 @@ The storage is used with :
 
 # Manage a SET
 
+![image](https://github.com/user-attachments/assets/0f9e37c4-a604-4b26-a18f-b56df5c3b8b5) : create a new set
+
+![image](https://github.com/user-attachments/assets/b569315f-1401-4031-9b21-b669a7a671ab) : save the set
+
+
+
+
+
 
 
 
