@@ -2,6 +2,8 @@ This module is a simple RSS reader from website stream.
 
 ![image](https://github.com/user-attachments/assets/abee2fee-f52a-4fc3-9248-99571dbfed68)
 
+This module use [News Plugins](Plugins#news)
+
 
 # ToolBar
 
@@ -20,6 +22,9 @@ This module is a simple RSS reader from website stream.
 ![image](https://github.com/user-attachments/assets/c9ef60bb-3c55-4a8b-8f0f-7eebfd8e8fac) : title of the news provider. As leaf on the tree ![image](https://github.com/user-attachments/assets/c65a4833-5f58-4930-b38f-7259e55239f5)
 
 ![image](https://github.com/user-attachments/assets/cb69a2ad-ac14-4d73-8ada-53c1d10aa1db) : the url of the provider
+
+
+# Navigation
 
 
 
