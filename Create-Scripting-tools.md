@@ -9,11 +9,11 @@ MTGCompanion allow you to make some script to run when you want, or automat them
 Script engine embbedd shortcut to Plugins : 
 
 * `dao` to get the [current database](Plugins#DAO)
-* `provider to get the [current provider]((Plugins#provider)
-* `picture to get the MTGPictureProvider.class
-* `indexer to get the MTGCardsIndexer.class
-* `generator to get the MTGTextGenerator.class
-* `pricers to get the MTGPricesProvider.class
+* `provider` to get the [current provider]((Plugins#provider)
+* `picture` to get the MTGPictureProvider.class
+* `indexer` to get the MTGCardsIndexer.class
+* `generator` to get the MTGTextGenerator.class
+* `pricers` to get the MTGPricesProvider.class
 * `dashboard` (MTGDashBoard.class
 * `sniffers` to get the MTGDeckSniffer.class
 * `cache` to get the MTGPictureCache.class
