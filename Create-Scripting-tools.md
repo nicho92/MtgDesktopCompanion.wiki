@@ -15,8 +15,7 @@ MTGCompanion allow you to make some script to run when you want, or automat them
 
 ![image](https://github.com/user-attachments/assets/8e3d0377-8ab5-4a62-9c93-4e024128f352) : run the script
 
-
-
+![image](https://github.com/user-attachments/assets/d63d0209-c0d3-4f11-b84d-8dd5f102edf5) : enable when a script is running. Then this button stop it
 
 
 # Use variables
