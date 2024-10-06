@@ -34,4 +34,5 @@ when you select a set, the bottom table will show you cards of the set. Just dou
 ![image](https://github.com/user-attachments/assets/a88cc93a-a2e6-4c69-8633-5368c71a74a2)
 
 
+![image](https://github.com/user-attachments/assets/71439d2b-52a6-440f-b44a-1b34a1cca5d5)
 
