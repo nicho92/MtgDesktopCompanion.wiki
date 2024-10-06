@@ -24,8 +24,21 @@ You can use the main form to edit card's data.
 To set mana cost, just click on the Mana text Field to open the dialog:  
 ![image](https://github.com/user-attachments/assets/086363f0-28b5-49db-aef7-b89dbf40a586)
 
-
 Just set how mana of each type you want to set. Click "Set mana" to apply
+
+## Types and sub types
+
+You can use 3 combobox to set the full type of the card: 
+
+You can choose multiple of each.
+
+* First is used to set super type ( like Legendary, Snow Covered, ...). 
+* Second is for the card type ( Creature, Sorcery, .... ) 
+* The third one is a free handed sub type : Just use the small text box to set your differents subtype : 
+![image](https://github.com/user-attachments/assets/f46be4c4-85fd-4f4e-9515-1309f9582085)
+
+
+
 
 
 ## Oracle Text
