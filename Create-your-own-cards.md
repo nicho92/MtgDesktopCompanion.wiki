@@ -37,11 +37,15 @@ You can choose multiple of each.
 * The third one are a free handed sub types : Just use the text box and press enter to set your differents subtypes : 
 ![image](https://github.com/user-attachments/assets/f46be4c4-85fd-4f4e-9515-1309f9582085)
 
-
-
-
-
 ## Oracle Text
+
+The oracle editor embbed en small helper to get right syntax on your card redaction.
+
+![image](https://github.com/user-attachments/assets/98391ae0-5b14-45ac-be1c-25a8aeab309c)
+
+You have also a small mana symbol help to integrate them in your text : 
+![image](https://github.com/user-attachments/assets/4091a10e-69d9-4e4d-8b5c-a3fab321d765)
+
 
 
 
