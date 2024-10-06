@@ -53,7 +53,8 @@ Magic Desktop Companion
 
 
 **Builder**
-* [[create your own cards]]
+* [[Create your personnal set]]
+* [[Create your own cards]]
 
 **News**
 * [[keep information about your favorite website]]
