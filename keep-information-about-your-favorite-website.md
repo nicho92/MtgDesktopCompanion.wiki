@@ -5,6 +5,14 @@ This module is a simple RSS reader from website stream.
 
 # ToolBar
 
+
+![image](https://github.com/user-attachments/assets/07a40288-af47-4c50-9024-c208a9ff395d) : click to add a new entry
+
+![image](https://github.com/user-attachments/assets/b58c0cbe-cdec-4160-aa9f-5cec627bb697) : click to save changes
+
+![image](https://github.com/user-attachments/assets/9b163ac1-ea2b-437d-a8a5-1a86cfdddca9) : click to remove selected entry
+
+
 ![image](https://github.com/user-attachments/assets/951fba41-e99a-4176-ac2f-09bcdae40e28) : select the news provider
  
 ![image](https://github.com/user-attachments/assets/19780f67-7086-4583-b62c-154fee3b55e3) : type the category. Will be used as node of the tree ![image](https://github.com/user-attachments/assets/b142826f-a6c7-4707-8c18-d364fc15b8a8)
