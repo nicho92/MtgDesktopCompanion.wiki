@@ -3,6 +3,15 @@ MTGCompanion allow you to make some script to run when you want, or automat them
 
 # Toolbar
 
+![image](https://github.com/user-attachments/assets/3c68dc5a-7f48-4846-80a2-29322bdf8580) : choose the [script engine](Plugins#script)
+
+![image](https://github.com/user-attachments/assets/af545991-3973-414c-9516-a8950cc186f1) : create new script
+
+![image](https://github.com/user-attachments/assets/83eed853-1a60-4c6d-8006-81a5989aada0) : open the script file
+
+![image](https://github.com/user-attachments/assets/b569315f-1401-4031-9b21-b669a7a671ab) : save the script
+
+
 
 # Use variables
 
