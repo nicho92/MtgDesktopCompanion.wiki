@@ -15,8 +15,16 @@ The card generator module will use [editor plugins](Plugins#editor) to rendering
 
 ![image](https://github.com/user-attachments/assets/06503563-4d4e-4ea6-b129-f9776c4d6e53) : remove the current card
 
-
 # Edit your card
+
+You can use the main form to edit card's data. 
+
+## Mana Cost
+
+## Oracle Text
+
+
+
 
 ## Choose Picture
 
