@@ -39,9 +39,13 @@ You can choose multiple of each.
 
 ## Oracle Text
 
-The oracle editor embbed en small helper to get right syntax on your card redaction.
+The oracle editor embbed en small helper to get right syntax on your card redaction. 
+You can click on the term you want , then the helper will suggest you logical content from your text .
 
 ![image](https://github.com/user-attachments/assets/98391ae0-5b14-45ac-be1c-25a8aeab309c)
+
+click on ![image](https://github.com/user-attachments/assets/ace5d750-b791-4d76-91a5-0dcda44ca5f4) to generate a completly random oracle text
+
 
 You have also a small mana symbol help to integrate them in your text : 
 ![image](https://github.com/user-attachments/assets/4091a10e-69d9-4e4d-8b5c-a3fab321d765)
