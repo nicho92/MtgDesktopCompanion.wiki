@@ -34,7 +34,4 @@ when you select a set, the bottom table will show you cards of the set. Just dou
 ![image](https://github.com/user-attachments/assets/a88cc93a-a2e6-4c69-8633-5368c71a74a2)
 
 
-# Create a card
-
-
 
