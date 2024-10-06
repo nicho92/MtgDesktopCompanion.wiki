@@ -63,7 +63,7 @@ Magic Desktop Companion
 * [[create online announce]]
 
 **Scripting**
-* [[create some script]]
+* [[Create Scripting tools]]
 
 
 **Servers**
