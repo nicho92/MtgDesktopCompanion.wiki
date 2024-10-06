@@ -22,6 +22,11 @@ Script engine embed shortcut to Plugins :
 * `shoppers` to get the list of the enabled [shoppers](Plugins#shopper)
 * `externalShop` to get the list of the enabled [external shoppers](Plugins#EXTERNAL_SHOP)
 
+you can press alt+space to enable suggestion 
+
+![image](https://github.com/user-attachments/assets/c2750aa0-b6e5-434b-9e44-3f605f3bb2fd)
+
+
 
 # Run patch
 
