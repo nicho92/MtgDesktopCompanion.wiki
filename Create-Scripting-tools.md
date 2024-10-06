@@ -6,7 +6,7 @@ MTGCompanion allow you to make some script to run when you want, or automat them
 
 #Use variables
 
-Script engine embbedd shortcut to Plugins : 
+Script engine embed shortcut to Plugins : 
 
 * `dao` to get the [current database](Plugins#DAO)
 * `provider` to get the [current provider]((Plugins#provider)
