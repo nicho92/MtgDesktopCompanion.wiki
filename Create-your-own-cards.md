@@ -11,6 +11,8 @@ The card generator module will use [editor plugins](Plugins#editor) to rendering
 
 ![image](https://github.com/user-attachments/assets/b569315f-1401-4031-9b21-b669a7a671ab) : save the card
 
+![image](https://github.com/user-attachments/assets/0eca3a6a-1ae4-4029-9816-fffdbd59cbf4) : import from an existing card
+
 ![image](https://github.com/user-attachments/assets/c7419ea3-225e-427d-b254-b19c10bc34bb) : rendering the card
 
 ![image](https://github.com/user-attachments/assets/06503563-4d4e-4ea6-b129-f9776c4d6e53) : remove the current card
