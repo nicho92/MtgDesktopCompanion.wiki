@@ -8,6 +8,7 @@ See [[Monitoring cards]] for details.
 
 You should indicate in the server configuration a list a notifiers you want to use . See [notifiers](Plugins#notifier)
 
+You can find help to server configuration : [[SERVER Alert_Trend_Server]]
 
 
 # Oversight Server 
