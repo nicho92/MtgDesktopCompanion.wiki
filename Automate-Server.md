@@ -4,8 +4,11 @@ At first startup, a `$HOME/.mtgdeskcompanion/data/quartz-config.xml` will be cre
 
 This config file can be edited to manage your different job.
 
-
 # Announce Job
 
 
 # Script Jobs
+
+
+# Cron
+You can use this link to help you to build your cron syntax 
