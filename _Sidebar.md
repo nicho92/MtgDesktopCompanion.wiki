@@ -65,6 +65,11 @@ Magic Desktop Companion
 **Announces**
 * [[create online announce]]
 
+
+**Chat**
+* [[chat and share with mtgcompanion users]]
+* [[search cards from mtgcompanion users]]
+
 **Servers**
 * [[MTGDesktop Companion from web services]]
 * [[Be alerted for your bidded cards ]]
