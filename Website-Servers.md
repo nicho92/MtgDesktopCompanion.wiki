@@ -2,10 +2,6 @@ MTGCompanion embbeded Jetty server for external access.
 
 Theses web server are html frontend, and use [[SERVER Json_Http_Server]] to access data.
 
-
-# Default configurations 
-
-
 # Export the front end
 
 In configuration panel / Site panel, you can export the front end to an external directory. Usefull if you want to store your site on an online server.
