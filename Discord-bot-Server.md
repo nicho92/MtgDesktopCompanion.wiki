@@ -1,7 +1,7 @@
 This bot will answer to discord's user query : 
 
 
-# Create an app
+# Create a bot account
 
 In order to work with the library and the Discord API in general, we must first create a Discord Bot account.
 
@@ -26,42 +26,35 @@ Creating a Bot account is a pretty straightforward process.
 Copy the token using the “Copy” button.
 **This is not the Client Secret at the General Information page.**
 
-
-It should be worth noting that this token is essentially your bot’s password. You should never share this with someone else. In doing so, someone can log in to your bot and do malicious things, such as leaving servers, ban all members inside a server, or pinging everyone maliciously.
-
-The possibilities are endless, so do not share this token.
-
-If you accidentally leaked your token, click the “Regenerate” button as soon as possible. This revokes your old token and re-generates a new one. Now you need to use the new token to login.
+`It should be worth noting that this token is essentially your bot’s password. You should never share this with someone else. In doing so, someone can log in to your bot and do malicious things, such as leaving servers, ban all members inside a server, or pinging everyone maliciously.`
+`The possibilities are endless, so do not share this token. If you accidentally leaked your token, click the “Regenerate” button as soon as possible. This revokes your old token and re-generates a new one. Now you need to use the new token to login.`
 
 And that’s it. You now have a bot account and you can login with that token.
 
-Inviting Your Bot
-So you’ve made a Bot User but it’s not actually in any server.
+# Inviting Your Bot
 
-If you want to invite your bot you must create an invite URL for it.
+So you’ve made a Bot User but it’s not actually in any server. If you want to invite your bot you must create an invite URL for it.
 
-Make sure you’re logged on to the [Discord website](https://discord.com/).
+1. Make sure you’re logged on to the [Discord website](https://discord.com/).
+2. Navigate to the [application page](https://discord.com/developers/applications)
+3. Click on your bot’s page.
+4. Go to the “OAuth2 > URL Generator” tab.
 
-Navigate to the [application page](https://discord.com/developers/applications)
+![image](https://github.com/user-attachments/assets/a5ad3134-370a-4ff2-8c47-39c61fc5eeac)
 
-Click on your bot’s page.
 
-Go to the “OAuth2 > URL Generator” tab.
 
-How the OAuth2 page should look like.
-Tick the “bot” checkbox under “scopes”.
+5. Tick the “bot” checkbox under “scopes”.
+![image](https://github.com/user-attachments/assets/8ea105d1-47b9-42f7-b560-466088480fbc)
 
-The scopes checkbox with "bot" ticked.
-Tick the permissions required for your bot to function under “Bot Permissions”.
+6. Tick the permissions required for your bot to function under “Bot Permissions”.
 
-Please be aware of the consequences of requiring your bot to have the “Administrator” permission.
+* Please be aware of the consequences of requiring your bot to have the “Administrator” permission.
 
-Bot owners must have 2FA enabled for certain actions and permissions when added in servers that have Server-Wide 2FA enabled. Check the [2FA support page](https://support.discord.com/hc/en-us/articles/219576828-Setting-up-Two-Factor-Authentication) for more information.
+* Bot owners must have 2FA enabled for certain actions and permissions when added in servers that have Server-Wide 2FA enabled. Check the [2FA support page](https://support.discord.com/hc/en-us/articles/219576828-Setting-up-Two-Factor-Authentication) for more information.
 
-The permission checkboxes with some permissions checked.
-Now the resulting URL can be used to add your bot to a server. Copy and paste the URL into your browser, choose a server to invite the bot to, and click “Authorize”.
+![image](https://github.com/user-attachments/assets/a208191a-3924-4ed2-b68c-ac881b89c5bf)
 
+7. Now the resulting URL can be used to add your bot to a server. Copy and paste the URL into your browser, choose a server to invite the bot to, and click “Authorize”.
 
 The person adding the bot needs “Manage Server” permissions to do so.
-
-If you want to generate this URL dynamically at run-time inside your bot and using the [discord.Permissions](https://discordpy.readthedocs.io/en/stable/api.html#discord.Permissions) interface, you can use [discord.utils.oauth_url()](https://discordpy.readthedocs.io/en/stable/api.html#discord.utils.oauth_url).
