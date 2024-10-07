@@ -73,9 +73,10 @@ Magic Desktop Companion
 **Servers**
 * [[Rest Backend Server]]
 * [[Website Servers]]
-* [[Discord bot service]]
+* [[Discord bot Server]]
 * [[Prices Manager Server]]
 * [[Automate Server]]
+* [[Community Server]]
 * [[Technical Servers]]
 
 
