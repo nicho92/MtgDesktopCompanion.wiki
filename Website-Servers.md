@@ -1,6 +1,6 @@
 MTGCompanion embbeded Jetty server for external access.
 
-This web server are html frontend, and use [[SERVER Http Json Server]] to access data.
+This web server are html frontend, and use [[SERVER Json_Http_Server]] to access data.
 
 
 # Default configurations 
