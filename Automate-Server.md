@@ -9,7 +9,8 @@ This config file can be edited to manage your different job.
 This embedded job is used for Announce management, and change the status of announce with the expiration date.
 
 `
-<job>
+           <schedule>
+		<job>
 			<name>Job-Announce</name>
 			<group>Group-Announce</group>
 			<description>Announces status updates</description>
@@ -25,7 +26,8 @@ This embedded job is used for Announce management, and change the status of anno
 				<cron-expression>0/59 * * * * ?</cron-expression>
 			</cron>
 		</trigger>
-
+		
+	</schedule>
 `
 
 
