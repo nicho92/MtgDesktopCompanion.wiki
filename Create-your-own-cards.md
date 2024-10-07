@@ -65,7 +65,7 @@ You can use IA by clicking on ![image](https://github.com/user-attachments/asset
 
 You'll open a input box to type your prompt : ![image](https://github.com/user-attachments/assets/d10d6987-0184-495a-9dac-ee7f5d7756ef)
 
-the rendering automaticaly
+Choose a picture and render it ;)
 
 ![image](https://github.com/user-attachments/assets/271f947c-38ff-420f-87ab-10c40bcc73a2)
 
