@@ -12,3 +12,4 @@ This config file can be edited to manage your different job.
 
 # Cron
 You can use this link to help you to build your cron syntax 
+https://www.freeformatter.com/cron-expression-generator-quartz.html#cronexpressionexamples
