@@ -71,10 +71,13 @@ Magic Desktop Companion
 * [[search cards from mtgcompanion users]]
 
 **Servers**
-* [[MTGDesktop Companion from web services]]
-* [[Be alerted for your bidded cards ]]
+* [[Rest Backend Server]]
+* [[Website Servers]]
 * [[Discord bot service]]
-* [[chat and share your stock and deck with other users]]
+* [[Prices Manager Server]]
+* [[Automate Server]]
+* [[Technical Servers]]
+
 
 **Tools**
 * [[generate a binder tag]]
