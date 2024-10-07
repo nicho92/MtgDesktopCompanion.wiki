@@ -59,6 +59,22 @@ Depending on the [chosen plugin](Plugins#editor), you will be able to use URL or
 * Image :  Selected plugin can renderer card with local image card.
 
 
+# Using IA to generate 
+
+You can use IA by clicking on ![image](https://github.com/user-attachments/assets/59fac66e-29e1-464d-b18e-d07d9b151394).
+
+You'll open a input box to type your prompt : ![image](https://github.com/user-attachments/assets/d10d6987-0184-495a-9dac-ee7f5d7756ef)
+
+the rendering automaticaly
+
+![image](https://github.com/user-attachments/assets/271f947c-38ff-420f-87ab-10c40bcc73a2)
+
+
+
+
+
+
+
 # Rendering
 
 Some renderer can use some metadata to customize your card : like Foil, Text size or promo type.
