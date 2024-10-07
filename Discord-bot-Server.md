@@ -17,18 +17,14 @@ Creating a Bot account is a pretty straightforward process.
 4. Give the application a name and click “Create”.
 ![image](https://github.com/user-attachments/assets/77a488a6-acfc-4067-8b50-59ee2d4d0a51)
 
-
 5. Navigate to the “Bot” tab to configure it.
 
-
 6. Make sure that Public Bot is ticked if you want others to invite your bot.
+* You should also make sure that Require OAuth2 Code Grant is unchecked unless you are developing a service that needs it. If you’re unsure, then leave it unchecked.
+![image](https://github.com/user-attachments/assets/b72b233a-7996-4483-b3b3-ee505d15fa46)
 
-You should also make sure that Require OAuth2 Code Grant is unchecked unless you are developing a service that needs it. If you’re unsure, then leave it unchecked.
-
-How the Bot User options should look like for most people.
 Copy the token using the “Copy” button.
-
-This is not the Client Secret at the General Information page.
+**This is not the Client Secret at the General Information page.**
 
 
 It should be worth noting that this token is essentially your bot’s password. You should never share this with someone else. In doing so, someone can log in to your bot and do malicious things, such as leaving servers, ban all members inside a server, or pinging everyone maliciously.
