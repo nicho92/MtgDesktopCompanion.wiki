@@ -53,7 +53,8 @@ Add accounts for various connections into MTG Companion. See [[Configuring exter
 
 
 ### Site
-* Export the selected website front end to external directory. Used if you want to host your front end on a external server
+* Export the selected website front end to external directory. Used if you want to host your front end on a external server.
+See [Export front end](Website-Servers#export-the-front-end) for more details.
 
 
 
