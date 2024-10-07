@@ -32,6 +32,38 @@ This embedded job is used for Announce management, and change the status of anno
 
 # Script Jobs
 
+you can integrate your script in a job to run them periodicaly . See [[Create Scripting tools]]
+
+```
+
+                 <job>
+			<name>JobA</name>
+			<group>Group1</group>
+			<description>This is Job A</description>
+			<job-class>org.magic.services.jobs.ScripterJob</job-class>
+			<job-data-map>
+				<entry>
+				  <key>SCRIPT_NAME</key>
+				  <value>/path/to/the/scriptName.groovy</value>
+				</entry>
+			</job-data-map>
+		</job>
+
+		<trigger>
+			<cron>
+				<name>TriggerA</name>
+				<job-name>JobA</job-name>
+				<job-group>Group1</job-group>
+				<cron-expression>0/10 * * * * ?</cron-expression>
+			</cron>
+		</trigger>
+
+
+
+
+
+```
+
 
 # Cron
 You can use this link to help you to build your cron syntax 
