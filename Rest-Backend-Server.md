@@ -1,7 +1,7 @@
 # Description 
 
 This service embeded in MTGCompanion will expose many functions you have in the desktop client in web endpoints.
-You can find the swagger here : https://app.swaggerhub.com/apis/MTGCompanion/MTGCompanion3/2.48#/info
+You can find the swagger here : https://app.swaggerhub.com/apis/MTGCompanion/MTGCompanion3/
 
 # Web Servers
 
