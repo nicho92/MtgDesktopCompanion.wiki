@@ -28,6 +28,10 @@ Search and find and share all price information about a card
 
 ## Web Shop
 
+sells your stock throught the website. See [[Configure your embbeded webshop]] for more details
+![image](https://github.com/user-attachments/assets/142dfb9c-cfc9-4947-aacd-1489940c2852)
+
+
 ## Web Traders
 
 
