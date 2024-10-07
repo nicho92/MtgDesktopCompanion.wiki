@@ -8,7 +8,6 @@ This web server are html frontend, and use [[SERVER Http Json Server]] to access
 
 # Export the front end
 
-
 # Web Server : 
 
 ## Collection Web Server
@@ -21,10 +20,15 @@ You can share your collections on the web
 Search and find and share all price information about a card 
 ![image](https://github.com/user-attachments/assets/d14c28ba-f32a-4e0a-98c3-21f91678afa9)
 
-
 ## Web Dashboard Monitor
 
+Audit tool for your online service usage
+![image](https://github.com/user-attachments/assets/fd95460a-07e7-42f0-8f83-5707ed8578ce)
+
 ## Web UI Server
+
+a small embedded web ui for manage your mtg companion
+![image](https://github.com/user-attachments/assets/82d295a4-ece3-4240-a59d-77ed69b83e95)
 
 ## Web Shop
 
@@ -33,6 +37,9 @@ sells your stock throught the website. See [[Configure your embbeded webshop]] f
 
 
 ## Web Traders
+
+market place where you put your announces and trade. See [[create online announce]] for details
+![image](https://github.com/user-attachments/assets/0975b6b6-2a27-43bc-a16a-2868fdf1594b)
 
 
 
