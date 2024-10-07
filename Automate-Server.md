@@ -25,8 +25,6 @@ This embedded job is used for Announce management, and change the status of anno
 				<cron-expression>0/59 * * * * ?</cron-expression>
 			</cron>
 		</trigger>
-		
-	
 ```
 
 
@@ -57,11 +55,6 @@ you can integrate your script in a job to run them periodicaly . See [[Create Sc
 				<cron-expression>0/10 * * * * ?</cron-expression>
 			</cron>
 		</trigger>
-
-
-
-
-
 ```
 
 
