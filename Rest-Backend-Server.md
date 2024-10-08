@@ -26,7 +26,9 @@ Then, restart the server.
 ## Enable access control 
 
 You can fill the Access-Control-Allow-Origin field to control who can access to your service.
-* : A response that tells the browser to allow code from any origin to access a resource
+
+*: A response that tells the browser to allow code from any origin to access a resource
+
 <url> : A response that tells the browser to allow requesting code from the origin <url>
 
 
