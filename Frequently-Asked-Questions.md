@@ -13,4 +13,8 @@ After building the source or extracting a release archive you will need to go to
 
 Make sure you have Jave SE installed. [https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
+Install JDK : 
+* [windows](https://docs.oracle.com/en/java/javase/11/install/installation-jdk-microsoft-windows-platforms.html)
+* [linux](https://docs.oracle.com/en/java/javase/22/install/installation-jdk-linux-platforms.html#GUID-19D58769-FD72-4353-A935-40FCD82A7A81)
+
 This is different from the standard JRE install that you would normally get. You will need to install Java SE version 16 or higher to run the application.
