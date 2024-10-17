@@ -1,7 +1,7 @@
 Welcome to the MtgDesktopCompanion manual!
 
 
-## So, what can it do for you ?
+## So, what can do for you ?
 
 -> select card's sources (mtgjson, scryfall, ...) 
 
