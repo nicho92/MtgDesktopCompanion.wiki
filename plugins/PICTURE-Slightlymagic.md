@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-PICS_DIR|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion\data\forge||
+PICS_DIR|Directory where are stored files|Text|$USER_HOME/\.magicDeskCompanion\data\forge||

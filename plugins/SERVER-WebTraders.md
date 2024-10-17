@@ -14,7 +14,7 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-KEYSTORE_URI|location of certificate keystore|Text|$USER_HOME\.magicDeskCompanion\data\jetty.jks||
+KEYSTORE_URI|location of certificate keystore|Text|$USER_HOME/\.magicDeskCompanion\data\jetty.jks||
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
 SERVER-SSL-PORT|listening port for https|Number|443|Any value from 443<br>|
 SERVER-PORT|listening port for webserver|Number|80|Any value from 80<br>|

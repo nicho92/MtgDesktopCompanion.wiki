@@ -14,10 +14,10 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-SMTP|the smtp server name or ip|Text|smtp.server.com||
 FROM|the sender email.|Text|me@server.com||
-SSL|the smtp server use SSL|Boolean|true|true<br>false<br>|
-SMTP_PASS|password for the authentication|Text|password||
-SMTP_LOGIN|allowed user for the smtp server|Text|login||
-PORT|the smtp port|Number|25|Any value from 25<br>|
+SMTP|the smtp server name or ip|Text|smtp.server.com||
 SEND_TO|the destination mail for notification|Text|you@server.com||
+PORT|the smtp port|Number|25|Any value from 25<br>|
+SMTP_LOGIN|allowed user for the smtp server|Text|login||
+SMTP_PASS|password for the authentication|Text|password||
+SSL|the smtp server use SSL|Boolean|true|true<br>false<br>|

@@ -22,4 +22,4 @@ WEB_PORT|set web console port if enable|Number|8082|Any value between 1024 and 6
 DB_NAME|database name|Text|mtgdesktopclient||
 LOGIN|user allowed to connect to the database|Text|SA||
 PARAMS|JDBC parameters append to the url|Text|||
-SERVERNAME|server name or ip where database is stored|Text|$USER_HOME\.magicDeskCompanion\data||
+SERVERNAME|server name or ip where database is stored|Text|$USER_HOME/\.magicDeskCompanion\data||

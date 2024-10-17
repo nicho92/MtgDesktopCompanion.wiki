@@ -14,7 +14,7 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-TIMEOUT_MINUTE|Timeout in minute when server will do the job|Number|1440|Any value from 1<br>|
 THREAD_PAUSE|Timeout in minute between each query. Used when external source block for ddos|Number|2000|Any value from 2000<br>|
-COLLECTION|Choose the collection for the price caching|Text|Library||
+TIMEOUT_MINUTE|Timeout in minute when server will do the job|Number|1440|Any value from 1<br>|
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
+COLLECTION|Choose the collection for the price caching|Text|Library||

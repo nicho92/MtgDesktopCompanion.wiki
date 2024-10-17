@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-ARENA_LOG_FILE|File where is stored data|Text|$USER_HOME\AppData\LocalLow\Wizards Of The Coast\MTGA\Player.log||
+ARENA_LOG_FILE|File where is stored data|Text|$USER_HOME/\AppData\LocalLow\Wizards Of The Coast\MTGA\Player.log||

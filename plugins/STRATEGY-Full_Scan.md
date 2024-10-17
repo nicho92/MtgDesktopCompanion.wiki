@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-DATA|File where is stored data|Text|$USER_HOME\.magicDeskCompanion\data\recog||
+DATA|File where is stored data|Text|$USER_HOME/\.magicDeskCompanion\data\recog||

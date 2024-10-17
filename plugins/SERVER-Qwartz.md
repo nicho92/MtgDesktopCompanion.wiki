@@ -20,5 +20,5 @@ org.quartz.plugin.jobInitializer.class|Class implementation of config file proce
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
 org.quartz.scheduler.instanceName|the instance name of qwartz|Text|MTGCompanion-schedule||
 org.quartz.plugin.jobInitializer.scanInterval|Timeout in second where new jobs are scanned|Number|60|Any value from 10<br>|
-org.quartz.plugin.jobInitializer.fileNames|path to the config file|Text|$USER_HOME\.magicDeskCompanion\data\quartz-config.xml||
+org.quartz.plugin.jobInitializer.fileNames|path to the config file|Text|$USER_HOME/\.magicDeskCompanion\data\quartz-config.xml||
 org.quartz.jobStore.class|class implementation used for the jobs|Text|org.quartz.simpl.RAMJobStore||

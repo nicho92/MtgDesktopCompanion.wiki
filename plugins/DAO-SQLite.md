@@ -19,4 +19,4 @@ SERVERPORT|listening port of the database|Text||Any value between 1024 and 65535
 DB_NAME|database name|Text|||
 LOGIN|user allowed to connect to the database|Text|SA||
 PARAMS|JDBC parameters append to the url|Text|||
-SERVERNAME|File where is stored data|Text|$USER_HOME\.magicDeskCompanion\data\mtgcompanion.sqlite||
+SERVERNAME|File where is stored data|Text|$USER_HOME/\.magicDeskCompanion\data\mtgcompanion.sqlite||

@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-DIRECTORY|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion\data\privateSets||
+DIRECTORY|Directory where are stored files|Text|$USER_HOME/\.magicDeskCompanion\data\privateSets||

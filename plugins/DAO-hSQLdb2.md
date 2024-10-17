@@ -20,4 +20,4 @@ MODE|select storage mode. File will persiste data on drive, mem will store data 
 DB_NAME|database name|Text|mtgdesktopclient||
 LOGIN|user allowed to connect to the database|Text|SA||
 PARAMS|JDBC parameters append to the url|Text|;sql.lowercase_ident=true||
-SERVERNAME|server name or ip where database is stored|Text|$USER_HOME\.magicDeskCompanion\data\hsqldao||
+SERVERNAME|server name or ip where database is stored|Text|$USER_HOME/\.magicDeskCompanion\data\hsqldao||

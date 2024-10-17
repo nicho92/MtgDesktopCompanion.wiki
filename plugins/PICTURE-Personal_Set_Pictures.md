@@ -15,4 +15,4 @@ Need Authenticator : No
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 FORMAT|Image format for storage|Text|PNG|PNG<br>JPG<br>BMP<br>|
-PICS_DIR|Directory where are stored files|Text|$USER_HOME\.magicDeskCompanion\data\privateSets\pics||
+PICS_DIR|Directory where are stored files|Text|$USER_HOME/\.magicDeskCompanion\data\privateSets\pics||

@@ -14,4 +14,4 @@ Need Authenticator : No
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-ROOT|File where is stored data|Text|$USER_HOME\.magicDeskCompanion\data\ged.zip||
+ROOT|File where is stored data|Text|$USER_HOME/\.magicDeskCompanion\data\ged.zip||
