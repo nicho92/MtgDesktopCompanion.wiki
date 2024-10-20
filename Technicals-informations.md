@@ -1,0 +1,1 @@
+MTGCompanion let you to have a view on current process 
