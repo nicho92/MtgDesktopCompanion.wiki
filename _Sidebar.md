@@ -83,6 +83,7 @@ Magic Desktop Companion
 **Tools**
 * [[generate a binder tag]]
 * [[use Chrome plugin]]
+* [[Technicals informations]]
 
 **Administration**
 * [[Configuring your application]]
