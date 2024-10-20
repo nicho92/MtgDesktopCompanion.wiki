@@ -11,4 +11,5 @@ The dialog will show you many technical information process.
 * Tasks : The MTGCompanion tasks ( worker and runnable).
 * Network : all the online queries initiated by the app.
 * Qwartz Script : if the [[SERVER Qwartz]] is running. You'll get all the job's data
+* Queries : get all [[DAO]] queries informations
 
