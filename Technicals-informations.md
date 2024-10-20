@@ -21,6 +21,7 @@ The dialog will show you many technical information process.
 * JsonServer Queries: if the [[SERVER Json_Http_Server]] is running. get all the request of your Json Server.
 * Activemq : if the [[SERVER ActiveMQ]] is running. You'll get all the queries and online users.
 
+![image](https://github.com/user-attachments/assets/be37c9fc-c6fc-40cf-a213-eceebb7850d8)
 
 
 
