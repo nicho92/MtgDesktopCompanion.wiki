@@ -18,6 +18,7 @@ The Configuration Tab holds various global settings for the application
 * Default Stock button: Set what the default values will be for newly imported stock items such as quantity, condition, and language. see [[define default stock item]]
 * Create config backup file: Allows you to export or import a copy to the MTG Companion config file.
 * Update to Pre-Release: Allows MTG Companion to notify you if a new pre-release builds exist. Otherwise, only notification for stable release.
+* Technical Service logging : will enable data log process backup. May the apps be more slower. See [[Technicals informations]]
 
 ### GUI
 * GUI Language: Sets the language for the MTG Companion GUI.
