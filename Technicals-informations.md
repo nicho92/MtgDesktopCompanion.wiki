@@ -11,5 +11,16 @@ The dialog will show you many technical information process.
 * Tasks : The MTGCompanion tasks ( worker and runnable).
 * Network : all the online queries initiated by the app.
 * Qwartz Script : if the [[SERVER Qwartz]] is running. You'll get all the job's data
-* Queries : get all [[DAO]] queries informations
+* Files Access : the MTGCompanion files manipulations on your drive
+* Logs : the MTGCompanion logs.
+* Files : the file present in your [GED](Plugins#ged) plugins
+* Queries : get all [DAO](Plugins#dao) queries informations
+* DB Size: get the [DAO](Plugins#dao) storage size informations
+* Discord : if the [[SERVER Discord]] is running. You'll get all the queries answered by your server.
+* JsonServer Cache : if the [[SERVER Json_Http_Server]] is running. get cached data of your Json Server.
+* JsonServer Queries: if the [[SERVER Json_Http_Server]] is running. get all the request of your Json Server.
+
+
+
+
 
