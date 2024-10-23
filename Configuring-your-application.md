@@ -41,7 +41,7 @@ Enables or disable various modules for the application. These modules show up in
 Add accounts for various connections into MTG Companion. See [[Configuring external accounts access]]
 
 ### Databases
-* Backup dao to file: Backs up the database to a file.
+* Backup dao to file: Backs up the database to another [Dao](Plugins#dao).
 * Duplicate to: Copy your current database to the selected database type.
 * Location: The file path to your current database
 * Size: The current size of your database file
