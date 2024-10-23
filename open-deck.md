@@ -10,3 +10,6 @@ Open dialog will allow you to choose your stored deck .
 Click on ![image](https://github.com/user-attachments/assets/83eed853-1a60-4c6d-8006-81a5989aada0) to open it 
 
 or ![image](https://github.com/user-attachments/assets/9955cb77-b1de-4327-a771-533af9284814) to delete it
+
+
+You can use column header to filter the deck list
