@@ -12,4 +12,6 @@ updateXXXX.groovy for : Alerts items, Collection/Stock Items, Custom and Decks i
 * **DAOFileBackup** : will store your dao files (h2, hsql and sqlite) to another directory. Usefill with [[Server Qwartz]] job to scheduled backup for your database 
 * **deckConverter** : automatic converter for one file format export to another format (exemple : convert Xmage deck format to Cockatrice XML file)
 * **deckImporter**  : Import all deck from a selected [deck Sniffer](Plugins#decksniffer).
-
+* **financialConvertor** : will update the currency changes values.
+* **indexation** : will update the current [index](Plugins#indexer) with latest cards data.
+* **propertiesCleaner** : MTGCompanion has many updates and some [[plugins]] properties are deprecated but not removed.. this script will clean all of your configuration
