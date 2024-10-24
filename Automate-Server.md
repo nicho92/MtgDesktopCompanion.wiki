@@ -42,7 +42,8 @@ you can integrate your script in a job to run them periodicaly . See [[Create Sc
 			<job-data-map>
 				<entry>
 				  <key>SCRIPT_NAME</key>
-				  <value>/path/to/the/scriptName.groovy</value>
+				  <value>scriptName.groovy</value>
+<!-- the script need to be in directory $USER_HOME/.magicDeskCompanion/data/scripts directory -->
 				</entry>
 			</job-data-map>
 		</job>
