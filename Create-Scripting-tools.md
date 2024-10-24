@@ -53,7 +53,7 @@ Just copy/past the script in the editor, or download / open it.
 Just click on ![image](https://github.com/user-attachments/assets/8e3d0377-8ab5-4a62-9c93-4e024128f352) to run the script and wait for results ;)
 
 
-You can find some sample or usefull script [here](https://github.com/nicho92/MtgDesktopCompanion/tree/master/src/main/resources/script)
+You can find some sample or usefull script [here](Somes-usefull-online-scripts)
 
 
 
