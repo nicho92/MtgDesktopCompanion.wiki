@@ -89,9 +89,3 @@ Magic Desktop Companion
 * [[Configuring your application]]
 * [[Plugins]]
 * [[Configuring external accounts access]]
-
-**Commons usage**
-
-
-
-
