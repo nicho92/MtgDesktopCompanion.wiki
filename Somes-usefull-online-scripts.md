@@ -14,6 +14,7 @@ updateXXXX.groovy for : Alerts items, Collection/Stock Items, Custom and Decks i
 * **deckImporter**  : Import all deck from a selected [deck Sniffer](Plugins#decksniffer).
 * **financialConvertor** : will update the currency changes values.
 * **indexation** : will update the current [index](Plugins#indexer) with latest cards data.
+* **pricesCaching** : will download all the latest prices from the selected [Dashboard](Plugins#dashboard).
 * **propertiesCleaner** : MTGCompanion has many updates and some [[Plugins]] properties are deprecated but not removed.. this script will clean all of your configuration
 
 
