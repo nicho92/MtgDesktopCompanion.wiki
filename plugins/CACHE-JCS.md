@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/cache/JCS.conf
-
-Category :CACHE
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/cache/JCS.conf
+* Category :CACHE
+* Version :2.2.1
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

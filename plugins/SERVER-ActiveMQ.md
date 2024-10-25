@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/server/ActiveMQ.conf
-
-Category :SERVER
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/server/ActiveMQ.conf
+* Category :SERVER
+* Version :2.37.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

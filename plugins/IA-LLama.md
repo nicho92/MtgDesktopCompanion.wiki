@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/ia/LLama.conf
-
-Category :IA
-
-Status : DEV
-
-Need Authenticator : Yes
-
+* File Location : $USER_HOME/.magicDeskCompanion/ia/LLama.conf
+* Category :IA
+* Version :1.0
+* Status : DEV
+* Need Authenticator : Yes
 
 
 # Configure the plugin

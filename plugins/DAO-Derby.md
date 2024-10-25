@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/dao/Derby.conf
-
-Category :DAO
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/dao/Derby.conf
+* Category :DAO
+* Version :10.17
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

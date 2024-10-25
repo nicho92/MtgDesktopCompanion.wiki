@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/server/Discord.conf
-
-Category :SERVER
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/server/Discord.conf
+* Category :SERVER
+* Version :5.1.2_5f799f1
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

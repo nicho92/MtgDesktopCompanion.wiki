@@ -1,10 +1,9 @@
 # Technical information
-
 * File Location : $USER_HOME/.magicDeskCompanion/token/Cockatrice.conf
 * Category :TOKEN
+* Version :1.0
 * Status : BETA
 * Need Authenticator : No
-
 
 
 # Configure the plugin

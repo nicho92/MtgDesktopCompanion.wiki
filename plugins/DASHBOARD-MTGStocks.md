@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/dashboard/MTGStocks.conf
-
-Category :DASHBOARD
-
-Status : BETA
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/dashboard/MTGStocks.conf
+* Category :DASHBOARD
+* Version :1.1.3
+* Status : BETA
+* Need Authenticator : No
 
 
 # Configure the plugin

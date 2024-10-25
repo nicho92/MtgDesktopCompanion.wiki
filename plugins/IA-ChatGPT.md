@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/ia/ChatGPT.conf
-
-Category :IA
-
-Status : STABLE
-
-Need Authenticator : Yes
-
+* File Location : $USER_HOME/.magicDeskCompanion/ia/ChatGPT.conf
+* Category :IA
+* Version :v1
+* Status : STABLE
+* Need Authenticator : Yes
 
 
 # Configure the plugin

@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/script/Groovy.conf
-
-Category :SCRIPT
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/script/Groovy.conf
+* Category :SCRIPT
+* Version :3.0.22
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

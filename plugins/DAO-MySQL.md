@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/dao/MySQL.conf
-
-Category :DAO
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/dao/MySQL.conf
+* Category :DAO
+* Version :9.1
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

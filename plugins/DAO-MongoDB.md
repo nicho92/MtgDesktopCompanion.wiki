@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/dao/MongoDB.conf
-
-Category :DAO
-
-Status : BETA
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/dao/MongoDB.conf
+* Category :DAO
+* Version :3.12.14
+* Status : BETA
+* Need Authenticator : No
 
 
 # Configure the plugin

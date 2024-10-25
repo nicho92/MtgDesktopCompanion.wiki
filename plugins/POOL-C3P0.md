@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/pool/C3P0.conf
-
-Category :POOL
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/pool/C3P0.conf
+* Category :POOL
+* Version :null
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

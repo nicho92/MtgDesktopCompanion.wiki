@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/pricer/StarCityGame.conf
-
-Category :PRICER
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/pricer/StarCityGame.conf
+* Category :PRICER
+* Version :0.5
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

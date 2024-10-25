@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MTGDecks.conf
-
-Category :DECKSNIFFER
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MTGDecks.conf
+* Category :DECKSNIFFER
+* Version :0.1
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

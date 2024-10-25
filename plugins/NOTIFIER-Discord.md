@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/notifier/Discord.conf
-
-Category :NOTIFIER
-
-Status : STABLE
-
-Need Authenticator : Yes
-
+* File Location : $USER_HOME/.magicDeskCompanion/notifier/Discord.conf
+* Category :NOTIFIER
+* Version :5.1.2_5f799f1
+* Status : STABLE
+* Need Authenticator : Yes
 
 
 # Configure the plugin

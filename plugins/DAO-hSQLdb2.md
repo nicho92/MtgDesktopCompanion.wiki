@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/dao/hSQLdb2.conf
-
-Category :DAO
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/dao/hSQLdb2.conf
+* Category :DAO
+* Version :2.7
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

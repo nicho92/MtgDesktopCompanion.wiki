@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/export/Card Kingdom.conf
-
-Category :EXPORT
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/export/Card Kingdom.conf
+* Category :EXPORT
+* Version :1.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

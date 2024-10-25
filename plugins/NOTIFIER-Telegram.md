@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/notifier/Telegram.conf
-
-Category :NOTIFIER
-
-Status : STABLE
-
-Need Authenticator : Yes
-
+* File Location : $USER_HOME/.magicDeskCompanion/notifier/Telegram.conf
+* Category :NOTIFIER
+* Version :1.0
+* Status : STABLE
+* Need Authenticator : Yes
 
 
 # Configure the plugin

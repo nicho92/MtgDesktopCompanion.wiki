@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/dao/Firebird.conf
-
-Category :DAO
-
-Status : DEV
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/dao/Firebird.conf
+* Category :DAO
+* Version :5.0
+* Status : DEV
+* Need Authenticator : No
 
 
 # Configure the plugin

@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/provider/MTGSQLive.conf
-
-Category :PROVIDER
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/provider/MTGSQLive.conf
+* Category :PROVIDER
+* Version :null
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

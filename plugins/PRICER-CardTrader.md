@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/pricer/CardTrader.conf
-
-Category :PRICER
-
-Status : DEV
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/pricer/CardTrader.conf
+* Category :PRICER
+* Version :0.0.47
+* Status : DEV
+* Need Authenticator : No
 
 
 # Configure the plugin

@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/server/MXBean Server.conf
-
-Category :SERVER
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/server/MXBean Server.conf
+* Category :SERVER
+* Version :1.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

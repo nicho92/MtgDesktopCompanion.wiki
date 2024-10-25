@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/provider/MTGJson5.conf
-
-Category :PROVIDER
-
-Status : DEPRECATED
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/provider/MTGJson5.conf
+* Category :PROVIDER
+* Version :null
+* Status : DEPRECATED
+* Need Authenticator : No
 
 
 # Configure the plugin

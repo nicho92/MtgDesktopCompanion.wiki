@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/server/Qwartz.conf
-
-Category :SERVER
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/server/Qwartz.conf
+* Category :SERVER
+* Version :2.5.0-rc1
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

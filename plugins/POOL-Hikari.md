@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/pool/Hikari.conf
-
-Category :POOL
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/pool/Hikari.conf
+* Category :POOL
+* Version :6.0.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

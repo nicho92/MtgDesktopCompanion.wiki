@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/dao/SQLite.conf
-
-Category :DAO
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/dao/SQLite.conf
+* Category :DAO
+* Version :3.47
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

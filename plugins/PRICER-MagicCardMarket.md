@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/pricer/MagicCardMarket.conf
-
-Category :PRICER
-
-Status : BETA
-
-Need Authenticator : Yes
-
+* File Location : $USER_HOME/.magicDeskCompanion/pricer/MagicCardMarket.conf
+* Category :PRICER
+* Version :2.0
+* Status : BETA
+* Need Authenticator : Yes
 
 
 # Configure the plugin

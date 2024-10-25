@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/pool/DBCP2.conf
-
-Category :POOL
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/pool/DBCP2.conf
+* Category :POOL
+* Version :2.12.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

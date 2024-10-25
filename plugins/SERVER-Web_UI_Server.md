@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/server/Web UI Server.conf
-
-Category :SERVER
-
-Status : DEV
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/server/Web UI Server.conf
+* Category :SERVER
+* Version :11.0.19
+* Status : DEV
+* Need Authenticator : No
 
 
 # Configure the plugin

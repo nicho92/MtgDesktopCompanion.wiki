@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/dashboard/MTGoldFish.conf
-
-Category :DASHBOARD
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/dashboard/MTGoldFish.conf
+* Category :DASHBOARD
+* Version :3.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/shopper/Magic-Ville.conf
-
-Category :SHOPPER
-
-Status : BETA
-
-Need Authenticator : Yes
-
+* File Location : $USER_HOME/.magicDeskCompanion/shopper/Magic-Ville.conf
+* Category :SHOPPER
+* Version :1.0
+* Status : BETA
+* Need Authenticator : Yes
 
 
 # Configure the plugin

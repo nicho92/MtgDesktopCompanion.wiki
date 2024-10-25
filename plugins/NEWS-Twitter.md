@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/news/Twitter.conf
-
-Category :NEWS
-
-Status : BUGGED
-
-Need Authenticator : Yes
-
+* File Location : $USER_HOME/.magicDeskCompanion/news/Twitter.conf
+* Category :NEWS
+* Version :4.1.2
+* Status : BUGGED
+* Need Authenticator : Yes
 
 
 # Configure the plugin

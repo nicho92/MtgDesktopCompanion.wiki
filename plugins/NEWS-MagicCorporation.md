@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/news/MagicCorporation.conf
-
-Category :NEWS
-
-Status : DEV
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/news/MagicCorporation.conf
+* Category :NEWS
+* Version :0.5b
+* Status : DEV
+* Need Authenticator : No
 
 
 # Configure the plugin

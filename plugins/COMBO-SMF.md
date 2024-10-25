@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/combo/SMF.conf
-
-Category :COMBO
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/combo/SMF.conf
+* Category :COMBO
+* Version :1.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/ged/Memory.conf
-
-Category :GED
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/ged/Memory.conf
+* Category :GED
+* Version :1.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

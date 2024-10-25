@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/strategy/Perceptual hashing.conf
-
-Category :STRATEGY
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/strategy/Perceptual hashing.conf
+* Category :STRATEGY
+* Version :1.0
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin

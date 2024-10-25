@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/pricer/Mkm.conf
-
-Category :PRICER
-
-Status : BETA
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/pricer/Mkm.conf
+* Category :PRICER
+* Version :1.0
+* Status : BETA
+* Need Authenticator : No
 
 
 # Configure the plugin

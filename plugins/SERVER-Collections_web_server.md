@@ -1,13 +1,9 @@
 # Technical information
-
-File Location : $USER_HOME/.magicDeskCompanion/server/Collections web server.conf
-
-Category :SERVER
-
-Status : STABLE
-
-Need Authenticator : No
-
+* File Location : $USER_HOME/.magicDeskCompanion/server/Collections web server.conf
+* Category :SERVER
+* Version :11.0.19
+* Status : STABLE
+* Need Authenticator : No
 
 
 # Configure the plugin
