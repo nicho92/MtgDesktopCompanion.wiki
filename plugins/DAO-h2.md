@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dao/h2.conf
-* Category :DAO
-* Version :2.3
+* Category : DAO
+* Version : 2.3
 * Status : BETA
 * Need Authenticator : No
 

@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/shopper/Philibert.conf
-* Category :SHOPPER
-* Version :1.0
+* Category : SHOPPER
+* Version : 1.0
 * Status : BETA
 * Need Authenticator : Yes
 

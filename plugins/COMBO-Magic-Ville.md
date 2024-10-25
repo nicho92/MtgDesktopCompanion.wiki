@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/combo/Magic-Ville.conf
-* Category :COMBO
-* Version :1.0
+* Category : COMBO
+* Version : 1.0
 * Status : STABLE
 * Need Authenticator : No
 

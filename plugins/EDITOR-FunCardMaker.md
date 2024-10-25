@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/editor/FunCardMaker.conf
-* Category :EDITOR
-* Version :0.4.1-alpha
+* Category : EDITOR
+* Version : 0.4.1-alpha
 * Status : BETA
 * Need Authenticator : No
 

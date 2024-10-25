@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/ia/ChatSonic.conf
-* Category :IA
-* Version :1.0
+* Category : IA
+* Version : 1.0
 * Status : STABLE
 * Need Authenticator : Yes
 

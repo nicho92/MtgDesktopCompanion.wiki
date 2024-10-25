@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pricer/Magic-Ville.conf
-* Category :PRICER
-* Version :2.0
+* Category : PRICER
+* Version : 2.0
 * Status : DEV
 * Need Authenticator : No
 

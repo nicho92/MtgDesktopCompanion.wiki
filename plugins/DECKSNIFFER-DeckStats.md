@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/decksniffer/DeckStats.conf
-* Category :DECKSNIFFER
-* Version :3.0
+* Category : DECKSNIFFER
+* Version : 3.0
 * Status : STABLE
 * Need Authenticator : No
 

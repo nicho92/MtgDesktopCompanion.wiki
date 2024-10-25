@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/wallpaper/File.conf
-* Category :WALLPAPER
-* Version :0.1
+* Category : WALLPAPER
+* Version : 0.1
 * Status : STABLE
 * Need Authenticator : No
 

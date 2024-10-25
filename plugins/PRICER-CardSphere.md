@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pricer/CardSphere.conf
-* Category :PRICER
-* Version :1.0
+* Category : PRICER
+* Version : 1.0
 * Status : STABLE
 * Need Authenticator : No
 

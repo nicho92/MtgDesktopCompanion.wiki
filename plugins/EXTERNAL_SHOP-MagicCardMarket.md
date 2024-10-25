@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/external_shop/MagicCardMarket.conf
-* Category :EXTERNAL_SHOP
-* Version :2.0
+* Category : EXTERNAL_SHOP
+* Version : 2.0
 * Status : STABLE
 * Need Authenticator : Yes
 

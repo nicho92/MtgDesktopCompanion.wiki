@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dao/hSQLdb2.conf
-* Category :DAO
-* Version :2.7
+* Category : DAO
+* Version : 2.7
 * Status : STABLE
 * Need Authenticator : No
 

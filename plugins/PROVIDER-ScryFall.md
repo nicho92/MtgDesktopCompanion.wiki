@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/provider/ScryFall.conf
-* Category :PROVIDER
-* Version :2.0
+* Category : PROVIDER
+* Version : 2.0
 * Status : BETA
 * Need Authenticator : No
 

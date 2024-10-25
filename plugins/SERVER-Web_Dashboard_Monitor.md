@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Web Dashboard Monitor.conf
-* Category :SERVER
-* Version :11.0.19
+* Category : SERVER
+* Version : 11.0.19
 * Status : STABLE
 * Need Authenticator : No
 
@@ -12,8 +12,8 @@
 |------|---------------|-------|-----------------|------------------|
 KEYSTORE_URI|location of certificate keystore|Text|$USER_HOME/\.magicDeskCompanion\data\jetty.jks||
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
-SERVER-SSL-PORT|listening port for https|Number|443|Any value from 443<br>|
-SERVER-PORT|listening port for webserver|Number|80|Any value from 80<br>|
+SERVER-SSL-PORT|listening port for https|Number|443|Any value > 443<br>|
+SERVER-PORT|listening port for webserver|Number|80|Any value > 80<br>|
 REST_BACKEND_URI|frontal endpoint of Json Http Server|Url|http://localhost:8080||
 KEYSTORE_PASS|password for the keystore|Text|changeit||
 ALLOW_LIST_DIR|alow root directory listing|Boolean|false|true<br>false<br>|

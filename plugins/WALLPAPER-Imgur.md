@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/wallpaper/Imgur.conf
-* Category :WALLPAPER
-* Version :1.0
+* Category : WALLPAPER
+* Version : 1.0
 * Status : STABLE
 * Need Authenticator : Yes
 

@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dao/Redis.conf
-* Category :DAO
-* Version :6.5.0.RC2
+* Category : DAO
+* Version : 6.5.0.RC2
 * Status : DEV
 * Need Authenticator : No
 

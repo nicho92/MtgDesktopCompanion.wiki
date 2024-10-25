@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/provider/MTGSQLive.conf
-* Category :PROVIDER
-* Version :null
+* Category : PROVIDER
+* Version : null
 * Status : STABLE
 * Need Authenticator : No
 

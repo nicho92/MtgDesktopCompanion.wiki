@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dao/PostGreSQL.conf
-* Category :DAO
-* Version :42.7
+* Category : DAO
+* Version : 42.7
 * Status : STABLE
 * Need Authenticator : No
 

@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/Image.conf
-* Category :EXPORT
-* Version :1.0
+* Category : EXPORT
+* Version : 1.0
 * Status : DEV
 * Need Authenticator : No
 

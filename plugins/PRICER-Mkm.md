@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pricer/Mkm.conf
-* Category :PRICER
-* Version :1.0
+* Category : PRICER
+* Version : 1.0
 * Status : BETA
 * Need Authenticator : No
 
@@ -10,4 +10,4 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-EXPIRE_FILE_DAYS|Number of day when the file will be updated|Number|1|Any value from 1<br>|
+EXPIRE_FILE_DAYS|Number of day when the file will be updated|Number|1|Any value > 1<br>|

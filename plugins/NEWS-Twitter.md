@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/news/Twitter.conf
-* Category :NEWS
-* Version :4.1.2
+* Category : NEWS
+* Version : 4.1.2
 * Status : BUGGED
 * Need Authenticator : Yes
 
@@ -10,8 +10,8 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-MAX_RESULT|max results|Number|25|Any value from 5<br>|
 LOG|Enable twitter's api log|Boolean|false|true<br>false<br>|
+MAX_RESULT|max results|Number|25|Any value > 5<br>|
 
 
 # Configure the authenticator

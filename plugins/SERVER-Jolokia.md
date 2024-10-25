@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Jolokia.conf
-* Category :SERVER
-* Version :1.0
+* Category : SERVER
+* Version : 1.0
 * Status : STABLE
 * Need Authenticator : No
 
@@ -10,7 +10,7 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-PORT|listening port for webserver|Number|8778|Any value from 80<br>|
+PORT|listening port for webserver|Number|8778|Any value > 80<br>|
 PASS|password for the user allowed to connect to jolokia|Text|jolokia||
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
 HOST|server name or ip|Text|127.0.0.1||

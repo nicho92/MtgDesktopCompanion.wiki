@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/decksniffer/Archidekt.conf
-* Category :DECKSNIFFER
-* Version :1.0
+* Category : DECKSNIFFER
+* Version : 1.0
 * Status : DEV
 * Need Authenticator : No
 

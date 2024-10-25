@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dashboard/MTGPrice.conf
-* Category :DASHBOARD
-* Version :0.2
+* Category : DASHBOARD
+* Version : 0.2
 * Status : DEV
 * Need Authenticator : No
 

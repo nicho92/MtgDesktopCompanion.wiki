@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/tracking/La Poste.conf
-* Category :TRACKING
-* Version :v2
+* Category : TRACKING
+* Version : v2
 * Status : STABLE
 * Need Authenticator : Yes
 

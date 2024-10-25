@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/notifier/DorkBox.conf
-* Category :NOTIFIER
-* Version :4.5
+* Category : NOTIFIER
+* Version : 4.5
 * Status : STABLE
 * Need Authenticator : No
 

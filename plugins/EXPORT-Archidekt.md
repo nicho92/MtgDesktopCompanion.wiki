@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/Archidekt.conf
-* Category :EXPORT
-* Version :Build Id - 205f7eb
+* Category : EXPORT
+* Version : Build Id - 205f7eb
 * Status : BETA
 * Need Authenticator : No
 

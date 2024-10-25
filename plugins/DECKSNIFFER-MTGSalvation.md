@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MTGSalvation.conf
-* Category :DECKSNIFFER
-* Version :2.0
+* Category : DECKSNIFFER
+* Version : 2.0
 * Status : STABLE
 * Need Authenticator : No
 

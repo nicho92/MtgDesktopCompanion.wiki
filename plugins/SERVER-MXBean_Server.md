@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/MXBean Server.conf
-* Category :SERVER
-* Version :1.0
+* Category : SERVER
+* Version : 1.0
 * Status : STABLE
 * Need Authenticator : No
 

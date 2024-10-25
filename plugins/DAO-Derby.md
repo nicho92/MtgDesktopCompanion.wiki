@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dao/Derby.conf
-* Category :DAO
-* Version :10.17
+* Category : DAO
+* Version : 10.17
 * Status : STABLE
 * Need Authenticator : No
 

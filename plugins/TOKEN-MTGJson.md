@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/token/MTGJson.conf
-* Category :TOKEN
-* Version :1.0
+* Category : TOKEN
+* Version : 1.0
 * Status : STABLE
 * Need Authenticator : No
 

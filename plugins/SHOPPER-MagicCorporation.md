@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/shopper/MagicCorporation.conf
-* Category :SHOPPER
-* Version :1.0
+* Category : SHOPPER
+* Version : 1.0
 * Status : BETA
 * Need Authenticator : Yes
 

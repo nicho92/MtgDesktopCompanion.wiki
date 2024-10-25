@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/Magic Album.conf
-* Category :EXPORT
-* Version :2.0
+* Category : EXPORT
+* Version : 2.0
 * Status : DEV
 * Need Authenticator : No
 

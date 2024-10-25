@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/picture/ScryFall.conf
-* Category :PICTURE
-* Version :2.0
+* Category : PICTURE
+* Version : 2.0
 * Status : STABLE
 * Need Authenticator : No
 
