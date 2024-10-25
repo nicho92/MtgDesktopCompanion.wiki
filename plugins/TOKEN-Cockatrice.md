@@ -1,12 +1,9 @@
 # Technical information
 
-File Location : $USER_HOME/.magicDeskCompanion/token/Cockatrice.conf
-
-Category :TOKEN
-
-Status : BETA
-
-Need Authenticator : No
+* File Location : $USER_HOME/.magicDeskCompanion/token/Cockatrice.conf
+* Category :TOKEN
+* Status : BETA
+* Need Authenticator : No
 
 
 
