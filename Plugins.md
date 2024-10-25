@@ -8,8 +8,9 @@ Plugins extend and implement various functions in MTG Companion. There are a num
 
 Token plugins pull the token product data for Magic cards. Only one can be active at a time.
 
-* ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/cockatrice.png)[Cockatrice](TOKEN-Cockatrice) - _beta_
-* ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/mtgjson.png)[MTGJson](TOKEN-MTGJson)
+* [Cockatrice](TOKEN-Cockatrice) - _beta_
+* [MTGJson](TOKEN-MTGJson)
+
 ### INDEXER
 
 Indexer will index the whole selected cards provider database, to enable fast search and data indexation.. Only one can be active at a time.
