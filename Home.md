@@ -9,7 +9,7 @@ Welcome to the MtgDesktopCompanion manual!
 
 -> follow the evolution of card prices (mtggoldfish, mtgstock,...) 
 
--> search for the best price on all online sites (tcgplayer, magicbazar, ebay, chanel fireball, cardmarket, cardtrader, cardKingdom, magic-ville, magiccorporation, mypcards, starcitygame, ....) (I'm at 20 online stores)
+-> search for the best price on all online sites (tcgplayer, PlayIn, Ebay, cardmarket, cardtrader, cardKingdom, magic-ville, magiccorporation, mypcards, starcitygame, ....) (I'm at 20 online stores)
 
 -> Customize your dashboards (price variations by extension, by format, monitor peaks, track odds, estimate your collection, etc.) 
 
