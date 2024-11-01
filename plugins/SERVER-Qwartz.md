@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Qwartz.conf
 * Category : SERVER
-* Version : 2.5.0-rc1
+* Version : 2.5.0-rc2
 * Status : STABLE
 * Need Authenticator : No
 
