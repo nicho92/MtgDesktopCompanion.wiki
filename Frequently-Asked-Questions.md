@@ -17,4 +17,4 @@ Install JDK :
 * [windows](https://docs.oracle.com/en/java/javase/11/install/installation-jdk-microsoft-windows-platforms.html)
 * [linux](https://docs.oracle.com/en/java/javase/22/install/installation-jdk-linux-platforms.html#GUID-19D58769-FD72-4353-A935-40FCD82A7A81)
 
-This is different from the standard JRE install that you would normally get. You will need to install Java SE version 16 or higher to run the application.
+This is different from the standard JRE install that you would normally get. You will need to install Java SE version 21 or higher to run the application.
