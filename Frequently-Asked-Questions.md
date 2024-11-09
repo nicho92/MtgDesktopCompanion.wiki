@@ -18,3 +18,13 @@ Install JDK :
 * [linux](https://docs.oracle.com/en/java/javase/22/install/installation-jdk-linux-platforms.html#GUID-19D58769-FD72-4353-A935-40FCD82A7A81)
 
 This is different from the standard JRE install that you would normally get. You will need to install Java SE version 21 or higher to run the application.
+
+
+
+### Install on raspberry Pi
+
+* Install sdkman with command `curl -s "https://get.sdkman.io" | bash`
+* Install latest Oracle / openjdk release : ex : `sdk install java 23.0.1-oracle` and answer "set as default" to yes
+
+
+
