@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/MagicCardMarket.conf
 * Category : EXPORT
-* Version : 2.0
+* Version : 0.22
 * Status : DEPRECATED
 * Need Authenticator : Yes
 

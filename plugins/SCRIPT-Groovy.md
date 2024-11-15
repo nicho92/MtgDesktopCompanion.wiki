@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/script/Groovy.conf
 * Category : SCRIPT
-* Version : 3.0.22
+* Version : 3.0.23
 * Status : STABLE
 * Need Authenticator : No
 

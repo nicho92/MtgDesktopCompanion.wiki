@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/XML.conf
 * Category : EXPORT
-* Version : 1.4.20
+* Version : 1.4.21
 * Status : STABLE
 * Need Authenticator : No
 
