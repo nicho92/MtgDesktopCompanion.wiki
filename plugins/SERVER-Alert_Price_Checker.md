@@ -10,6 +10,6 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-NOTIFIER|select the notifiers where you wan't to send the information. Separated by comma. See [plugins](Plugins#notifier)|Text|Tray||
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
+NOTIFIER|select the notifiers where you wan't to send the information. Separated by comma. See [plugins](Plugins#notifier)|Text|Tray||
 TIMEOUT_MINUTE|Timeout in minute where server will do the job|Number|120|Any value > 1<br>|
