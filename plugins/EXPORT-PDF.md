@@ -10,6 +10,6 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-AUTHOR| the Author of the PDF File|Text|nicol||
-SPACE|set padding between cards|Number|0|Any value > 0<br>|
 PRINT_CUT_LINE|mark the cutline between cards|Boolean|false|true<br>false<br>|
+SPACE|set padding between cards|Number|0|Any value > 0<br>|
+AUTHOR| the Author of the PDF File|Text|nicol||
