@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/decksniffer/MTGArena.conf
 * Category : DECKSNIFFER
 * Version : 1.0
-* Status : STABLE
+* Status : DEPRECATED
 * Need Authenticator : No
 
 
