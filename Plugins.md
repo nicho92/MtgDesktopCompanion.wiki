@@ -5,7 +5,6 @@ Plugins extend and implement various functions in MTG Companion. There are a num
 
  DEPRECATED one, will be removed in the future
 
-* [EXPORT](#EXPORT)
 
 ### EXPORT
 
