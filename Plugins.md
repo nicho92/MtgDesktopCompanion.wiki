@@ -4,8 +4,36 @@ Plugins extend and implement various functions in MTG Companion. There are a num
  Some plugins are still under development. If a plugin is in a DEV status be aware that there could be issues with it.
 
  DEPRECATED one, will be removed in the future
-
-
+### SUMMARY
+* [EXPORT](#EXPORT)
+* [PICTURE](#PICTURE)
+* [NEWS](#NEWS)
+* [WALLPAPER](#WALLPAPER)
+* [SCRIPT](#SCRIPT)
+* [COMBO](#COMBO)
+* [TRACKING](#TRACKING)
+* [DASHBOARD](#DASHBOARD)
+* [NOTIFIER](#NOTIFIER)
+* [CACHE](#CACHE)
+* [SERVER](#SERVER)
+* [PROVIDER](#PROVIDER)
+* [DASHLET](#DASHLET)
+* [EXTERNAL_SHOP](#EXTERNAL_SHOP)
+* [GENERATOR](#GENERATOR)
+* [GRADING](#GRADING)
+* [EDITOR](#EDITOR)
+* [DAO](#DAO)
+* [STRATEGY](#STRATEGY)
+* [PRICER](#PRICER)
+* [NETWORK](#NETWORK)
+* [SHOPPER](#SHOPPER)
+* [SEALED](#SEALED)
+* [INDEXER](#INDEXER)
+* [POOL](#POOL)
+* [DECKSNIFFER](#DECKSNIFFER)
+* [IA](#IA)
+* [GED](#GED)
+* [TOKEN](#TOKEN)
 ### EXPORT
 
 Import/Export plugins give the ability to add cards from various sites and files and export your collection to various formats. Multiple can be active.
