@@ -4,6 +4,9 @@ Plugins extend and implement various functions in MTG Companion. There are a num
  Some plugins are still under development. If a plugin is in a DEV status be aware that there could be issues with it.
 
  DEPRECATED one, will be removed in the future
+
+* [](#EXPORT)
+
 ### EXPORT
 
 Import/Export plugins give the ability to add cards from various sites and files and export your collection to various formats. Multiple can be active.
