@@ -365,7 +365,6 @@ DeckSniffer plugin imports decks provided in external website. Multiple can be a
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/archidekt.png)|[Archidekt](DECKSNIFFER-Archidekt)|DEV|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/deckstats.png)|[DeckStats](DECKSNIFFER-DeckStats)|STABLE|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/lotusnoir.png)|[LotusNoir](DECKSNIFFER-LotusNoir)|STABLE|
-![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/mtgadecks.png)|[MTGADecks](DECKSNIFFER-MTGADecks)|DEPRECATED|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/mtgarena.png)|[MTGArena](DECKSNIFFER-MTGArena)|DEPRECATED|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/mtgdecks.png)|[MTGDecks](DECKSNIFFER-MTGDecks)|STABLE|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/mtgjson.png)|[MTGJson](DECKSNIFFER-MTGJson)|STABLE|
