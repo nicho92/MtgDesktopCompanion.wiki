@@ -10,4 +10,4 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-PAGE_SIZE|number of items per page to query|Number|50|Any value between 50 and 100<br>|
+MAX_PAGE|number of page to query|Number|2|Any value between 1 and 10<br>|

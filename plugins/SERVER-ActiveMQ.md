@@ -12,7 +12,7 @@
 |------|---------------|-------|-----------------|------------------|
 ADRESSES|defaults adresses of messaging|Text|trade,news||
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
-LISTENERS_TCP|listening endoints.Separated by comma|Text|tcp://172.20.80.1:61616||
+LISTENERS_TCP|listening endoints.Separated by comma|Text|tcp://192.168.240.1:61616||
 SECURITY_ENABLED|Sets whether security is enabled for this server.|Boolean|false|true<br>false<br>|
 ENABLE_JMX_MNG|enable the jmx console management|Boolean|true|true<br>false<br>|
 RETENTION_DAYS|retention days for the log|Number|7|Any value > 1<br>|
