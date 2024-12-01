@@ -13,7 +13,14 @@ Select Import / Online / Website Menu
 
 ![image](https://github.com/user-attachments/assets/6ad01887-a943-4db5-9302-967d33cbab0b)
 
-The Panel allow you to select the website ![image](https://github.com/user-attachments/assets/23cc4f92-4804-4770-9ab2-22886167bb3e) and press ![image](https://github.com/user-attachments/assets/e6e0b956-fffb-40bd-b7f9-b22ad436a6fb).
+The Panel allow you to select the website ![image](https://github.com/user-attachments/assets/23cc4f92-4804-4770-9ab2-22886167bb3e) 
+
+
+if the selected sniffer allow you to filter search with a card in deck, you will be able to choose a card, and will be add to the search filter 
+
+
+
+Then press ![image](https://github.com/user-attachments/assets/e6e0b956-fffb-40bd-b7f9-b22ad436a6fb).
 
 Then apply suggested filters and choose your deck and press 
 ![image](https://github.com/user-attachments/assets/3d8382f7-4414-4a9f-ac95-174b56d0e97a)
