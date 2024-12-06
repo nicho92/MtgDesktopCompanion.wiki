@@ -1,8 +1,8 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/provider/Scryfall.conf
 * Category : PROVIDER
-* Version : 1.0
-* Status : DEV
+* Version : 2.0
+* Status : BETA
 * Need Authenticator : No
 
 
@@ -10,4 +10,6 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-LOAD_RULING|Set to true if you want to load rulings data. take longer time to load|Boolean|false|true<br>false<br>|
+VARIATIONS|If true, rare care variants will be included, like the <a href='https://scryfall.com/card/drk/107%E2%80%A0/runesword'>Hairy Runesword</a>|Boolean|true|true<br>false<br>|
+EXTRA|If true, extra cards (tokens, planes, etc) will be included.|Boolean|false|true<br>false<br>|
+MULTILINGUAL|If true, cards in every language supported by Scryfall will be included.|Boolean|false|true<br>false<br>|
