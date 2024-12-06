@@ -22,8 +22,4 @@ if the selected sniffer allow you to filter search with a card in deck, you will
 click on ![image](https://github.com/user-attachments/assets/70689714-16f7-4423-a617-398b7e5f984f) to choose the card, or 
 ![image](https://github.com/user-attachments/assets/99edaabc-f787-4bb9-9c12-2869719d5b6f) to remove it.
 
-
-Then press ![image](https://github.com/user-attachments/assets/e6e0b956-fffb-40bd-b7f9-b22ad436a6fb).
-
-Then apply suggested filters and choose your deck and press 
-![image](https://github.com/user-attachments/assets/3d8382f7-4414-4a9f-ac95-174b56d0e97a)
+Then apply suggested filters and choose your deck and press "Open" button
