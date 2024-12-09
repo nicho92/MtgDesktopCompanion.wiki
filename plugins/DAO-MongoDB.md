@@ -10,6 +10,7 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
+INIT_DEFAULT_COLS|create defaults collection at startup. Will be set to false after first startup|Boolean|true|true<br>false<br>|
 PASS|password of the connected user|Text|||
 SERVERPORT|listening port of the database|Text|27017|Any value between 1024 and 65535<br>|
 DRIVER|Mongo server protocol. Use mongodb:// for standard network. Use mongodb+srv:// for atlas|Text|mongodb://|mongodb://<br>mongodb+srv://<br>|
