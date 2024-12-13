@@ -11,7 +11,7 @@ You can manage plugins [here](Plugins#DECKSNIFFER)
 
 Select Import / Online / Website Menu
 
-![image](https://github.com/user-attachments/assets/6ad01887-a943-4db5-9302-967d33cbab0b)
+![image](https://github.com/user-attachments/assets/e8680483-23b2-4a7c-b7fd-9b33a193643f)
 
 The Panel allow you to select the website ![image](https://github.com/user-attachments/assets/23cc4f92-4804-4770-9ab2-22886167bb3e) 
 
