@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Collections web server.conf
 * Category : SERVER
-* Version : 11.0.19
+* Version : 12.0.15
 * Status : STABLE
 * Need Authenticator : No
 

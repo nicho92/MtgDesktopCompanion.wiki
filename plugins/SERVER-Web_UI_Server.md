@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Web UI Server.conf
 * Category : SERVER
-* Version : 11.0.19
+* Version : 12.0.15
 * Status : DEV
 * Need Authenticator : No
 
