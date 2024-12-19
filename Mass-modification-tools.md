@@ -14,6 +14,7 @@ You just have to click ![image](https://github.com/user-attachments/assets/842bd
 * Qty :  Choose quantity to update. Let -1 for no changes.
 * Language : choose language to update. Let empty for no changes.
 * Foil / Signed / Altered : choose true or false . Let empty for no changes.
+* Digital : set if the item is on digital plateform (mtgo, arena,...)
 * Condition : Choose condition. Let empty for no changes.
 * Collection : Choose the collection to attach.
 * Comment : type a comment for all items.

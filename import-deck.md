@@ -11,7 +11,7 @@ You can manage plugins [here](Plugins#DECKSNIFFER)
 
 Select Import / Online / Website Menu
 
-![image](https://github.com/user-attachments/assets/6ad01887-a943-4db5-9302-967d33cbab0b)
+![image](https://github.com/user-attachments/assets/e8680483-23b2-4a7c-b7fd-9b33a193643f)
 
 The Panel allow you to select the website ![image](https://github.com/user-attachments/assets/23cc4f92-4804-4770-9ab2-22886167bb3e) 
 
@@ -22,4 +22,4 @@ if the selected sniffer allow you to filter search with a card in deck, you will
 click on ![image](https://github.com/user-attachments/assets/70689714-16f7-4423-a617-398b7e5f984f) to choose the card, or 
 ![image](https://github.com/user-attachments/assets/99edaabc-f787-4bb9-9c12-2869719d5b6f) to remove it.
 
-Then apply suggested filters and choose your deck and press "Open" button
+Then apply suggested filters and choose your deck and press ![image](https://github.com/user-attachments/assets/fe09f69b-813c-441a-8db3-526c92389728) button
