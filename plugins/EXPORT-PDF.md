@@ -11,5 +11,5 @@
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 SPACE|set padding between cards|Number|0|Any value > 0<br>|
-AUTHOR| the Author of the PDF File|Text|nicol||
 PRINT_CUT_LINE|mark the cutline between cards|Boolean|false|true<br>false<br>|
+AUTHOR| the Author of the PDF File|Text|nicol||
