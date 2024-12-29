@@ -226,7 +226,7 @@ Cards plugins pull the card data for Magic cards. Only one can be active at a ti
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/mtgjson5.png)|[MTGJson5](PROVIDER-MTGJson5)|DEPRECATED|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/mtgsqlive.png)|[MTGSQLive](PROVIDER-MTGSQLive)|STABLE|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/personnal%20data%20set%20provider.png)|[Personnal Data Set Provider](PROVIDER-Personnal_Data_Set_Provider)|DEV|
-![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/scryfall.png)|[Scryfall](PROVIDER-Scryfall)|BETA|
+![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/scryfall.png)|[Scryfall](PROVIDER-Scryfall)|STABLE|
 ### PICTURE
 
 Pictures plugins will get card's images. Only one can be active at a time.
