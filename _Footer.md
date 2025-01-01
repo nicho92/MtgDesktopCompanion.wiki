@@ -1,1 +1,1 @@
-(C) 2024 MTGCompanion
+(C) 2025 MTGCompanion
