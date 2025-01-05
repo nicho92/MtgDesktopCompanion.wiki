@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pool/C3P0.conf
 * Category : POOL
-* Version : null
+* Version : 0.10.1
 * Status : STABLE
 * Need Authenticator : No
 
