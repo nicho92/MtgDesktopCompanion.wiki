@@ -3,7 +3,7 @@ Welcome to the MtgDesktopCompanion manual!
 
 ## So, what can do for you ?
 
--> select card's sources (mtgjson, scryfall, ...) 
+-> select card's sources ([MTGJson](https://mtgjson.com/), [Scryfall](https://scryfall.com/), ...) 
 
 -> keep your collection in any database (mysql, mariadb, sqlite, h2sql, postgres, mongodb, ..)
 
