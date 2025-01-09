@@ -36,7 +36,7 @@ when you select a set, the bottom table will show you cards of the set. Just dou
 
 # Using Personnal Cards provider and Picture provider in MTGCompanion
 
-A small (but usefull) tip, is to use [[PROVIDER Personnal_Data_Set_Provider]] and [[PICTURE Personal_Set_Pictures]].
+A small (but usefull) tip, is to enable [[PROVIDER Personnal_Data_Set_Provider]] and [[PICTURE Personal_Set_Pictures]] in your configuration panel.
 
 You can use MTGCompanion with your personnal set ;)
 
