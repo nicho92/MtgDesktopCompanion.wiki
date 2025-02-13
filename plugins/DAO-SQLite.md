@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dao/SQLite.conf
 * Category : DAO
-* Version : 3.47
+* Version : 3.49
 * Status : STABLE
 * Need Authenticator : No
 
