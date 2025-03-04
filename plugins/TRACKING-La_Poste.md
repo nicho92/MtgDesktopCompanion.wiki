@@ -10,7 +10,7 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-LANG|ISO code of the result|Text|en_EN||
+LANG|ISO code of the result|Text|fr_FR||
 
 
 # Configure the authenticator

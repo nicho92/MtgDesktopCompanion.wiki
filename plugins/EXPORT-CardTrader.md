@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/CardTrader.conf
 * Category : EXPORT
-* Version : 0.0.49
+* Version : 0.0.50
 * Status : STABLE
 * Need Authenticator : Yes
 
