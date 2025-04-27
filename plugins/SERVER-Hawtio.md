@@ -10,6 +10,6 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-AUTHENTICATION|enable or not hawt authentication|Boolean|false|true<br>false<br>|
 PORT|listening port for webserver|Number|8082|Any value > 80<br>|
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
+AUTHENTICATION|enable or not hawt authentication|Boolean|false|true<br>false<br>|
