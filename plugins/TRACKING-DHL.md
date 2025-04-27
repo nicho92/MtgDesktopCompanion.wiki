@@ -3,11 +3,16 @@
 * Category : TRACKING
 * Version : 1.0
 * Status : STABLE
-* Need Authenticator : No
+* Need Authenticator : Yes
 
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Values|
-|------|---------------|-------|-----------------|------------------|
-API_KEY|API key|Text|demo-key||
+Nothing to do
+
+
+
+# Configure the authenticator
+
+API_KEY
+
