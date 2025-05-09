@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/shopper/PlayIn.conf
 * Category : SHOPPER
 * Version : 1.0
-* Status : BETA
+* Status : BUGGED
 * Need Authenticator : Yes
 
 
