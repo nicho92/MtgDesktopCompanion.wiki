@@ -10,8 +10,8 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
+LIMIT|Max results to return|Number|25|Any value between 1 and 50<br>|
 MATURE|set to true if you want to return mature content|Boolean|false|true<br>false<br>|
-LIMIT|Max results to return|Number|50|Any value between 5 and 150<br>|
 
 
 # Configure the authenticator

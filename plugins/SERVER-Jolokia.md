@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Jolokia.conf
 * Category : SERVER
-* Version : 1.0
+* Version : 1.7.2
 * Status : STABLE
 * Need Authenticator : No
 

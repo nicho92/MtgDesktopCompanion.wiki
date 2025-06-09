@@ -1,8 +1,8 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/Magarena.conf
 * Category : EXPORT
-* Version : 2.0
-* Status : BETA
+* Version : 1.0
+* Status : STABLE
 * Need Authenticator : No
 
 

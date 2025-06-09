@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/WebTraders.conf
 * Category : SERVER
-* Version : 12.0.15
+* Version : 12.0.20
 * Status : DEV
 * Need Authenticator : No
 

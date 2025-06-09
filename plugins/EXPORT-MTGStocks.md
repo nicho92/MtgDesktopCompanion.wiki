@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/MTGStocks.conf
 * Category : EXPORT
-* Version : 2.0
+* Version : 1.0
 * Status : DEV
 * Need Authenticator : No
 

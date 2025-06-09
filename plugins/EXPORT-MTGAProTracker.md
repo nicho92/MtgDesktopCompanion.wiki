@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/export/MTGAProTracker.conf
 * Category : EXPORT
 * Version : 2.2.35
-* Status : BETA
+* Status : STABLE
 * Need Authenticator : No
 
 

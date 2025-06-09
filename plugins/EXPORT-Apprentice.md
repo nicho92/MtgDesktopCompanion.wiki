@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/export/Apprentice.conf
 * Category : EXPORT
 * Version : 2.0
-* Status : BETA
+* Status : STABLE
 * Need Authenticator : No
 
 

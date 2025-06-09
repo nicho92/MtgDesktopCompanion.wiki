@@ -11,5 +11,5 @@
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
 LAYOUT_OLD_MODERN|choose the layout of the card|Text|modern|old<br>modern<br>|
-COPYRIGHT|Bottom card information|Text|(c)2024-Wizards of the coast||
 HYBRIDE|information about hybrid card|Text|||
+COPYRIGHT|Bottom card information|Text|(c)2024-Wizards of the coast||

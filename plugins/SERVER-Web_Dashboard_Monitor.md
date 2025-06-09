@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Web Dashboard Monitor.conf
 * Category : SERVER
-* Version : 12.0.15
+* Version : 12.0.20
 * Status : STABLE
 * Need Authenticator : No
 
