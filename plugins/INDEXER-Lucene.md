@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/indexer/Lucene.conf
 * Category : INDEXER
-* Version : 10.2.1
+* Version : 10.2.2
 * Status : STABLE
 * Need Authenticator : No
 

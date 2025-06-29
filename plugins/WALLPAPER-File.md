@@ -10,4 +10,4 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-DIRECTORY|Directory where are stored files|Text|D:\programmation\GIT\MtgDesktopCompanion\.||
+DIRECTORY|Directory where are stored files|Text|$USER_HOME/\.magicDeskCompanion\data\downloadWallpaper||

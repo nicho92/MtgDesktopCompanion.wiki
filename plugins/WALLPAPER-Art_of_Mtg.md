@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/wallpaper/Art of Mtg.conf
 * Category : WALLPAPER
 * Version : 0.5
-* Status : STABLE
+* Status : BUGGED
 * Need Authenticator : No
 
 

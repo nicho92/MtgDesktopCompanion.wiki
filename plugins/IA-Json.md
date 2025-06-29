@@ -8,5 +8,6 @@
 
 # Configure the plugin
 
-Nothing to do
-
+| Key | Description | Type | Default Value | Allowed Values|
+|------|---------------|-------|-----------------|------------------|
+SYSTEM_MSG|contextual prompt for the chatbot||You are a helpful assistant that generate Magic the gathering card in json format.||
