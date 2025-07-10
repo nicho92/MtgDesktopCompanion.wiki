@@ -19,6 +19,8 @@ Create your deck with MTGCompanion
 
 ![image](https://github.com/user-attachments/assets/35440198-7c35-4b1d-8ece-36b05cf1f715) generate a random deck ( choosen randomly with enabled plugins)
 
+![image](https://github.com/user-attachments/assets/59fac66e-29e1-464d-b18e-d07d9b151394) : Generate a deck from an IA prompt. See [IA](Plugins#ia)
+
 ![image](https://github.com/user-attachments/assets/45c6ccc9-d923-42bd-b743-f069b4cd4338) open an independant dialog box to get the deck anywhere on your window
 
 
