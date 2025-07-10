@@ -16,7 +16,9 @@ The storage is used with :
 
 ![image](https://github.com/user-attachments/assets/06503563-4d4e-4ea6-b129-f9776c4d6e53) : remove the selected set
 
-![image](https://github.com/user-attachments/assets/c7419ea3-225e-427d-b254-b19c10bc34bb) : refresh set structure ( ordering and numerotation)
+![image](https://github.com/user-attachments/assets/c7419ea3-225e-427d-b254-b19c10bc34bb) : reload sets list
+
+![image](https://github.com/user-attachments/assets/af5039f6-aad2-4d94-b1f9-5b120d558422) : refresh set structure ( ordering and numerotation)
 
 
 ## Set form
