@@ -1,0 +1,22 @@
+# Technical information
+* File Location : $USER_HOME/.magicDeskCompanion/ia/Mistral.conf
+* Category : IA
+* Version : 1.1.0-rc1
+* Status : BETA
+* Need Authenticator : Yes
+
+
+# Configure the plugin
+
+| Key | Description | Type | Default Value | Allowed Values|
+|------|---------------|-------|-----------------|------------------|
+TEMPERATURE|You can think of temperature like randomness, with 0 being least random (or most deterministic) and 2 being most random (least deterministic)|Number|0|Any value between 0 and 2<br>|
+LOG|enable chat model logger|Boolean|false|true<br>false<br>|
+MAX_TOKEN|Maximum size of the prompt|Number|2000|Any value between 50 and 5000<br>|
+MODEL|choose langage model|Text|MISTRAL_SMALL_LATEST|OPEN_MISTRAL_7B<br>OPEN_MIXTRAL_8x7B<br>OPEN_MIXTRAL_8X22B<br>MISTRAL_SMALL_LATEST<br>MISTRAL_MEDIUM_LATEST<br>MISTRAL_LARGE_LATEST<br>MISTRAL_MODERATION_LATEST<br>OPEN_MISTRAL_NEMO<br>CODESTRAL_LATEST<br>|
+
+
+# Configure the authenticator
+
+API_KEY
+
