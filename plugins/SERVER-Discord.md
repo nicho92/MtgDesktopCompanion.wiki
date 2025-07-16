@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Discord.conf
 * Category : SERVER
-* Version : 5.6.1_f8e78d6
+* Version : 6.0.0-preview_DEV
 * Status : STABLE
 * Need Authenticator : No
 

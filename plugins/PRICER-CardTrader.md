@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pricer/CardTrader.conf
 * Category : PRICER
-* Version : 0.0.50
+* Version : 0.0.51
 * Status : DEV
 * Need Authenticator : No
 

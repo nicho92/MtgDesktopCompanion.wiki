@@ -10,7 +10,7 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-TEMPERATURE|You can think of temperature like randomness, with 0 being least random (or most deterministic) and 2 being most random (least deterministic)|Number|0|Any value between 0 and 2<br>|
+TEMPERATURE|You can think of temperature like randomness, with low value is being least random (or most deterministic) and max being most random (least deterministic)|Text|0.7|Any value between 0 and 1<br>|
 LOG|enable chat model logger|Boolean|false|true<br>false<br>|
 MODEL|choose langage model|Text|gemini-1.5-flash|gemini-2.0-flash<br>gemini-1.5-flash<br>gemini-1.5-pro<br>gemini-1.0-pro<br>|
 

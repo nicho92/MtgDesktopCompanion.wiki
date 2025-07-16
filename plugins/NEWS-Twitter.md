@@ -10,8 +10,8 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-LOG|Enable twitter's api log|Boolean|false|true<br>false<br>|
 MAX_RESULT|max results|Number|25|Any value > 5<br>|
+LOG|Enable twitter's api log|Boolean|false|true<br>false<br>|
 
 
 # Configure the authenticator
