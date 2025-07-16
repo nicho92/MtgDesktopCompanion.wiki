@@ -14,6 +14,8 @@ The storage is used with :
 
 ![image](https://github.com/user-attachments/assets/b569315f-1401-4031-9b21-b669a7a671ab) : save the set
 
+![image](https://github.com/user-attachments/assets/59fac66e-29e1-464d-b18e-d07d9b151394) : Add a set of generated cards from a prompt in selected SET. See [IA](Plugins#ia)
+
 ![image](https://github.com/user-attachments/assets/06503563-4d4e-4ea6-b129-f9776c4d6e53) : remove the selected set
 
 ![image](https://github.com/user-attachments/assets/c7419ea3-225e-427d-b254-b19c10bc34bb) : reload sets list
