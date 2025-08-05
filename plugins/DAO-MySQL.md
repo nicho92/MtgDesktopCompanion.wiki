@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dao/MySQL.conf
 * Category : DAO
-* Version : 9.3
+* Version : 9.4
 * Status : STABLE
 * Need Authenticator : No
 

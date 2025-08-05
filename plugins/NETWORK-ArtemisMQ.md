@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/network/ArtemisMQ.conf
 * Category : NETWORK
-* Version : 2.41.0
+* Version : 2.42.0
 * Status : STABLE
 * Need Authenticator : No
 
