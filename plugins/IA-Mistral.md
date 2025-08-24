@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/ia/Mistral.conf
 * Category : IA
-* Version : 1.2.0
+* Version : 1.3.0
 * Status : BETA
 * Need Authenticator : Yes
 

@@ -10,9 +10,9 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
+MATURE|set to true if you want to return mature content|Boolean|false|true<br>false<br>|
 WINDOW|Change the date range of the request if the sort is top|Text|all|day<br> week<br>month<br>year<br>all<br>|
 SORT|The default sorter of the results|Text|time|time<br>viral<br>top<br>|
-MATURE|set to true if you want to return mature content|Boolean|false|true<br>false<br>|
 
 
 # Configure the authenticator
