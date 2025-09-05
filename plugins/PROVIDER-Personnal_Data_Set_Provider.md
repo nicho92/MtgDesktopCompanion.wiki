@@ -8,6 +8,5 @@
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Values|
-|------|---------------|-------|-----------------|------------------|
-DIRECTORY|Directory where are stored files|Text|$USER_HOME/\.magicDeskCompanion\data\privateSets||
+Nothing to do
+
