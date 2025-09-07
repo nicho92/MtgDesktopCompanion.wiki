@@ -26,9 +26,8 @@ You can use the main form to edit card's data.
 To set mana cost, just click on the Mana text Field to open the dialog:  
 <img width="336" height="193" alt="image" src="https://github.com/user-attachments/assets/1ec73abd-889b-4248-9155-69b6f9d5e1cd" />
 
+Click on mana symbols to compose your cost. Then press <img width="25" height="26" alt="image" src="https://github.com/user-attachments/assets/0289c62a-f447-49da-b49e-cbfb2a962189" /> to import it
 
-
-Just set how mana of each type you want to set. Click "Set mana" to apply
 
 ## Types and sub types
 
