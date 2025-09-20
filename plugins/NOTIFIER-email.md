@@ -10,10 +10,10 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-FROM|the sender email.|Text|me@server.com||
-SSL|the smtp server use SSL|Boolean|true|true<br>false<br>|
-SMTP_PASS|password for the authentication|Text|password||
-SMTP_LOGIN|allowed user for the smtp server|Text|login||
-PORT|the smtp port|Number|25|Any value > 25<br>|
 SEND_TO|the destination mail for notification|Text|you@server.com||
+PORT|the smtp port|Number|25|Any value > 25<br>|
+SMTP_LOGIN|allowed user for the smtp server|Text|login||
+SMTP_PASS|password for the authentication|Text|password||
+SSL|the smtp server use SSL|Boolean|true|true<br>false<br>|
+FROM|the sender email.|Text|me@server.com||
 SMTP|the smtp server name or ip|Text|smtp.server.com||
