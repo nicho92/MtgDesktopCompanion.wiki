@@ -32,5 +32,7 @@ all below plugins are configured in [configuration / Import/export](https://gith
 
 
 
+# After import
+
 When import is finished, you have to click ![image](https://github.com/user-attachments/assets/f8bf8bf4-395a-4996-a38e-42a6b984727a) to save in database
 
