@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/pricer/PlayIn.conf
 * Category : PRICER
 * Version : 1.5
-* Status : BETA
+* Status : BUGGED
 * Need Authenticator : No
 
 

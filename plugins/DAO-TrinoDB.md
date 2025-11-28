@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dao/TrinoDB.conf
 * Category : DAO
-* Version : 476.0
+* Version : 478.0
 * Status : DEV
 * Need Authenticator : No
 

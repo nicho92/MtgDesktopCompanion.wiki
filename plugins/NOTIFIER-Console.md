@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/notifier/Console.conf
 * Category : NOTIFIER
-* Version : 2.25.1
+* Version : 2.25.2
 * Status : STABLE
 * Need Authenticator : No
 

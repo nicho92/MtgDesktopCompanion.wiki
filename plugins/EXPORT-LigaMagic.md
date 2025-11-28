@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/LigaMagic.conf
 * Category : EXPORT
-* Version : 5.4.1
+* Version : 5.5.0
 * Status : STABLE
 * Need Authenticator : No
 

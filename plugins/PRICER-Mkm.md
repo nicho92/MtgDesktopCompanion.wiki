@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/pricer/Mkm.conf
 * Category : PRICER
 * Version : 1.0
-* Status : BETA
+* Status : STABLE
 * Need Authenticator : No
 
 

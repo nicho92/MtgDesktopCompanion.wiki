@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/editor/MTGCardSmith.conf
 * Category : EDITOR
 * Version : 1.0
-* Status : DEV
+* Status : BUGGED
 * Need Authenticator : Yes
 
 
