@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/ia/Grok.conf
 * Category : IA
-* Version : 1.8.0
+* Version : 1.10.0
 * Status : BETA
 * Need Authenticator : Yes
 

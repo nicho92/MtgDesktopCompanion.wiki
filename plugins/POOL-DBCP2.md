@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pool/DBCP2.conf
 * Category : POOL
-* Version : 2.12.0
+* Version : 2.13.0
 * Status : STABLE
 * Need Authenticator : No
 
