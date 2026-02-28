@@ -19,6 +19,7 @@ The Configuration Tab holds various global settings for the application
 * Create config backup file: Allows you to export or import a copy to the MTG Companion config file.
 * Update to Pre-Release: Allows MTG Companion to notify you if a new pre-release builds exist. Otherwise, only notification for stable release.
 * Technical Service logging : will enable data log process backup. May the apps be more slower. See [[Technicals informations]]
+* Allow nsfw : will blur wallpaper results plugins with nsfw artworks. Defaults to true
 
 ### GUI
 * GUI Language: Sets the language for the MTG Companion GUI.
