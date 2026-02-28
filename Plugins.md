@@ -379,7 +379,7 @@ Import/Export plugins give the ability to add cards from various sites and files
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/gelbooru.png)|[Gelbooru](WALLPAPER-Gelbooru)|STABLE|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/imgur.png)|[Imgur](WALLPAPER-Imgur)|STABLE|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/konachan.png)|[Konachan](WALLPAPER-Konachan)|STABLE|
-![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/r34world.png)|[R34World](WALLPAPER-R34World)|STABLE|
+![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/rule34.png)|[Rule34](WALLPAPER-Rule34)|STABLE|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/yandere.png)|[YandeRe](WALLPAPER-YandeRe)|STABLE|
 ### EXTERNAL_SHOP
 
