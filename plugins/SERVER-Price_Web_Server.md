@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Price Web Server.conf
 * Category : SERVER
-* Version : 12.1.1
+* Version : 12.1.7
 * Status : DEV
 * Need Authenticator : No
 

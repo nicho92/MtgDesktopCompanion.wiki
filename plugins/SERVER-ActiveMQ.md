@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/ActiveMQ.conf
 * Category : SERVER
-* Version : 2.51.0
+* Version : 2.52.0
 * Status : STABLE
 * Need Authenticator : No
 
@@ -10,7 +10,7 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-ADRESSES|defaults adresses of messaging|Text|trade,news||
+ADRESSES|defaults adresses of messaging|Text|welcome||
 AUTOSTART|Run server at startup|Boolean|false|true<br>false<br>|
 LISTENERS_TCP|listening endoints.Separated by comma|Text|tcp://192.168.1.101:61616||
 SECURITY_ENABLED|Sets whether security is enabled for this server.|Boolean|false|true<br>false<br>|

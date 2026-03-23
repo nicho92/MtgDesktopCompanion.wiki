@@ -10,8 +10,9 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-DATE_UPDATE_ORDER|ordering results by published date (desc)|Boolean|true|true<br>false<br>|
+GRANT_TYPE|Grant type for API Access. CODE need user and password, CLIENT needs client_id and client_secret |Text|CLIENT|CODE<br>CLIENT<br>|
 LIMIT|Max results to return|Number|25|Any value > 1<br>|
+DATE_UPDATE_ORDER|ordering results by published date (desc)|Boolean|true|true<br>false<br>|
 MATURE|set to true if you want to return mature content|Boolean|false|true<br>false<br>|
 
 
@@ -20,4 +21,8 @@ MATURE|set to true if you want to return mature content|Boolean|false|true<br>fa
 CLIENT_ID
 
 CLIENT_SECRET
+
+LOGIN
+
+PASSWORD
 

@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/notifier/Discord.conf
 * Category : NOTIFIER
-* Version : 6.3.1_132149c
+* Version : 6.3.2_47c95bc
 * Status : STABLE
 * Need Authenticator : Yes
 
