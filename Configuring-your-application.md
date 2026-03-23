@@ -11,7 +11,7 @@ Check the [[Plugins]] page for information on each type of plugin.
 ## Configuration
 The Configuration Tab holds various global settings for the application
 
-### Configuration
+### ![""](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/flat/tabs/config.png) Configuration
 * Main Collection: Sets the default collection to be used when importing items to Stock.
 * Don't show alert with price < than: Set the price threshold for alerts.
 * Clean Cache: Allows you to clean the image cache. Select the appropriate checkboxes and click the Clean button to delete the appropriate cache. Depending on the selections this could take some time.
@@ -19,8 +19,9 @@ The Configuration Tab holds various global settings for the application
 * Create config backup file: Allows you to export or import a copy to the MTG Companion config file.
 * Update to Pre-Release: Allows MTG Companion to notify you if a new pre-release builds exist. Otherwise, only notification for stable release.
 * Technical Service logging : will enable data log process backup. May the apps be more slower. See [[Technicals informations]]
+* Allow nsfw : will blur wallpaper results plugins with nsfw artworks. Defaults to true
 
-### GUI
+### ![""](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/flat/tabs/pictures.png) GUI
 * GUI Language: Sets the language for the MTG Companion GUI.
 * Language: Sets the preferred card's language
 * Look: Change the skin for MTG Companion.
@@ -33,14 +34,14 @@ The Configuration Tab holds various global settings for the application
 * Disable Chrome rendering : Disable the native Chrome for HTML Rendering of MTGCompanion
 * Keys configuration: Allows configuration of hotkeys for various plugins and screens.
 
-### Modules
+### ![""](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/flat/tabs/plugin.png) Modules
 Enables or disable various modules for the application. These modules show up in the main navigation tabs.
 
 
-### Accounts
+### ![""](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/flat/tabs/lock.png) Accounts
 Add accounts for various connections into MTG Companion. See [[Configuring external accounts access]]
 
-### Databases
+### ![""](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/flat/tabs/database.png) Databases
 * Backup dao to file: Backs up the database to another [Dao](Plugins#dao).
 * Duplicate to: Copy your current database to the selected database type.
 * Location: The file path to your current database
@@ -48,7 +49,7 @@ Add accounts for various connections into MTG Companion. See [[Configuring exter
 * Indexation: date of last index. You can use the Reindexation button to reindex your database.
 
 
-### Networks
+### ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/flat/network.png) Networks
 * Answer or not on online's user query.
 * Connect to lastest [[SERVER activeMQ]] server at startup
 
