@@ -1,61 +1,77 @@
-Welcome to the MtgDesktopCompanion manual!
+# User Guide
 
+This guide covers the common workflows for Magic The Gathering Desktop Companion.
 
-## So, what can do for you ?
+## 1. Installation options
 
--> select card's sources ([MTGJson](https://mtgjson.com/), [Scryfall](https://scryfall.com/), ...) 
+### Option A: Prebuilt release
 
--> keep your collection in any database (mysql, mariadb, sqlite, h2sql, postgres, mongodb, ..)
+1. Download the latest archive from GitHub releases.
+2. Unzip it.
+3. Open the `bin/` folder and run:
+   - `mtg-desktop-companion.bat` (Windows)
+   - `mtg-desktop-companion.sh` (Linux/macOS)
 
--> follow the evolution of card prices (mtggoldfish, mtgstock,...) 
+### Option B: Build from source
 
--> search for the best price on all online sites (tcgplayer, PlayIn, Ebay, cardmarket, cardtrader, cardKingdom, magic-ville, magiccorporation, mypcards, starcitygame, ....) (I'm at 20 online stores)
+```bash
+git clone https://github.com/nicho92/MtgDesktopCompanion.git
+cd MtgDesktopCompanion
+mvn -DskipTests clean install
+```
 
--> Customize your dashboards (price variations by extension, by format, monitor peaks, track odds, estimate your collection, etc.) 
+Then run the generated script in `target/executable/bin/`.
 
--> Automatically retrieve the latest MTG news for
+## 2. First launch checklist
 
--> save search cards, with a price threshold and be notified as soon as an offer arises (Telegram, email, discord, etc.)
+- Verify Java 23+ is installed and available in your `PATH`.
+- Start the app and open the preferences/configuration panel.
+- Configure your preferred providers (cards, prices, caches, notifications).
+- Save your configuration before importing data.
 
--> Finely manage your stock of cards (I have 4 liliana of the veil including 3 Near Mint Foil, and 1 PLayed). 
+## 3. Core workflows
 
--> Manage your stock of sealed products
+### Manage your collection
 
--> create or import decks (from around 15 sites mtgtop8, archideckt, mtgsalvation, tcgplayer, tappedout, mtgarena, ....) with search assistance (similar cards, filters, ...) and statistical analyses.
+- Import cards into stock.
+- Update condition/foil/etched values.
+- Export inventory for reporting or marketplace sync.
 
--> Simulate sealed decks
+### Build decks
 
--> Simulate your built deck with a game simulation interface (and management of triggers, static events, etc.)
+- Create or import decklists.
+- Analyze mana curve and card distribution.
+- Export to your target format (CSV, deck sites, marketplace formats).
 
--> Secure your different MTG accounts through multiple account management
+### Analyze prices
 
--> Record all expenses and sales and analyze the +/- value of our acquisitions
+- Select one or more price providers.
+- Open dashboards to compare trends.
+- Configure alerting rules to detect opportunities.
 
--> Import and export tools for your stock and deck from around 40 file formats!!!
+### Use embedded web services
 
--> Offer an embedded JSON server to manage its content through web services.
+Depending on your setup, the app can expose services for pricing, trading, shopping, and collection browsing through embedded servers.
 
--> Store our photos in an on-board electronic document management system.
+## 4. Troubleshooting
 
--> Script your automation with JSR123 and embedded Qwartz!
+### Application does not start
 
--> Distribute your content through embedded web servers:  
+- Check Java version (`java -version`).
+- Re-run build with verbose Maven logs.
+- Confirm startup script has execute permission on Unix systems.
 
--> Synchronize your stocks between CardTrader, CardMarket, Woocommerce and MTGCompanion!
+### Provider data is missing
 
--> Offer on-board online services: 
+- Ensure network connectivity.
+- Validate provider configuration and credentials (if required).
+- Try switching to an alternate provider for comparison.
 
---> publish your collections on the web
+### Export/import issues
 
---> Complete online sales site.
+- Validate file encoding (UTF-8 recommended).
+- Check separator/format compatibility (CSV vs deck format).
 
---> Online trading site
+## 5. Learn more
 
---> Discord's bot
-
-
-
-and so on.... All usable via Windows/Linux and with any database.
-
-The libraries used are updated daily, the source is analyzed by bug detection tools, ...
-
+- Website: <https://www.mtgcompanion.org/>
