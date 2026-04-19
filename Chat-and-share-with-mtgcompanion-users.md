@@ -51,14 +51,7 @@ just press enter to send your text message.
 
 ### Discuss with your IA
 
-- MTGCompanion can your your  [IA](Plugins#ia) provider and transform it as a Magic the gathering companion and can help you with 
-
-- **Deckbuilding advice** (for any format)
-- **Rules questions** (interactions, card rulings, etc.)
-- **Card identification** (if you describe a card, I can try to find it)
-- **Strategy tips** (for Limited, Constructed, or casual play)
-- **Lore or flavor text** (if you're curious about the story behind a card)
-- **Meta updates** (what decks are popular in Standard, Modern, etc.)
+- MTGCompanion can your your  [IA](Plugins#ia) provider and transform it as a Magic the gathering companion and can help you with Deckbuilding advice, Rules questions, Card identification, Strategy tips,...
 
 just press <img width="29" height="37" alt="image" src="https://github.com/user-attachments/assets/12eff424-8e5a-4906-a98d-b16ffaf4a1e5" /> and your agent will be online. Just ask him questions about mtg ;)
 
