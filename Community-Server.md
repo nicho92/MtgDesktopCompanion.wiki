@@ -48,7 +48,7 @@ You can configure the following properties for `ActiveMQServer`:
 
 ## How clients connect
 
-Clients using the `ActiveMQNetworkClient` provider connect to one broker URL and one address/topic.
+Clients using the [ActiveMQNetworkClient](Plugins#NETWORK) provider connect to one broker URL and one address/topic.
 
 Typical connection values:
 
