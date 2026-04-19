@@ -1,8 +1,6 @@
 Magic Desktop Companion
 ===============
 - [[Home]]
-- [[Source Guide]]
-- [[Developer Guide]]
 - [[Frequently Asked Questions]]
 
 **Cards**
@@ -20,7 +18,6 @@ Magic Desktop Companion
 
 **Game**
 * [[Try your deck in a game]]
-
 
 **Collection**
 * [[Create your collection]]
@@ -92,3 +89,7 @@ Magic Desktop Companion
 * [[Configuring your application]]
 * [[Plugins]]
 * [[Configuring external accounts access]]
+
+**Developer**
+* [[Source Guide]]
+* [[Developer Guide]]
