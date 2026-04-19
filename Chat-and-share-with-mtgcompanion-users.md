@@ -36,15 +36,12 @@ In config panel you can enable 2 features :
 - click 'connect'. (not necessary if auto_connect is enable in configuration panel
 - <img width="29" height="37" alt="image" src="https://github.com/user-attachments/assets/12eff424-8e5a-4906-a98d-b16ffaf4a1e5" /> Integrate your IA in the chat
 
+#### Chat toolbar
+
 - <img width="114" height="29" alt="image" src="https://github.com/user-attachments/assets/76d03867-3d16-4127-8edf-74c3e18901ed" /> Change your status
 - <img width="29" height="29" alt="image" src="https://github.com/user-attachments/assets/eea46b29-ad1c-477b-842d-a1391080dfcc" /> change your foreground color
 - <img width="29" height="29" alt="image" src="https://github.com/user-attachments/assets/ba5bef14-6feb-4346-a472-7c49610e1001" /> search for a card 
 - <img width="29" height="29" alt="image" src="https://github.com/user-attachments/assets/df165055-1ef6-42da-8198-5b715277d214" /> share a deck
-
-
-
-
-
 
 
 ### Message Model
