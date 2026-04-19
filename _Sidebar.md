@@ -1,8 +1,8 @@
 Magic Desktop Companion
 ===============
 - [[Home]]
-- [[Development]]
-- [[Developper's Guide]]
+- [[Source Guide]]
+- [[Developer Guide]]
 - [[Frequently Asked Questions]]
 
 **Cards**
