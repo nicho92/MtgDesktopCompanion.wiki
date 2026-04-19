@@ -34,7 +34,7 @@ In config panel you can enable 2 features :
 
 - type the server uri 
 - click 'connect'. (not necessary if auto_connect is enable in configuration panel
-- Integrate your IA in the chat
+- <img width="29" height="37" alt="image" src="https://github.com/user-attachments/assets/12eff424-8e5a-4906-a98d-b16ffaf4a1e5" /> Integrate your IA in the chat
 
 
 
