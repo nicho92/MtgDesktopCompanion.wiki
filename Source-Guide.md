@@ -53,4 +53,4 @@ mvn clean test
 
 When adding features, update wiki
 - `README.md` for discoverability and quick start impact
-- <https://github.com/nicho92/MtgDesktopCompanion/wiki/Development> for developer workflow changes
+- [Developer Guide] for developer workflow changes
