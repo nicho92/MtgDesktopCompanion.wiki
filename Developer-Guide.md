@@ -14,9 +14,9 @@ Main layers:
 2. **Core services** (`org.magic.services`): global configuration, plugin registry, threading, i18n, cross-cutting tools.
 3. **API contracts** (`org.magic.api.interfaces`): business interfaces for each plugin family.
 4. **Implementation skeletons** (`org.magic.api.interfaces.abstracts`): abstract classes with shared default behavior.
-5. **Concrete implementations** (`org.magic.api.*.impl`, `org.magic.servers.impl`): providers/pricers/DAO/exporters/etc.
-6. **UI & servers** (`org.magic.gui`, `org.magic.servers`): Swing interface + embedded web/JSON/monitoring servers.
-
+5. **Concrete implementations** (`org.magic.api.*.impl`): providers/pricers/DAO/exporters/etc.
+6. **UI** (`org.magic.gui`): Swing interface.
+7. **Servers** (`org.magic.servers.impl`) : embedded servers
 ---
 
 ## 2) Startup execution flow
