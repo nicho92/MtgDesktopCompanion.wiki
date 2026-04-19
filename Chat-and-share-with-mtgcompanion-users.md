@@ -17,13 +17,14 @@ The panel defaults to `MTGConstants.MTG_CHAT_DEFAULT_URI` when no previous serve
 
 ## Main Components
 
-### UI Layer
+### Pre configuration
 
-- `NetworkChatPanel` (`org.magic.gui.components.network`)
-  - Builds the chat + search tabs.
-  - Manages connect/logout lifecycle.
-  - Publishes outgoing messages (talk/search/deck/status).
-  - Runs a background consumer loop and routes inbound messages to UI models.
+In config panel you can enable 2 features : 
+ - Auto connect on latest server at startup
+ - Enabling search query if you wan't to share your stock with other users
+
+<img width="1255" height="116" alt="image" src="https://github.com/user-attachments/assets/d23a242b-111c-407c-b90e-c3502e28cc61" />
+
 
 ### Network Client Abstraction
 
