@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Artemis Console.conf
 * Category : SERVER
-* Version : 2.52.0
+* Version : 2.53.0
 * Status : STABLE
 * Need Authenticator : No
 

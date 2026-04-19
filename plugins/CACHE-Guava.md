@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/cache/Guava.conf
 * Category : CACHE
-* Version : 33.5.0-jre
+* Version : 33.6.0-jre
 * Status : STABLE
 * Need Authenticator : No
 

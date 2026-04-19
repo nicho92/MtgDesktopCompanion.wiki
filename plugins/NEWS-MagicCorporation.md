@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/news/MagicCorporation.conf
 * Category : NEWS
 * Version : 0.5b
-* Status : DEV
+* Status : DEPRECATED
 * Need Authenticator : No
 
 

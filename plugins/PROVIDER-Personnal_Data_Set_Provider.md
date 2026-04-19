@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/provider/Personnal Data Set Provider.conf
 * Category : PROVIDER
-* Version : 0.1
+* Version : 1.0
 * Status : STABLE
 * Need Authenticator : No
 
