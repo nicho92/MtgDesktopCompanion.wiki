@@ -43,6 +43,16 @@ In config panel you can enable 2 features :
 - <img width="29" height="29" alt="image" src="https://github.com/user-attachments/assets/ba5bef14-6feb-4346-a472-7c49610e1001" /> search for a card 
 - <img width="29" height="29" alt="image" src="https://github.com/user-attachments/assets/df165055-1ef6-42da-8198-5b715277d214" /> share a deck
 
+just press enter to send your text message.
+
+#### Chat syntax
+
+- user markdown syntax <https://www.markdownguide.org/basic-syntax/>
+- overlight a card name by surround the name with {'Black Lotus'}
+
+
+
+
 
 ### Message Model
 
