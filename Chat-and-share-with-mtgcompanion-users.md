@@ -17,13 +17,24 @@ The panel defaults to `MTGConstants.MTG_CHAT_DEFAULT_URI` when no previous serve
 
 ## Main Components
 
-### Pre configuration
+### Configuration Panel
 
 In config panel you can enable 2 features : 
  - Auto connect on latest server at startup
  - Enabling search query if you wan't to share your stock with other users
 
 <img width="1255" height="116" alt="image" src="https://github.com/user-attachments/assets/d23a242b-111c-407c-b90e-c3502e28cc61" />
+
+
+### Main UI
+
+ #### Toolbar
+
+<img width="568" height="49" alt="image" src="https://github.com/user-attachments/assets/283209b6-c682-462a-adac-0f291494ee96" />
+ - type the server uri 
+ - click 'connect'. (not necessary if auto_connect is enable in configuration panel
+ - Integrate your IA in the chat
+
 
 
 ### Network Client Abstraction
