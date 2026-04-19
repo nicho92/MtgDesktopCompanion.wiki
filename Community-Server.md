@@ -46,6 +46,10 @@ You can configure the following properties for `ActiveMQServer`:
 4. Add additional channels in `ADRESSES` if needed.
 5. Save and start the server.
 
+## Administration console
+
+Run the [[SERVER-Artemis_Console]] for Hawtio administration console
+
 ## How clients connect
 
 Clients using the [ActiveMQNetworkClient](Plugins#NETWORK) provider connect to one broker URL and one address/topic.
