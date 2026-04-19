@@ -74,6 +74,4 @@ Concrete message classes used by the module:
 ## Operational Considerations
 
 - The default transport URI (`tcp://my.mtgcompanion.org:61616`) implies external connectivity requirements, when no previous server is stored, and persists the last server in the user configuration.
-
-- The consumer loop is continuous while `client.isActive()`; backend implementations must close/interrupt cleanly.
 - Stock query auto-response can generate additional traffic in large rooms when enabled.
