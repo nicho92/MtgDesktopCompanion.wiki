@@ -51,9 +51,6 @@ mvn clean test
 
 ## Documentation expectations
 
-When adding features, update:
-
+When adding features, update wiki
 - `README.md` for discoverability and quick start impact
-- `docs/USER_GUIDE.md` for end-user behavior
-- `docs/DEVELOPMENT.md` for developer workflow changes
-- `CHANGELOG.md` for release notes
+- `(https://github.com/nicho92/MtgDesktopCompanion/wiki/Development)` for developer workflow changes
