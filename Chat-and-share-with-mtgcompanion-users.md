@@ -1,5 +1,3 @@
-# Chat Module
-
 This page documents the **network chat module** used by MTG Desktop Companion for peer communication, shared deck messages, and stock search collaboration.
 
 ## Overview
