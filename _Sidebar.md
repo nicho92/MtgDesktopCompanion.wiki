@@ -70,7 +70,7 @@ Magic Desktop Companion
 
 **Chat**
 * [[chat and share with mtgcompanion users]]
-* [[search cards from mtgcompanion users]]
+
 
 **Servers**
 * [[Rest Backend Server]]
