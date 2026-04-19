@@ -45,13 +45,26 @@ In config panel you can enable 2 features :
 
 just press enter to send your text message.
 
-#### Chat syntax
+### Chat syntax
 
 - user markdown syntax <https://www.markdownguide.org/basic-syntax/>
 - overlight a card name by surround the name with {'Black Lotus'}
 
 
+### Discuss with your IA
 
+- MTGCompanion can your your  [IA](Plugins#ia) provider and transform it as a Magic the gathering companion and can help you with 
+
+- **Deckbuilding advice** (for any format)
+- **Rules questions** (interactions, card rulings, etc.)
+- **Card identification** (if you describe a card, I can try to find it)
+- **Strategy tips** (for Limited, Constructed, or casual play)
+- **Lore or flavor text** (if you're curious about the story behind a card)
+- **Meta updates** (what decks are popular in Standard, Modern, etc.)
+
+just press <img width="29" height="37" alt="image" src="https://github.com/user-attachments/assets/12eff424-8e5a-4906-a98d-b16ffaf4a1e5" /> and your agent will be online. Just ask him questions about mtg ;)
+
+<img width="734" height="456" alt="image" src="https://github.com/user-attachments/assets/0927d122-598d-46c9-863c-aaf1d683b7e0" />
 
 
 ### Message Model
