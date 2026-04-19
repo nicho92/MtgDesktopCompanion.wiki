@@ -1,4 +1,4 @@
-# Developer Guide — MTG Desktop Companion
+# Developer Guide
 
 This document explains the project architecture, the global business logic, and especially the role of **interfaces** and **abstract classes** to help developers ramp up quickly.
 
