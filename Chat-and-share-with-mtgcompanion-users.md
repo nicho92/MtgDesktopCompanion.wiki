@@ -7,13 +7,11 @@ This page documents the **network chat module** used by MTG Desktop Companion fo
 The chat module is exposed in the UI via `NetworkChatPanel`, where users can:
 
 - Connect/disconnect from a configured network endpoint.
-- Send plain chat messages.
+- Send markdown chat messages.
 - Share decks in-chat.
 - Send stock search requests and receive answer payloads.
 - Change player status (online/away/busy/offline-like states except disconnected).
 - Optionally spawn the AI virtual user helper.
-
-The panel defaults to `MTGConstants.MTG_CHAT_DEFAULT_URI` when no previous server is stored, and persists the last server in the user configuration.
 
 ## Main Components
 
@@ -82,6 +80,7 @@ Concrete message classes used by the module:
 
 ## Operational Considerations
 
-- The default transport URI (`tcp://my.mtgcompanion.org:61616`) implies external connectivity requirements.
+- The default transport URI (`tcp://my.mtgcompanion.org:61616`) implies external connectivity requirements, when no previous server is stored, and persists the last server in the user configuration.
+
 - The consumer loop is continuous while `client.isActive()`; backend implementations must close/interrupt cleanly.
 - Stock query auto-response can generate additional traffic in large rooms when enabled.
