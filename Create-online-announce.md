@@ -1,4 +1,4 @@
-# AnnouncesGUI User Guide
+# Announces User Guide
 
 ## Overview
 `Announces module` is the desktop screen used to create, review, update, and delete marketplace announces.
