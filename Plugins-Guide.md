@@ -215,5 +215,3 @@ Override `getDocumentation()` only if custom behavior is needed; default behavio
 - Need to **persist/read collection data** → `MTGDao` / `AbstractMagicDAO`
 - Need to **send notifications** → `MTGNotifier` / `AbstractMTGNotifier`
 - Need to **run embedded services** → `MTGServer` / `AbstractMTGServer`
-
-If you want, I can also provide a **ready-to-copy plugin template** (class skeleton + default attributes + method stubs + test checklist) for a specific plugin family.
