@@ -118,3 +118,17 @@ Attach and manage announce media/documents:
 - Announces are loaded automatically when the tab is first shown.
 - Long operations (load/save/media upload) run in background workers to keep the UI responsive.
 - Save action persists only announces flagged as updated.
+
+---
+
+## Online website
+- MTGCompanion embbed a web service to expose your announce online. Just launch the webtrader server : 
+<img width="392" height="49" alt="image" src="https://github.com/user-attachments/assets/b866c52f-11e2-424c-89a3-079b355b23f3" />
+
+<img width="974" height="822" alt="image" src="https://github.com/user-attachments/assets/dbfc577c-39ac-43a9-a618-ad2c4896c07b" />
+
+
+
+
+
+
