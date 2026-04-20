@@ -15,7 +15,7 @@ The toolbar at the top provides the main actions:
 | Action | Purpose | Shortcut key |
 |---|---|---|
 | **Update** | Reload announces from the configured DAO source. | `U` |
-| **New** | Create a new announce draft using the default webshop contact. | `N` |
+| <img width="87" height="33" alt="image" src="https://github.com/user-attachments/assets/e31613ba-24c3-4451-a030-11d680c6a80c" /> | Create a new announce draft using the default webshop contact. | `N` |
 | **Save** | Persist all modified announces (only rows marked as updated are saved). | `S` |
 | **Delete** | Delete the selected announce (with confirmation). | `D` |
 | **Update X days** | Extend end date of selected announces by **10 days** and reactivate if still valid. | `A` |
