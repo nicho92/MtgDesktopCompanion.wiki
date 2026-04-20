@@ -1,6 +1,6 @@
 # User Guide
 
-This guide covers the common workflows for Magic The Gathering Desktop Companion.
+This guide covers the common workflows for MTG Companion.
 
 ## 1. Installation options
 
