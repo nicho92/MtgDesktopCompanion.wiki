@@ -1,7 +1,7 @@
 # AnnouncesGUI User Guide
 
 ## Overview
-`AnnouncesGUI` is the desktop screen used to create, review, update, and delete marketplace announces.
+`Announces module` is the desktop screen used to create, review, update, and delete marketplace announces.
 
 The screen is split into two zones:
 - **Top/Left:** the announces list (table).
