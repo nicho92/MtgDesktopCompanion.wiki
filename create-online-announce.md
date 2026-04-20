@@ -7,6 +7,9 @@ The screen is split into two zones:
 - **Top/Left:** the announces list (table).
 - **Bottom/Right:** tabbed details for the selected announce.
 
+<img width="1473" height="975" alt="image" src="https://github.com/user-attachments/assets/16b40bb6-1801-4ed1-8381-f802c3fd732d" />
+
+
 ---
 
 ## Main Toolbar
