@@ -75,6 +75,9 @@ Manage attached stock items:
 - Add sealed products
 - Remove selected products
 
+<img width="1473" height="245" alt="image" src="https://github.com/user-attachments/assets/18e3e9c0-34d5-44ae-a0a6-27d7d371a7ee" />
+
+
 If products are edited and you leave the tab without saving, a warning notification reminds you to save.
 
 ## 3) Contact
@@ -85,6 +88,8 @@ Attach and manage announce media/documents:
 - Drag-and-drop files
 - Import from URL
 - Import from webcam snapshots
+
+<img width="709" height="198" alt="image" src="https://github.com/user-attachments/assets/f0ddc594-9c37-4510-b4ae-74f504cc4cac" />
 
 ---
 
