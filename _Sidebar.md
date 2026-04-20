@@ -1,4 +1,4 @@
-Magic Desktop Companion
+MTG Companion
 ===============
 * [[Home]]
 * [[Frequently Asked Questions]]
