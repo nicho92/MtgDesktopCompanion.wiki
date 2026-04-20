@@ -1,7 +1,12 @@
 Magic Desktop Companion
 ===============
-- [[Home]]
-- [[Frequently Asked Questions]]
+* [[Home]]
+* [[Frequently Asked Questions]]
+
+**Developer**
+* [[Source Guide]]
+* [[Developer Guide]]
+
 
 **Cards**
 * [[Searching cards]]
@@ -89,7 +94,3 @@ Magic Desktop Companion
 * [[Configuring your application]]
 * [[Plugins]]
 * [[Configuring external accounts access]]
-
-**Developer**
-* [[Source Guide]]
-* [[Developer Guide]]
