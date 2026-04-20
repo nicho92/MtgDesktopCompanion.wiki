@@ -14,11 +14,11 @@ The toolbar at the top provides the main actions:
 
 | Action | Purpose | Shortcut key |
 |---|---|---|
-| **Update** | Reload announces from the configured DAO source. | `U` |
+| <img width="102" height="34" alt="image" src="https://github.com/user-attachments/assets/08e34484-1365-4e7c-8d21-0f83b8d35562" /> | Reload announces from the configured DAO source. | `U` |
 | <img width="87" height="33" alt="image" src="https://github.com/user-attachments/assets/e31613ba-24c3-4451-a030-11d680c6a80c" /> | Create a new announce draft using the default webshop contact. | `N` |
-| **Save** | Persist all modified announces (only rows marked as updated are saved). | `S` |
-| **Delete** | Delete the selected announce (with confirmation). | `D` |
-| **Update X days** | Extend end date of selected announces by **10 days** and reactivate if still valid. | `A` |
+| <img width="82" height="32" alt="image" src="https://github.com/user-attachments/assets/f15eac61-0188-4f97-9496-8e1b658c0af2" /> | Persist all modified announces (only rows marked as updated are saved). | `S` |
+| <img width="91" height="34" alt="image" src="https://github.com/user-attachments/assets/9e2f4b3a-b55c-46ca-9c81-a4340280b950" /> | Delete the selected announce (with confirmation). | `D` |
+| <img width="124" height="35" alt="image" src="https://github.com/user-attachments/assets/5e9abcc9-a883-47fe-b45e-413c03f1ba2d" /> | Extend end date of selected announces by **10 days** and reactivate if still valid. | `A` |
 
 > Notes:
 > - **Save** and **Delete** are enabled only when an announce is selected.
