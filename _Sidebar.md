@@ -6,7 +6,7 @@ Magic Desktop Companion
 **Developer**
 * [[Source Guide]]
 * [[Developer Guide]]
-
+* [[Plugins Guide]]
 
 **Cards**
 * [[Searching cards]]
