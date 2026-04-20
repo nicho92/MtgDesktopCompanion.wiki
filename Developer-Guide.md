@@ -214,3 +214,5 @@ To understand the project quickly, follow this order:
 - `PluginRegistry` + `MTGControler` orchestrate the runtime.
 
 This is a mature, extensible base with a significant initial discovery cost (many modules), but strong functional scalability once the pattern is understood.
+
+See [[Plugins-Guide]] for more details about plugins
