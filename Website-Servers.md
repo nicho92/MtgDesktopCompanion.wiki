@@ -5,7 +5,7 @@ Theses web server are html frontend, and use [[SERVER Json_Http_Server]] to acce
 # Export the front end
 
 In configuration panel / Site panel, you can export the front end to an external directory. Usefull if you want to store your site on an online server.
-This tool will export also a static `rest-server.js` file with Json backend information.
+This tool will export also a static `rest-server.js` file with [[SERVER Json_Http_Server]] information.
 
 Choose the directory, choose the web server you want to export and click "export".
 
