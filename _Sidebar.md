@@ -1,4 +1,4 @@
-Magic Desktop Companion
+MTG Companion
 ===============
 * [[Home]]
 * [[Frequently Asked Questions]]
@@ -6,7 +6,8 @@ Magic Desktop Companion
 **Developer**
 * [[Source Guide]]
 * [[Developer Guide]]
-
+* [[Plugins Guide]]
+* [[Maven Guide]]
 
 **Cards**
 * [[Searching cards]]

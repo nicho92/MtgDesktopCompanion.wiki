@@ -141,7 +141,7 @@ Most horizontal business logic lives in abstract classes; concrete implementatio
 
 `MTGControler` is the runtime singleton:
 
-- creates/loads user `default-conf.xml`;
+- creates/loads `default-conf.xml`;
 - initializes i18n (`LanguageService`), LAF, and thread pool;
 - configures `PluginRegistry`;
 - manages cross-cutting services (currency converter, webshop, version checker).
@@ -214,3 +214,5 @@ To understand the project quickly, follow this order:
 - `PluginRegistry` + `MTGControler` orchestrate the runtime.
 
 This is a mature, extensible base with a significant initial discovery cost (many modules), but strong functional scalability once the pattern is understood.
+
+See [[Plugins-Guide]] for more details about plugins
