@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pricer/MagicCardMarket.conf
 * Category : PRICER
-* Version : 0.23
+* Version : 0.25
 * Status : BETA
 * Need Authenticator : Yes
 
