@@ -119,27 +119,7 @@ mvn appassembler:assemble
 
 ---
 
-### E. Resource copy step — `maven-resources-plugin`
-
-Plugin: `org.apache.maven.plugins:maven-resources-plugin`
-
-Configured goal:
-
-- `resources:copy-resources` (execution `copy-resources-system-jar`, phase `package`)
-
-This step copies the `lib/` directory content into:
-
-- `target/executable/lib`
-
-Explicit command:
-
-```bash
-mvn resources:copy-resources
-```
-
----
-
-### F. ZIP distribution creation — `maven-assembly-plugin`
+### E. ZIP distribution creation — `maven-assembly-plugin`
 
 Plugin: `org.apache.maven.plugins:maven-assembly-plugin`
 
