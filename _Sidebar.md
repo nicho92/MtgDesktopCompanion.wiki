@@ -5,6 +5,7 @@ MTG Companion
 
 **Developer**
 * [[Developer Guide]]
+* [[Developer Tools]]
 * [[Source Guide]]
 * [[Maven Guide]]
 * [[Plugins Guide]]
