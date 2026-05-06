@@ -4,10 +4,10 @@ MTG Companion
 * [[Frequently Asked Questions]]
 
 **Developer**
-* [[Source Guide]]
 * [[Developer Guide]]
-* [[Plugins Guide]]
+* [[Source Guide]]
 * [[Maven Guide]]
+* [[Plugins Guide]]
 * [[Export Guide]]
 
 **Cards**
