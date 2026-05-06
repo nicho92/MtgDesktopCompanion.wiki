@@ -1,8 +1,10 @@
-# Developer guide: `org.magic.services.tools`
+# Developer guide: shared service helper packages
 
-This page is a quick reference for developers working with the utility classes in `src/main/java/org/magic/services/tools`. These classes are shared across the project, so prefer reusing them instead of duplicating file, UI, image, crypto, SQL, XML, or plugin-helper logic.
+This page is a quick reference for developers working with shared helper classes in `src/main/java/org/magic/services/tools`, `src/main/java/org/magic/services/threads`, `src/main/java/org/magic/services/network`, and `src/main/java/org/magic/services/providers`. These classes are used across the project, so prefer reusing them instead of duplicating file, UI, image, crypto, SQL, XML, threading, HTTP, icon, pricing, currency, or plugin-alias logic.
 
 ## Package overview
+
+### `org.magic.services.tools`
 
 | Class | Main responsibility |
 | --- | --- |
@@ -23,13 +25,41 @@ This page is a quick reference for developers working with the utility classes i
 | `WooCommerceTools` | WooCommerce REST client wrapper and JSON attribute helpers. |
 | `XMLTools` | Secure XML `DocumentBuilder` creation and XPath node selection. |
 
+### `org.magic.services.threads`
+
+| Class | Main responsibility |
+| --- | --- |
+| `MTGRunnable` | Audited `Runnable` base class with `TaskInfo` lifecycle tracking. |
+| `ThreadManager` | Central executor, Swing worker, timer, and thread-pool monitoring helper. |
+| `ThreadPoolConfig` | Configuration bean for choosing and naming thread-pool types. |
+
+### `org.magic.services.network`
+
+| Class | Main responsibility |
+| --- | --- |
+| `IPTranslator` | Resolves public IP addresses to cached `Location` audit metadata. |
+| `MTGHttpClient` | Audited Apache HTTP client wrapper with shared cookies, redirects, and timeouts. |
+| `RequestBuilder` | Fluent request builder for GET/POST/PUT calls and response conversion. |
+| `URLTools` | Static URL, HTTP extraction, encoding, markdown, JSON, HTML, XML, and header helpers. |
+
+### `org.magic.services.providers`
+
+| Class | Main responsibility |
+| --- | --- |
+| `ApilayerCurrencyConverter` | Currency conversion and quote-cache handling through the Apilayer endpoint. |
+| `IconsProvider` | Set icon and mana-symbol cache/provider. |
+| `LookAndFeelProvider` | Swing look-and-feel discovery and application helper. |
+| `MTGJsonPricerProvider` | MTGJSON AllPrices cache builder and price lookup helper. |
+| `PluginsAliasesProvider` | Remote/local plugin alias resolver for set IDs, set names, regexes, and conditions. |
+
 ## General usage notes
 
 - Most classes are static utility classes with private constructors. Do not instantiate them unless the class exposes stateful behavior (`Chrono`, `GithubUtils`, `ImagePoster`, `MTGArenaTools`, `SQLTools`).
 - `FileTools` records file access through `AbstractTechnicalServiceManager`. Use it when project code should appear in technical audit logs.
 - `UITools` should stay UI-focused. Avoid adding business logic there; prefer services or model classes.
 - `CryptoUtils` contains convenience helpers, but MD5 is legacy and should not be used for password storage. Use `generatePasswordHash`/`verifyPassword` for passwords.
-- `GithubUtils` and `ImagePoster` perform network calls and should not be used from the Swing event-dispatch thread without a worker.
+- `GithubUtils`, `ImagePoster`, `URLTools`, `RequestBuilder`, `MTGHttpClient`, `IPTranslator`, `ApilayerCurrencyConverter`, `IconsProvider`, and `MTGJsonPricerProvider` can perform network or heavy I/O work and should not be used from the Swing event-dispatch thread without a worker.
+- `ThreadManager`, `MTGHttpClient`, `FileTools`, and `RequestBuilder.download` create technical audit entries; prefer these central helpers when execution, network, or file operations should be visible in diagnostics.
 
 ## `BeanTools`
 
@@ -347,10 +377,281 @@ XML helper designed to avoid common XXE/XML external entity issues.
 | `createSecureXMLDocumentBuilder()` | Creates a `DocumentBuilder` with external DTD/schema access disabled, secure processing enabled, XInclude disabled, and entity expansion disabled. Logs and returns `null` if builder creation fails. |
 | `parseNodes(Document doc, String expression)` | Evaluates an XPath expression against a DOM document and returns the result as a `NodeList`. |
 
+
+## `org.magic.services.threads`
+
+Threading helpers wrap background work in project audit metadata. Use these instead of ad-hoc threads when work should appear in technical diagnostics.
+
+### `MTGRunnable`
+
+Audited base class for project tasks. Subclasses implement `auditedRun()` instead of `run()`.
+
+| Function | Description |
+| --- | --- |
+| `getInfo()` | Returns the task's `TaskInfo` audit object. |
+| `start()` | Marks the task as started and records the start timestamp. |
+| `end()` | Marks the task as finished and records the end timestamp. |
+| `auditedRun()` | Protected abstract hook implemented by subclasses with the real task body. |
+| `run()` | Final task flow used by executors: call `start()`, then `auditedRun()`, then `end()`. |
+
+### `ThreadManager`
+
+Singleton executor manager for background tasks, Swing tasks, timers, and audit snapshots.
+
+| Function | Description |
+| --- | --- |
+| `getInstance()` | Returns the singleton manager. |
+| `executeThread(MTGRunnable task, String name)` | Names, stores, and executes an audited runnable on the configured executor. |
+| `submitThread(MTGRunnable task, String name)` | Names, stores, and submits an audited runnable, returning a `Future<Object>`. |
+| `submitCallable(Callable<V> task)` | Submits a plain callable to the executor and returns its typed future. |
+| `invokeLater(MTGRunnable task, String name)` | Names and stores an audited runnable, then queues it on the Swing event-dispatch thread. |
+| `runInEdt(SwingWorker<?, ?> runnable, String name)` | Executes a `SwingWorker`, creates task audit metadata, and updates the audit state as the worker starts, finishes, or is canceled. |
+| `initThreadPoolConfig(ThreadPoolConfig tpc)` | Builds the internal executor and thread factory from the supplied pool configuration. |
+| `stop()` | Shuts down the configured executor. |
+| `getFactory()` | Returns the current `ThreadFactory`. |
+| `toJson()` | Returns executor metrics and known task audit entries as JSON. |
+| `timer(MTGRunnable mtgRunnable, String name, int time, TimeUnit timeUnit)` | Schedules an audited runnable with a daemon `Timer`, after an initial five-minute delay. |
+| `sleep(int i)` | Sleeps the current thread and restores the interrupt flag if interrupted. |
+
+### `ThreadPoolConfig`
+
+Configuration bean used by `ThreadManager.initThreadPoolConfig`.
+
+| Function | Description |
+| --- | --- |
+| `THREADPOOL` | Enum of supported executor types: `SCHEDULE`, `FIXED`, `CACHED`, and `SINGLE`. |
+| `toString()` | Formats the selected pool type, core size, and daemon flag. |
+| `getNameFormat()` / `setNameFormat(String nameFormat)` | Reads or sets the thread name pattern used by Guava `ThreadFactoryBuilder`. |
+| `getThreadPool()` / `setThreadPool(THREADPOOL threadPool)` | Reads or sets the executor type. |
+| `getCorePool()` / `setCorePool(int corePool)` | Reads or sets the pool size used by fixed/scheduled pools. |
+| `isDaemon()` / `setDaemon(boolean daemon)` | Reads or sets whether created threads are daemon threads. |
+
+## `org.magic.services.network`
+
+Network helpers centralize HTTP configuration, response parsing, URL encoding, and network audit logging.
+
+### `IPTranslator`
+
+Singleton location resolver for public IP addresses. Local, loopback, and site-local addresses return `null`.
+
+| Function | Description |
+| --- | --- |
+| `getInstance()` | Returns the singleton IP translator. |
+| `getLocationFor(String ip)` | Validates an IP address, resolves it through `ip-api.com`, caches the result, and returns a `Location`; returns `null` for private/invalid addresses or failures. |
+
+### `MTGHttpClient`
+
+Apache HTTP client wrapper with shared cookie context, default MTG Companion user agent, redirect handling, timeouts, and `NetworkInfo` audit storage.
+
+| Function | Description |
+| --- | --- |
+| `getHttpclient()` | Returns the underlying Apache `HttpClient`. |
+| `getResponse()` | Returns the last response executed by this client. |
+| `getHttpContext()` | Returns the HTTP context, including cookie and redirect state. |
+| `MTGHttpClient()` | Creates a pooled, redirect-aware client with project timeout and cookie settings. |
+| `toString(HttpResponse response)` | Reads a response entity as text and consumes the entity. |
+| `execute(RequestBuilder builder)` | Dispatches a `RequestBuilder` using its configured method. |
+| `doPut(String url, Map<String,String> entities, Map<String,String> headers)` | Sends a PUT request with URL-encoded form parameters. |
+| `doPut(String url, HttpEntity entities, Map<String,String> headers)` | Sends a PUT request with an explicit entity. |
+| `doPost(String url, Map<String,String> entities, Map<String,String> headers)` | Sends a POST request with URL-encoded form parameters. |
+| `doPost(String url, HttpEntity entities, Map<String,String> headers)` | Sends a POST request with an explicit entity. |
+| `doGet(String url, Map<String,String> headers, Map<String,String> entities)` | Sends a GET request with optional headers and query parameters. |
+| `doGet(String url)` | Sends a simple GET request. |
+| `getCookieValue(String cookieName)` | Returns the value of a named cookie from the client's cookie store. |
+| `getCookies()` | Returns all cookies currently stored by the client. |
+
+### `RequestBuilder`
+
+Fluent builder used throughout the project for HTTP calls and response conversion.
+
+| Function | Description |
+| --- | --- |
+| `METHOD` | Enum of supported methods: `POST`, `GET`, and `PUT`. |
+| `RequestBuilder()` | Creates a builder with empty header and content maps. |
+| `getUrl()` / `setUrl(String url)` | Reads or sets the request URL. |
+| `getMethod()` | Returns the selected HTTP method. |
+| `getHeaders()` | Returns the mutable header map. |
+| `getContent()` | Returns the mutable content/query-parameter map. |
+| `toContentString()` | Executes the request and returns the response entity as text. |
+| `toString()` | Formats the method, URL, headers, and content for diagnostics. |
+| `build()` | Static factory for a new builder. |
+| `get()` / `post()` | Selects the GET or POST method and returns the builder. |
+| `method(METHOD m)` | Sets the request method. |
+| `url(String u)` / `url(URI u)` | Sets the request URL from text or URI. |
+| `clearHeaders()` / `clearContents()` | Clears headers or content entries. |
+| `addHeaders(Map<String,String> headers2)` | Adds all supplied headers. |
+| `addHeader(String k, String c)` | Adds or replaces one header. |
+| `removeContent(String k)` | Removes one content/query entry. |
+| `updateContent(String k, String v)` | Replaces one content/query entry. |
+| `addContent(String k, String c)` | Adds or replaces one content/query entry. |
+| `setClient(MTGHttpClient client)` | Sets the HTTP client used by `execute()`. |
+| `newClient()` | Creates and assigns a fresh `MTGHttpClient`. |
+| `toJson()` | Executes the request and parses the response as JSON; returns an error object on failure. |
+| `toImage()` | Executes the request and reads the response stream as a `BufferedImage`. |
+| `execute()` | Executes the request with the configured client. |
+| `clean()` | Clears headers/content, URL, and method for builder reuse. |
+| `toXml()` | Executes the request and parses the response with `XMLTools.createSecureXMLDocumentBuilder()`. |
+| `toHtml()` | Executes the request and parses the response as Jsoup HTML. |
+| `getClient()` | Returns the configured client. |
+| `download(File dest)` | Downloads the response entity to a file through `FileTools` and logs size/duration. |
+
+### `URLTools`
+
+Static network and URL helper. It also defines shared HTTP header-name and content-type constants such as `HEADER_JSON`, `ACCEPT`, `USER_AGENT`, `CONTENT_TYPE`, and `AUTHORIZATION`.
+
+| Function | Description |
+| --- | --- |
+| `getExternalIp()` | Returns the external IP from `checkip.amazonaws.com`, or `0.0.0.0` on failure. |
+| `parseLinksHeader(Header header)` | Parses RFC-style pagination link headers into a `rel -> URL` map. |
+| `decode(String s)` | URL-decodes text using the project default encoding. |
+| `encode(String s)` | URL-encodes text using the project default encoding. |
+| `toHtml(String content)` | Parses text into a Jsoup `Document`. |
+| `toJson(String content)` | Parses text into a Gson `JsonElement`. |
+| `toJson(InputStream content)` | Parses an input stream into a Gson `JsonElement`, returning `null` on read failure. |
+| `toHtmlFromMarkdown(String c)` | Converts Markdown, including GitHub-flavored tables, into HTML. |
+| `extractAsXml(String url)` | GETs a URL and parses the response as secure XML. |
+| `extractAsJson(String url)` | GETs a URL and parses the response as JSON, returning an error object on failure. |
+| `extractAsHtml(String url)` | GETs a URL and parses the response as Jsoup HTML. |
+| `extractAsInputStream(String url)` | GETs a URL and returns the response content as a new in-memory input stream. |
+| `extractAsString(String url)` | GETs a URL and returns the response body as text. |
+| `download(String url, File to)` | Downloads a URL to a file through `RequestBuilder.download`. |
+| `extractMarkdownAsHtml(String url)` | GETs Markdown from a URL and parses the rendered HTML into a Jsoup document. |
+| `extractAsImage(String url)` | Reads an image from a URL, `file:` URI, or protocol-relative URL. |
+| `isCorrectConnection(String url)` | Returns true when a GET request returns an HTTP 2xx status. |
+| `newClient()` | Creates a new `MTGHttpClient`. |
+| `getLocation(String url)` | Executes a GET and returns the first redirect location, or the original URL on failure. |
+| `readAsBinary(String url)` | GETs a URL and returns response bytes. |
+| `getInternalIP()` | Returns the local host IP address, or `127.0.0.1` on failure. |
+| `extractElementText(Element element)` | Safely returns element text or an empty string for `null`. |
+| `toText(InputStream content)` | Reads a UTF-8 input stream into text. |
+| `createSecHeaders()` | Returns a browser-like set of `sec-*` headers for providers that require them. |
+
+## `org.magic.services.providers`
+
+Providers in this package are shared support providers, not plugin implementations. They cache icons, aliases, look-and-feel metadata, exchange rates, and MTGJSON prices.
+
+### `ApilayerCurrencyConverter`
+
+Currency converter backed by a cached Apilayer `live` response.
+
+| Function | Description |
+| --- | --- |
+| `ApilayerCurrencyConverter(String token)` | Creates a converter with an API token and initializes the local cache file path. |
+| `getCurrentCurrency()` | Returns the configured application currency, or the locale currency when no explicit currency is configured. |
+| `convertTo(Currency from, Double value)` | Converts a value from a source currency to the current application currency; `null` values become `0.0`. |
+| `getCurrencyDateCache()` | Returns the cache file modification date, or `null` if no cache exists. |
+| `convert(Currency from, Currency to, double value)` | Converts between two `Currency` instances. |
+| `convert(String from, String to, double value)` | Converts between two currency codes, using USD as an intermediate currency when needed and returning the original value on failure. |
+| `clean()` | Deletes the cache file and reinitializes exchange rates. |
+| `getChanges()` | Returns the loaded currency-rate map. |
+| `isEnable()` | Returns whether the `currencylayer-converter-enable` property is set to `true`. |
+| `init()` | Loads rates from the cache or downloads them from Apilayer, then fills the rate map. |
+
+### `IconsProvider`
+
+Singleton cache/provider for set icons and mana symbols.
+
+| Function | Description |
+| --- | --- |
+| `clean()` | Clears the local set-icon cache directory. |
+| `getInstance()` | Returns the singleton icon provider, initializing caches on first use. |
+| `getSVGIcon(String id)` | Returns an SVG set icon, downloading it from Keyrune when not cached and falling back to `PMTG1` on failure. |
+| `get24(String id)` | Returns the cached 24x24 set icon for an edition ID. |
+| `get16(String id)` | Returns the cached 16x16 set icon for an edition ID. |
+| `getManaSymbol(String el)` | Returns a mana symbol image by numeric index or symbol text, handling special combined symbols for Mox Lotus and Gleemax. |
+
+### `LookAndFeelProvider`
+
+Swing look-and-feel helper that discovers installed, Substance, JTattoo, and FlatLaf themes.
+
+| Function | Description |
+| --- | --- |
+| `LookAndFeelProvider()` | Creates a provider with an empty extra look-and-feel cache. |
+| `setLookAndFeel(Component ui, LookAndFeelInfo lookAndFeel, boolean saving)` | Applies a `LookAndFeelInfo` by class name and optionally saves the choice. |
+| `setLookAndFeel(Component ui, String lookAndFeel, boolean saving)` | Applies a look-and-feel class name, loads FlatLaf custom defaults, updates the component tree, and optionally saves the choice. |
+| `getStandardLookAndFeel()` | Returns the look-and-feels installed in `UIManager`. |
+| `getAllLookAndFeel()` | Returns installed look-and-feels plus discovered extra themes. |
+| `getExtraLookAndFeel()` | Discovers and caches Substance, JTattoo, and FlatLaf themes through reflection. |
+| `saveProperties(Object key, Object value)` | Writes a UI property into `UIManager`. |
+| `setFont(FontUIResource myFont)` | Applies a font resource across common Swing UI defaults. |
+
+### `MTGJsonPricerProvider`
+
+Singleton helper that downloads MTGJSON `AllPrices`, builds vendor-specific cache files, and returns prices for MTG cards.
+
+| Function | Description |
+| --- | --- |
+| `SUPPORT` | Enum of supported price channels: `PAPER` and `MTGO`. |
+| `STOCK` | Enum of supported stock types: `RETAIL` and `BUYLIST`. |
+| `VENDOR` | Enum of supported vendors: `CARDKINGDOM`, `TCGPLAYER`, `CARDHOARDER`, `CARDMARKET`, `CARDSPHERE`, and `MANAPOOL`. |
+| `MTGJsonPricerProvider()` | Creates the Gson engine and vendor caches, downloading the main data file when missing. |
+| `getInstance()` | Returns the singleton provider, creating it on first use. |
+| `getVersion()` | Reads the MTGJSON metadata section and returns a `Meta` object, or `null` on failure. |
+| `loadData(VENDOR v)` | Loads a vendor-specific cache, rebuilding it from `AllPrices` when missing or expired. |
+| `getPriceFor(MTGCard card, VENDOR v)` | Returns the latest normal and foil prices found for a card/vendor pair. |
+| `expirationDay(Integer maxday)` | Overrides the vendor cache expiration threshold when a non-null value is supplied. |
+
+#### `Meta`
+
+Package-private metadata bean for the MTGJSON file.
+
+| Function | Description |
+| --- | --- |
+| `toString()` | Formats the metadata as date plus version. |
+| `getDate()` / `setDate(String date)` | Reads or sets the metadata date. |
+| `getVersion()` / `setVersion(String version)` | Reads or sets the metadata version. |
+
+#### `PriceEntry`
+
+Package-private price-entry bean used while building and reading vendor caches.
+
+| Function | Description |
+| --- | --- |
+| `getSupport()` / `setSupport(SUPPORT support)` | Reads or sets the price support channel. |
+| `getVendor()` / `setVendor(VENDOR v)` | Reads or sets the source vendor. |
+| `getStock()` / `setStock(STOCK stock)` | Reads or sets the stock type. |
+| `toString()` | Formats vendor/support/stock/foil/currency/latest-price information. |
+| `PriceEntry()` | Creates an entry with an empty sorted stock-price map. |
+| `isFoil()` / `setFoil(boolean foil)` | Reads or sets foil status. |
+| `getStockPrices()` / `setStockPrices(NavigableMap<String,Double> stockPrices)` | Reads or replaces the dated price map. |
+| `setCurrency(Currency currency)` / `setCurrency(String currency)` | Sets the entry currency from a `Currency` object or code. |
+| `getCurrency()` | Returns the entry currency. |
+
+#### `Data`
+
+Package-private MTGJSON card-price aggregate.
+
+| Function | Description |
+| --- | --- |
+| `Data()` | Creates an aggregate with an empty price-entry list. |
+| `getPrices()` | Returns all price entries for the card. |
+| `listPricesByFoil(Boolean v)` | Filters prices by foil status. |
+| `toString()` | Formats the MTGJSON ID and all price entries. |
+| `getMtgjsonId()` / `setMtgjsonId(String mtgjsonId)` | Reads or sets the MTGJSON card ID. |
+
+### `PluginsAliasesProvider`
+
+Singleton resolver for plugin aliases loaded from the aliases JSON file/URL.
+
+| Function | Description |
+| --- | --- |
+| `inst()` | Returns the singleton aliases provider. |
+| `getReversedSetIdFor(MTGPlugin plug, MTGEdition set)` | Resolves a project edition ID back to a plugin-specific set ID. |
+| `getReversedSetIdFor(MTGPlugin plug, String setId)` | Resolves a project set ID string back to a plugin-specific set ID string. |
+| `getReversedSetNameFor(MTGPlugin plug, String setName)` | Resolves a project set name back to a plugin-specific set name. |
+| `getReversedConditionFor(MTGPlugin plug, String conditionName, EnumCondition defaultCondition)` | Resolves a provider condition string back to an `EnumCondition`, returning the default when unavailable. |
+| `getRegexFor(MTGPlugin plug, String k)` | Returns a plugin regex by key, falling back to the plugin default regex. |
+| `getConditionFor(MTGPlugin plug, EnumCondition condition)` | Resolves a project condition enum to a plugin condition string. |
+| `getConditionFor(MTGPlugin plug, EnumCondition condition, String defaults)` | Resolves a condition enum with a caller-provided fallback. |
+| `getSetNameFor(MTGPlugin plug, MTGEdition ed)` | Resolves an edition to a plugin set name. |
+| `getSetIdFor(MTGPlugin plug, MTGEdition ed)` | Resolves an edition to a plugin set ID. |
+| `getSetIdFor(MTGPlugin plug, String ed)` | Resolves a set ID string to a plugin set ID. |
+| `getSetNameFor(MTGPlugin plug, String ed)` | Resolves a set name string to a plugin set name. |
+
 ## When adding new helpers
 
 1. Add new helper methods to the most specific existing class. If the method mixes concerns, create a new service instead of expanding a broad utility class.
 2. Prefer methods that accept explicit inputs and return values instead of reading global state.
 3. Keep network and filesystem operations out of the Swing event-dispatch thread.
 4. Add tests for parsing, formatting, and transformation helpers when behavior can be validated without starting the full application.
-5. Update this page when adding, removing, or changing public helper methods in `org.magic.services.tools`.
+5. Update this page when adding, removing, or changing public helper methods in `org.magic.services.tools`, `org.magic.services.threads`, `org.magic.services.network`, or `org.magic.services.providers`.
