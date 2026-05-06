@@ -8,6 +8,7 @@ MTG Companion
 * [[Developer Guide]]
 * [[Plugins Guide]]
 * [[Maven Guide]]
+* [[Export Guide]]
 
 **Cards**
 * [[Searching cards]]
