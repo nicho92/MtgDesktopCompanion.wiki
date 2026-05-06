@@ -15,6 +15,49 @@ The module is implemented as the `MTGCardsExport` plugin family. Import/export p
 
 The plugin registry loads this family from `org.magic.api.exports.impl` under the `/deckexports` configuration area.
 
+## Alias configuration
+
+All import/export plugins inherit the `aliases` helper from `AbstractMTGPlugin`. That field is a shared `PluginsAliasesProvider` instance and should be the first place to put provider-specific translations that are likely to change outside the Java code.
+
+`PluginsAliasesProvider` reads `pluginAliases.json` by plugin display name. By default it loads the online copy configured by `MTGConstants.MTG_DESKTOP_ALIASES_URL`; the bundled resource at `src/main/resources/data/pluginsAliases.json` is the local copy used when local aliases are enabled. In practice, this means import/export plugins can be adjusted for third-party format changes by updating alias data instead of rebuilding parser logic.
+
+For card import/export providers, `pluginAliases.json` is intended to hold:
+
+| Alias block | Direction | Used for | Helper methods |
+| --- | --- | --- | --- |
+| `regex` | Import/parsing | Provider line formats, CSV layouts, deck rows, stock rows, sideboard markers, and named variants such as `default`, `deck`, `stock`, or `collection`. | `aliases.getRegexFor(this, key)` |
+| `conditions` | Import and export | Conversion between `EnumCondition` values and provider condition labels. | `aliases.getConditionFor(...)`, `aliases.getReversedConditionFor(...)` |
+| `idSet` | Import and export | Conversion between MTG Companion set codes and provider-specific set ids. | `aliases.getSetIdFor(...)`, `aliases.getReversedSetIdFor(...)` |
+| `nameSet` | Import and export | Conversion between MTG Companion set names and provider-specific set names. | `aliases.getSetNameFor(...)`, `aliases.getReversedSetNameFor(...)` |
+
+Best practice for import/export providers is to keep regexes and enum/string conversions in `pluginAliases.json` whenever possible. Java code should call the helper methods from `aliases` and only keep structural parsing logic, object creation, and provider workflow code in the provider class. This keeps online marketplace/application naming changes, condition labels, and file-layout regex changes in configuration rather than hard-coded Java constants.
+
+A typical entry looks like this:
+
+```json
+{
+  "Provider Display Name": {
+    "regex": {
+      "default": "...",
+      "stock": "...",
+      "deck": "..."
+    },
+    "conditions": {
+      "NEAR_MINT": "Near Mint",
+      "LIGHTLY_PLAYED": "Lightly Played"
+    },
+    "idSet": {
+      "DOM": "DAR"
+    },
+    "nameSet": {
+      "The List": "Mystery Booster/The List"
+    }
+  }
+}
+```
+
+The top-level key must match `getName()` for the plugin because `PluginsAliasesProvider` looks up data with `plug.getName()`.
+
 ## Main concepts
 
 ### Plugin contract
@@ -116,15 +159,78 @@ Formatted file providers can extend `AbstractFormattedFileCardExport` to reuse c
 - split content into lines and optionally skip the first line;
 - skip lines with provider-specific prefixes;
 - match each line with a provider regex;
-- resolve editions by set id or name aliases;
+- resolve editions by set id or name aliases from `pluginAliases.json`;
 - resolve cards by card id, name, or collector number;
+- read regex patterns through `aliases.getRegexFor(this, key)` instead of hard-coding format regexes;
 - expose a configurable `SEPARATOR` property.
 
 ## Supported providers
 
 The current provider implementations live in `src/main/java/org/magic/api/exports/impl`.
 
-[[Plugins#Export]]
+> Notes: providers that do not override `getMods()` inherit `BOTH`; providers that do not override `getDeckFileExtension()` inherit the stock extension.
+
+| Provider class | Display name | Main extension(s) | Mode | Category |
+| --- | --- | --- | --- | --- |
+| `AetherhubExport` | Aetherhub | `.csv` | Both | External file format |
+| `AnnouncesExport` | MTGCompanion Announces | provider-specific | Export | MTG Companion |
+| `Apprentice2DeckExport` | Apprentice | `.deck` | Both | Application |
+| `ArchidektExport` | Archidekt | `.csv` | Both | External file format |
+| `CSVExport` | CSV | `.csv` | Both | File |
+| `CardCastleExport` | CardCastle | `.csv` | Both | External file format |
+| `CardKingdomCSVExport` | Card Kingdom CSV | `.csv` | Both | External file format |
+| `CardKingdomCardExport` | Card Kingdom | online/dialog | Export | Online |
+| `CardNexusExport` | CardNexus | `.csv` | Both | External file format |
+| `CardSphereExport` | CardSphere | `.csv` | Both | External file format |
+| `CardTraderStockExport` | CardTrader stock | online/dialog | Both | Online |
+| `CardTraderWantListExport` | CardTrader want list | `.ctwantlist` | Export | Online |
+| `ClipBoardExport` | ClipBoard | clipboard | Both | Manual |
+| `CocatriceDeckExport` | Cockatrice | `.cod` | Both | Application |
+| `DCIDeckSheetExport` | DCI Deck Sheet | `.pdf` | Export | File |
+| `DeckBoxExport` | DeckBox | `.csv` | Both | External file format |
+| `DeckStatExport` | DeckStats | provider-specific | Both | External file format |
+| `DeckedBuilder` | DeckedBuilder | `.csv` | Both | Application |
+| `DelverLensExport` | DelverLens | `.csv` | Both | External file format |
+| `DragonShieldExport` | DragonShield | `.csv` | Both | External file format |
+| `EchoMTGExport` | EchoMTG | online/dialog | Both | Online |
+| `ForgeDeckExport` | Forge | `.dck` | Both | Application |
+| `ImageExporter` | Image | provider-specific | Export | File |
+| `JsonExport` | Json | `.json` | Both | File |
+| `LigaMagicExport` | LigaMagic | `.xls` | Both | External file format |
+| `MKMFileWantListExport` | MKM File | `.txt` | Both | External file format |
+| `MTGArenaExport` | MTGArena | provider-specific | Both | Application |
+| `MTGODeckExport` | MTGO | `.dek` | Both | Application |
+| `MTGOXMLDeckExport` | MTGO XML | `.dek` | Both | Application |
+| `MTGProTracker` | MTGAProTracker | `.csv` | Import | Application |
+| `MTGStandExport` | MTGStand | `.csv` | Both | External file format |
+| `MTGStockExport` | MTGStocks | `.mtgstock` | Both | External file format |
+| `MTGStudioExport` | MTGStudio | `.xml` | Both | Application |
+| `MagarenaExport` | Magarena | `.dec` | Both | Application |
+| `MagicAlbumExport` | Magic Album | `.csv` | Both | Application |
+| `MagicManagerExport` | MagicManager | `.csv` | Both | External file format |
+| `MagicWorkStationDeckExport` | MagicWorkStation | `.mwDeck` | Both | Application |
+| `ManaBoxExport` | Manabox | `.csv` | Both | Application |
+| `ManaPoolExport` | ManaPool | online/dialog | Both | Online |
+| `ManualImportExport` | Manual | `.man` | Import | Manual |
+| `MkmCSVFile` | MKM CSV File | `.csv` | Both | External file format |
+| `MkmOnlineExport` | MKM online | online/dialog | Both | Online |
+| `MoxFieldExport` | MoxField | stock `.csv`, deck `.txt` | Both | External file format |
+| `OCTGNDeckExport` | OCTGN | `.o8d` | Both | Application |
+| `PDFExport` | PDF | `.pdf` | Export | File |
+| `PersonnalExport` | Personal Export | provider-specific | Export | File |
+| `PriceCatalogExport` | Price Catalog | `.csv` | Export | File |
+| `SystemClipBoardExport` | System ClipBoard | clipboard | Both | Manual |
+| `TCGHomeExport` | TCGHome | `.csv` | Both | External file format |
+| `TCGPlayerExport` | TCGPlayer | `.csv` | Both | External file format |
+| `TopDeckedExport` | Top Decked | `.csv` | Both | External file format |
+| `UrzaGathererExport` | UrzaGatherer | `.csv` | Both | Application |
+| `WebCamImport` | Webcam | `.dat` | Import | Manual |
+| `WebsiteDeckImport` | Website | URL/online | Import | Online |
+| `WooCommerceExport` | WooCommerce | online/dialog | Both | Online |
+| `XMLExport` | XML | `.xml` | Both | File |
+| `XMageDeckExport` | XMage | `.dck` | Both | Application |
+| `YamlExport` | Yaml | `.yml` | Both | File |
+| `ZCartProductsExport` | ZCart | `.csv` | Both | Application |
 
 ## Adding a new provider
 
@@ -139,8 +245,9 @@ The current provider implementations live in `src/main/java/org/magic/api/export
 5. Override `getCategory()` when the default `FILE` category is not appropriate.
 6. Override `needFile()` for clipboard, online, or dialog-only flows.
 7. Override `needDialogForDeck` or `needDialogForStock` when the provider needs custom user input.
-8. If the parser is line-based, define `skipFirstLine()`, `skipLinesStartWith()`, `getSeparator()`, and aliases/regex behavior through `AbstractFormattedFileCardExport`.
-9. Run the export provider test suite to exercise the plugin through both deck and stock paths.
+8. Add or update the provider entry in `src/main/resources/data/pluginsAliases.json` for regex patterns, condition conversions, and set id/name aliases.
+9. If the parser is line-based, define `skipFirstLine()`, `skipLinesStartWith()`, `getSeparator()`, and consume regex/alias behavior through `AbstractFormattedFileCardExport`.
+10. Run the export provider test suite to exercise the plugin through both deck and stock paths.
 
 ## Validation checklist
 
@@ -150,6 +257,7 @@ Before shipping a provider or changing an existing one:
 - The menu category matches the destination type.
 - File chooser filters use the expected deck and stock extensions.
 - Importers resolve cards through the enabled `MTGCardsProvider`.
+- Regexes, condition labels, and set aliases are configured through `pluginAliases.json` instead of hard-coded in provider classes.
 - Exporters preserve quantities and sideboard/mainboard behavior when the format supports it.
 - Non-file providers return `needFile() == false` and handle a `null` destination safely.
 - Long-running import/export work reports observer progress where practical.
@@ -158,10 +266,13 @@ Before shipping a provider or changing an existing one:
 ## Related source files
 
 - `src/main/java/org/magic/api/interfaces/MTGCardsExport.java` — plugin interface and mode enum.
+- `src/main/java/org/magic/api/interfaces/abstracts/AbstractMTGPlugin.java` — base plugin class that exposes the shared `aliases` provider.
 - `src/main/java/org/magic/api/interfaces/abstracts/AbstractCardExport.java` — default adapters for deck and stock import/export.
 - `src/main/java/org/magic/api/interfaces/abstracts/extra/AbstractFormattedFileCardExport.java` — helpers for formatted text/CSV-like providers.
 - `src/main/java/org/magic/api/beans/enums/EnumExportCategory.java` — provider category enum.
 - `src/main/java/org/magic/api/exports/impl` — provider implementations.
+- `src/main/java/org/magic/services/providers/PluginsAliasesProvider.java` — loader and accessor for provider alias data.
+- `src/main/resources/data/pluginsAliases.json` — bundled alias configuration for regexes, conditions, set ids, and set names.
 - `src/main/java/org/magic/gui/components/widgets/JExportButton.java` — reusable desktop export menu button.
 - `src/main/java/org/magic/gui/components/deck/ConstructPanel.java` — desktop deck import/export integration.
 - `src/main/java/org/magic/services/workers/CardExportWorker.java` — background deck/card export worker.
