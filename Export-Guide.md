@@ -124,69 +124,7 @@ Formatted file providers can extend `AbstractFormattedFileCardExport` to reuse c
 
 The current provider implementations live in `src/main/java/org/magic/api/exports/impl`.
 
-> Notes: providers that do not override `getMods()` inherit `BOTH`; providers that do not override `getDeckFileExtension()` inherit the stock extension.
-
-| Provider class | Display name | Main extension(s) | Mode | Category |
-| --- | --- | --- | --- | --- |
-| `AetherhubExport` | Aetherhub | `.csv` | Both | External file format |
-| `AnnouncesExport` | MTGCompanion Announces | provider-specific | Export | MTG Companion |
-| `Apprentice2DeckExport` | Apprentice | `.deck` | Both | Application |
-| `ArchidektExport` | Archidekt | `.csv` | Both | External file format |
-| `CSVExport` | CSV | `.csv` | Both | File |
-| `CardCastleExport` | CardCastle | `.csv` | Both | External file format |
-| `CardKingdomCSVExport` | Card Kingdom CSV | `.csv` | Both | External file format |
-| `CardKingdomCardExport` | Card Kingdom | online/dialog | Export | Online |
-| `CardNexusExport` | CardNexus | `.csv` | Both | External file format |
-| `CardSphereExport` | CardSphere | `.csv` | Both | External file format |
-| `CardTraderStockExport` | CardTrader stock | online/dialog | Both | Online |
-| `CardTraderWantListExport` | CardTrader want list | `.ctwantlist` | Export | Online |
-| `ClipBoardExport` | ClipBoard | clipboard | Both | Manual |
-| `CocatriceDeckExport` | Cockatrice | `.cod` | Both | Application |
-| `DCIDeckSheetExport` | DCI Deck Sheet | `.pdf` | Export | File |
-| `DeckBoxExport` | DeckBox | `.csv` | Both | External file format |
-| `DeckStatExport` | DeckStats | provider-specific | Both | External file format |
-| `DeckedBuilder` | DeckedBuilder | `.csv` | Both | Application |
-| `DelverLensExport` | DelverLens | `.csv` | Both | External file format |
-| `DragonShieldExport` | DragonShield | `.csv` | Both | External file format |
-| `EchoMTGExport` | EchoMTG | online/dialog | Both | Online |
-| `ForgeDeckExport` | Forge | `.dck` | Both | Application |
-| `ImageExporter` | Image | provider-specific | Export | File |
-| `JsonExport` | Json | `.json` | Both | File |
-| `LigaMagicExport` | LigaMagic | `.xls` | Both | External file format |
-| `MKMFileWantListExport` | MKM File | `.txt` | Both | External file format |
-| `MTGArenaExport` | MTGArena | provider-specific | Both | Application |
-| `MTGODeckExport` | MTGO | `.dek` | Both | Application |
-| `MTGOXMLDeckExport` | MTGO XML | `.dek` | Both | Application |
-| `MTGProTracker` | MTGAProTracker | `.csv` | Import | Application |
-| `MTGStandExport` | MTGStand | `.csv` | Both | External file format |
-| `MTGStockExport` | MTGStocks | `.mtgstock` | Both | External file format |
-| `MTGStudioExport` | MTGStudio | `.xml` | Both | Application |
-| `MagarenaExport` | Magarena | `.dec` | Both | Application |
-| `MagicAlbumExport` | Magic Album | `.csv` | Both | Application |
-| `MagicManagerExport` | MagicManager | `.csv` | Both | External file format |
-| `MagicWorkStationDeckExport` | MagicWorkStation | `.mwDeck` | Both | Application |
-| `ManaBoxExport` | Manabox | `.csv` | Both | Application |
-| `ManaPoolExport` | ManaPool | online/dialog | Both | Online |
-| `ManualImportExport` | Manual | `.man` | Import | Manual |
-| `MkmCSVFile` | MKM CSV File | `.csv` | Both | External file format |
-| `MkmOnlineExport` | MKM online | online/dialog | Both | Online |
-| `MoxFieldExport` | MoxField | stock `.csv`, deck `.txt` | Both | External file format |
-| `OCTGNDeckExport` | OCTGN | `.o8d` | Both | Application |
-| `PDFExport` | PDF | `.pdf` | Export | File |
-| `PersonnalExport` | Personal Export | provider-specific | Export | File |
-| `PriceCatalogExport` | Price Catalog | `.csv` | Export | File |
-| `SystemClipBoardExport` | System ClipBoard | clipboard | Both | Manual |
-| `TCGHomeExport` | TCGHome | `.csv` | Both | External file format |
-| `TCGPlayerExport` | TCGPlayer | `.csv` | Both | External file format |
-| `TopDeckedExport` | Top Decked | `.csv` | Both | External file format |
-| `UrzaGathererExport` | UrzaGatherer | `.csv` | Both | Application |
-| `WebCamImport` | Webcam | `.dat` | Import | Manual |
-| `WebsiteDeckImport` | Website | URL/online | Import | Online |
-| `WooCommerceExport` | WooCommerce | online/dialog | Both | Online |
-| `XMLExport` | XML | `.xml` | Both | File |
-| `XMageDeckExport` | XMage | `.dck` | Both | Application |
-| `YamlExport` | Yaml | `.yml` | Both | File |
-| `ZCartProductsExport` | ZCart | `.csv` | Both | Application |
+[[Plugins#Export]]
 
 ## Adding a new provider
 
