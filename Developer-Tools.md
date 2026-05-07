@@ -35,20 +35,20 @@ This page is a quick reference for developers working with shared helper classes
 
 | Class | Main responsibility |
 | --- | --- |
-| `IPTranslator` | Resolves public IP addresses to cached `Location` audit metadata. |
-| `MTGHttpClient` | Audited Apache HTTP client wrapper with shared cookies, redirects, and timeouts. |
-| `RequestBuilder` | Fluent request builder for GET/POST/PUT calls and response conversion. |
-| `URLTools` | Static URL, HTTP extraction, encoding, markdown, JSON, HTML, XML, and header helpers. |
+| [`IPTranslator`](#IPTranslator) | Resolves public IP addresses to cached `Location` audit metadata. |
+| [`MTGHttpClient`](#MTGHttpClient) | Audited Apache HTTP client wrapper with shared cookies, redirects, and timeouts. |
+| [`RequestBuilder`](#RequestBuilder) | Fluent request builder for GET/POST/PUT calls and response conversion. |
+| [`URLTools`](#URLTools) | Static URL, HTTP extraction, encoding, markdown, JSON, HTML, XML, and header helpers. |
 
 ### `org.magic.services.providers`
 
 | Class | Main responsibility |
 | --- | --- |
-| `ApilayerCurrencyConverter` | Currency conversion and quote-cache handling through the Apilayer endpoint. |
-| `IconsProvider` | Set icon and mana-symbol cache/provider. |
-| `LookAndFeelProvider` | Swing look-and-feel discovery and application helper. |
-| `MTGJsonPricerProvider` | MTGJSON AllPrices cache builder and price lookup helper. |
-| `PluginsAliasesProvider` | Remote/local plugin alias resolver for set IDs, set names, regexes, and conditions. |
+| [`ApilayerCurrencyConverter`](#ApilayerCurrencyConverter) | Currency conversion and quote-cache handling through the Apilayer endpoint. |
+| [`IconsProvider`](#IconsProvider) | Set icon and mana-symbol cache/provider. |
+| [`LookAndFeelProvider`](#LookAndFeelProvider) | Swing look-and-feel discovery and application helper. |
+| [`MTGJsonPricerProvider`](#MTGJsonPricerProvider) | MTGJSON AllPrices cache builder and price lookup helper. |
+| [`PluginsAliasesProvider`](#PluginsAliasesProvider) | Remote/local plugin alias resolver for set IDs, set names, regexes, and conditions. |
 
 ## General usage notes
 
