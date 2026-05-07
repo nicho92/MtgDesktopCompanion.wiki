@@ -199,6 +199,7 @@ Image manipulation and conversion helpers for Swing icons, buffered images, enco
 | `splitManaImage()` | Splits the bundled mana symbol sheet into individual buffered images. |
 | `toByteArray(BufferedImage o)` | Encodes a buffered image to bytes. |
 | `fromByteArray(byte[] imagebytes)` | Decodes bytes into a buffered image. |
+| `addOutline(ImageIcon sourceIcon,Color outlineColor, int thickness)` | Adds a border around an ImageIcon. |
 | `saveImage(BufferedImage img, File f, String format)` | Writes an image in the requested format. |
 | `trimAlpha(BufferedImage img)` | Crops transparent borders based on alpha content. |
 | `scaleResize(BufferedImage img, int width)` | Resizes an image to the given width while preserving aspect ratio. |
