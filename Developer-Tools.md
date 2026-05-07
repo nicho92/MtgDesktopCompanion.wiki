@@ -29,9 +29,7 @@ This page is a quick reference for developers working with shared helper classes
 
 | Class | Main responsibility |
 | --- | --- |
-| [`MTGRunnable`](#MTGRunnable) | Audited `Runnable` base class with `TaskInfo` lifecycle tracking. |
 | [`ThreadManager`](#ThreadManager) | Central executor, Swing worker, timer, and thread-pool monitoring helper. |
-| [`ThreadPoolConfig`](#ThreadPoolConfig) | Configuration bean for choosing and naming thread-pool types. |
 
 ### `org.magic.services.network`
 
@@ -382,18 +380,6 @@ XML helper designed to avoid common XXE/XML external entity issues.
 
 Threading helpers wrap background work in project audit metadata. Use these instead of ad-hoc threads when work should appear in technical diagnostics.
 
-### `MTGRunnable`
-
-Audited base class for project tasks. Subclasses implement `auditedRun()` instead of `run()`.
-
-| Function | Description |
-| --- | --- |
-| `getInfo()` | Returns the task's `TaskInfo` audit object. |
-| `start()` | Marks the task as started and records the start timestamp. |
-| `end()` | Marks the task as finished and records the end timestamp. |
-| `auditedRun()` | Protected abstract hook implemented by subclasses with the real task body. |
-| `run()` | Final task flow used by executors: call `start()`, then `auditedRun()`, then `end()`. |
-
 ### `ThreadManager`
 
 Singleton executor manager for background tasks, Swing tasks, timers, and audit snapshots.
@@ -412,19 +398,6 @@ Singleton executor manager for background tasks, Swing tasks, timers, and audit 
 | `toJson()` | Returns executor metrics and known task audit entries as JSON. |
 | `timer(MTGRunnable mtgRunnable, String name, int time, TimeUnit timeUnit)` | Schedules an audited runnable with a daemon `Timer`, after an initial five-minute delay. |
 | `sleep(int i)` | Sleeps the current thread and restores the interrupt flag if interrupted. |
-
-### `ThreadPoolConfig`
-
-Configuration bean used by `ThreadManager.initThreadPoolConfig`.
-
-| Function | Description |
-| --- | --- |
-| `THREADPOOL` | Enum of supported executor types: `SCHEDULE`, `FIXED`, `CACHED`, and `SINGLE`. |
-| `toString()` | Formats the selected pool type, core size, and daemon flag. |
-| `getNameFormat()` / `setNameFormat(String nameFormat)` | Reads or sets the thread name pattern used by Guava `ThreadFactoryBuilder`. |
-| `getThreadPool()` / `setThreadPool(THREADPOOL threadPool)` | Reads or sets the executor type. |
-| `getCorePool()` / `setCorePool(int corePool)` | Reads or sets the pool size used by fixed/scheduled pools. |
-| `isDaemon()` / `setDaemon(boolean daemon)` | Reads or sets whether created threads are daemon threads. |
 
 ## `org.magic.services.network`
 
