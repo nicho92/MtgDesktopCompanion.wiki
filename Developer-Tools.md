@@ -29,9 +29,9 @@ This page is a quick reference for developers working with shared helper classes
 
 | Class | Main responsibility |
 | --- | --- |
-| `MTGRunnable` | Audited `Runnable` base class with `TaskInfo` lifecycle tracking. |
-| `ThreadManager` | Central executor, Swing worker, timer, and thread-pool monitoring helper. |
-| `ThreadPoolConfig` | Configuration bean for choosing and naming thread-pool types. |
+| [`MTGRunnable`](#MTGRunnable) | Audited `Runnable` base class with `TaskInfo` lifecycle tracking. |
+| [`ThreadManager`](#ThreadManager) | Central executor, Swing worker, timer, and thread-pool monitoring helper. |
+| [`ThreadPoolConfig`](#ThreadPoolConfig) | Configuration bean for choosing and naming thread-pool types. |
 
 ### `org.magic.services.network`
 
