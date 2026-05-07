@@ -8,22 +8,22 @@ This page is a quick reference for developers working with shared helper classes
 
 | Class | Main responsibility |
 | --- | --- |
-| `BeanTools` | Reflection and bean helpers: JSON export, property inspection, template replacement, cloning. |
-| `CardKingdomTools` | Card Kingdom-specific card name and set-name formatting. |
-| `Chrono` | Lightweight stopwatch for elapsed-time measurements. |
-| `CryptoUtils` | Encryption, hashes, Base64, secure random values, certificates, UUIDs. |
-| `FileTools` | Audited file I/O, ZIP handling, directory operations, temp files, JSON reads. |
-| `GithubUtils` | GitHub release API helper for update/release metadata. |
-| `ImagePoster` | Uploads an image URL to Postimages and returns the direct image link. |
-| `ImageTools` | Image detection, conversion, resize, blur, rotation, encoding, and rendering helpers. |
-| `MemoryTools` | Object memory-footprint helpers backed by `GraphLayout`. |
-| `MTG` | Convenience facade for core MTG Companion services: properties, language, plugins, notifications. |
-| `MTGArenaTools` | Parses MTG Arena detailed logs for account, collection, and deck payloads. |
-| `POMReader` | Reads Maven artifact version metadata from `pom.properties`. |
-| `SQLTools` | SQL DDL/DML string builder for project database tables using jOOQ. |
-| `UITools` | Swing/SwingX UI helpers, parsing/formatting helpers, table helpers, browser integration. |
-| `WooCommerceTools` | WooCommerce REST client wrapper and JSON attribute helpers. |
-| `XMLTools` | Secure XML `DocumentBuilder` creation and XPath node selection. |
+| [`BeanTools`](#BeanTools)| Reflection and bean helpers: JSON export, property inspection, template replacement, cloning. |
+| [`CardKingdomTools`](#CardKingdomTools) | Card Kingdom-specific card name and set-name formatting. |
+| [`Chrono`](#Chrono) | Lightweight stopwatch for elapsed-time measurements. |
+| [`CryptoUtils`](#CryptoUtils) | Encryption, hashes, Base64, secure random values, certificates, UUIDs. |
+| [`FileTools`](#FileTools) | Audited file I/O, ZIP handling, directory operations, temp files, JSON reads. |
+| [`GithubUtils`](#GithubUtils) | GitHub release API helper for update/release metadata. |
+| [`ImagePoster`](#ImagePoster) | Uploads an image URL to Postimages and returns the direct image link. |
+| [`ImageTools`](#ImageTools) | Image detection, conversion, resize, blur, rotation, encoding, and rendering helpers. |
+| [`MemoryTools`](#MemoryTools) | Object memory-footprint helpers backed by `GraphLayout`. |
+| [`MTG`](#MTG) | Convenience facade for core MTG Companion services: properties, language, plugins, notifications. |
+| [`MTGArenaTools`](#MTGArenaTools) | Parses MTG Arena detailed logs for account, collection, and deck payloads. |
+| [`POMReader`](#POMReader) | Reads Maven artifact version metadata from `pom.properties`. |
+| [`SQLTools`](#SQLTools) | SQL DDL/DML string builder for project database tables using jOOQ. |
+| [`UITools`](#UITools) | Swing/SwingX UI helpers, parsing/formatting helpers, table helpers, browser integration. |
+| [`WooCommerceTools`](#WooCommerceTools) | WooCommerce REST client wrapper and JSON attribute helpers. |
+| [`XMLTools`](#XMLTools) | Secure XML `DocumentBuilder` creation and XPath node selection. |
 
 ### `org.magic.services.threads`
 
