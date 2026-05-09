@@ -1,3 +1,8 @@
+
+<img width="1717" height="916" alt="image" src="https://github.com/user-attachments/assets/7f7f0ace-198e-4816-93dc-37f3e8f66391" />
+
+
+
 # User Guide
 
 This guide covers the common workflows for MTG Companion.
