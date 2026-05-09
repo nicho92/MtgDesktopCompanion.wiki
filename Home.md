@@ -25,6 +25,12 @@ cd MtgDesktopCompanion
 mvn -DskipTests clean install
 ```
 
+### Option C: Use Docker Image
+
+[[https://hub.docker.com/repository/docker/mtgcompanion/mtgcompanion/general]]
+
+
+
 Then run the generated script in `target/executable/bin/`.
 
 ## 2. First launch checklist
