@@ -29,7 +29,7 @@ Then run the generated script in `target/executable/bin/`.
 
 ### Option C: Use WebServer with Docker Image
 
-[[https://hub.docker.com/repository/docker/mtgcompanion/mtgcompanion/general]]
+[[https://hub.docker.com/r/mtgcompanion/mtgcompanion]]
 
 ## 2. First launch checklist
 
