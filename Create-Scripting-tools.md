@@ -35,6 +35,7 @@ Script engine embed shortcut to Plugins :
 * `servers` to get the list of the enabled [servers](Plugins#server)
 * `shoppers` to get the list of the enabled [shoppers](Plugins#shopper)
 * `externalShop` to get the list of the enabled [external shoppers](Plugins#EXTERNAL_SHOP)
+* `ia` to get the list of the enabled [IA](Plugins#IA)
 
 you can press alt+space to enable suggestion 
 
