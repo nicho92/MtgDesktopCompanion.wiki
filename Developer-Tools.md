@@ -298,7 +298,6 @@ Large collection of Swing/SwingX UI utilities plus shared parsing and formatting
 | Function | Description |
 | --- | --- |
 | `getComponentIndex(Component component)` | Returns a component's index inside its parent, or `-1` if not found. |
-| `setDefaultRenderer(JTable table, TableCellRenderer render)` | Applies the same renderer to each table column. |
 | `humanReadableSize(long bytes)` | Formats byte counts as B, kB, MB, GB, or TB. |
 | `getPandomiumInstance()` | Lazily creates and starts a shared Pandomium browser instance. |
 | `buildCategorizedMenu(JPopupMenu menu, JMenuItem it, MTGCardsExport exp)` | Adds export menu items directly or under a category submenu. |
