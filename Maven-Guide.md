@@ -7,7 +7,7 @@ This guide explains how the project's `pom.xml` is organized and which Maven goa
 The `pom.xml` defines:
 
 - project identity (`groupId`, `artifactId`, `version`, `packaging`)
-- Java version (`23`)
+- Java version (`25`)
 - dependencies (runtime, build-time, test)
 - Maven plugins used during the build lifecycle
 
