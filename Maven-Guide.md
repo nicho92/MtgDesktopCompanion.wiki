@@ -172,7 +172,7 @@ mvn clean install
 
 ## 5) Practical tips
 
-- If you get Java version errors, make sure your JDK is **Java 23+**.
+- If you get Java version errors, make sure your JDK is **Java 25+**.
 - To troubleshoot dependency conflicts, start with `mvn dependency:tree`.
 - To regenerate distribution artifacts after updating resources/scripts, run `mvn clean package`.
 
