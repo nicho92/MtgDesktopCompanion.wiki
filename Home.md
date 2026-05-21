@@ -33,7 +33,7 @@ Then run the generated script in `target/executable/bin/`.
 
 ## 2. First launch checklist
 
-- Verify Java 23+ is installed and available in your `PATH`.
+- Verify Java 25+ is installed and available in your `PATH`.
 - Start the app and open the preferences/configuration panel.
 - Configure your preferred providers (cards, prices, caches, notifications).
 - Save your configuration before importing data.
