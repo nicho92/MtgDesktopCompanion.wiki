@@ -11,7 +11,7 @@ After building the source or extracting a release archive you will need to go to
 
 ### I get a "Could not create Java virtual machine" error when launching.
 
-Make sure you have Jave SE installed. [https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
+Make sure you have Jave SE 25+ installed. [https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 Install JDK : 
 * [windows](https://docs.oracle.com/en/java/javase/11/install/installation-jdk-microsoft-windows-platforms.html)
