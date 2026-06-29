@@ -74,6 +74,11 @@ See [Export front end](Website-Servers#export-the-front-end) for more details.
 * Directory : Default directory for collection static export.
 * Web_Server_ui : Export the HTML/JS/CSS package of embedded Web server to a deployable package (in ex if you have an external hosting service)
 
+### IA Agent
+* System Prompt : Define your IA agent behavior.
+* Memory Size : How many message your Agent keep in memory.
+
+
 
 ## Active Servers
 

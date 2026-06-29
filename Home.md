@@ -1,3 +1,8 @@
+
+<img width="1717" height="500" alt="image" src="https://github.com/user-attachments/assets/7f7f0ace-198e-4816-93dc-37f3e8f66391" />
+
+
+
 # User Guide
 
 This guide covers the common workflows for MTG Companion.
@@ -22,9 +27,13 @@ mvn -DskipTests clean install
 
 Then run the generated script in `target/executable/bin/`.
 
+### Option C: Use WebServer with Docker Image
+
+[[https://hub.docker.com/r/mtgcompanion/mtgcompanion]]
+
 ## 2. First launch checklist
 
-- Verify Java 23+ is installed and available in your `PATH`.
+- Verify Java 25+ is installed and available in your `PATH`.
 - Start the app and open the preferences/configuration panel.
 - Configure your preferred providers (cards, prices, caches, notifications).
 - Save your configuration before importing data.

@@ -3,12 +3,6 @@ MTG Companion
 * [[Home]]
 * [[Frequently Asked Questions]]
 
-**Developer**
-* [[Source Guide]]
-* [[Developer Guide]]
-* [[Plugins Guide]]
-* [[Maven Guide]]
-
 **Cards**
 * [[Searching cards]]
 * [[Card's detail panel]]
@@ -56,7 +50,6 @@ MTG Companion
 * [[Manage your external webshop]] _DEV_
 * [[Configure your embbeded webshop]]
 
-
 **Builder**
 * [[Create your personal set]]
 * [[Create your own cards]]
@@ -71,10 +64,8 @@ MTG Companion
 **Announces**
 * [[create online announce]]
 
-
 **Chat**
 * [[chat and share with mtgcompanion users]]
-
 
 **Servers**
 * [[Rest Backend Server]]
@@ -85,7 +76,6 @@ MTG Companion
 * [[Community Server]]
 * [[Technical Servers]]
 
-
 **Tools**
 * [[generate a binder tag]]
 * [[use Chrome plugin]]
@@ -95,3 +85,12 @@ MTG Companion
 * [[Configuring your application]]
 * [[Plugins]]
 * [[Configuring external accounts access]]
+
+
+**Developer**
+* [[Developer Guide]]
+* [[Developer Tools]]
+* [[Source Guide]]
+* [[Maven Guide]]
+* [[Plugins Guide]]
+* [[Export Guide]]

@@ -12,7 +12,7 @@ then choose export directory
 ![image](https://github.com/user-attachments/assets/a1d11995-c83a-4d5d-bf4a-cf2300447ecb)
 
 ## Run the Json Server
-See [[Json Http Server]]
+See [[SERVER-Json_Http_Server]]
 
 # Import to Chrome
 

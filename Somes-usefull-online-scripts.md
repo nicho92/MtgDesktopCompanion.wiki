@@ -16,7 +16,7 @@ updateXXXX.groovy for : Alerts items, Collection/Stock Items, Custom and Decks i
 * **indexation** : will update the current [index](Plugins#indexer) with latest cards data.
 * **pricesCaching** : will download all the latest prices from the selected [Dashboard](Plugins#dashboard).
 * **propertiesCleaner** : MTGCompanion has many updates and some [[Plugins]] properties are deprecated but not removed.. this script will clean all of your configuration
-
+* **saveSetAsCustom** : Import a set in Card Builder Module.
 
 # Automation
 
