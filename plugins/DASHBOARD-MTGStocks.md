@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/dashboard/MTGStocks.conf
 * Category : DASHBOARD
-* Version : 1.1.6
+* Version : 1.1.8
 * Status : BETA
 * Need Authenticator : No
 

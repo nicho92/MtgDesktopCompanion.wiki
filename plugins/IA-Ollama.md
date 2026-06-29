@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/ia/Ollama.conf
 * Category : IA
-* Version : 1.14.0
+* Version : 1.17.0
 * Status : BETA
 * Need Authenticator : No
 

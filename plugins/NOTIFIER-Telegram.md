@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/notifier/Telegram.conf
 * Category : NOTIFIER
-* Version : 9.5.0
+* Version : 10.0.0
 * Status : STABLE
 * Need Authenticator : Yes
 

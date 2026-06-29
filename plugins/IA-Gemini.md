@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/ia/Gemini.conf
 * Category : IA
-* Version : 1.0
+* Version : 1.17.0
 * Status : BETA
 * Need Authenticator : Yes
 

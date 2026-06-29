@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pool/Tomcat.conf
 * Category : POOL
-* Version : 11.0.15
+* Version : 11.0.21
 * Status : STABLE
 * Need Authenticator : No
 

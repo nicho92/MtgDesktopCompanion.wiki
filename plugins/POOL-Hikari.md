@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pool/Hikari.conf
 * Category : POOL
-* Version : 7.0.2
+* Version : 7.1.0
 * Status : STABLE
 * Need Authenticator : No
 
