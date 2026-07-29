@@ -10,8 +10,8 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-LIMIT|Max results to return|Number|500|Any value > 1<br>|
 FILTER|don't return results with this comma separated tags|Array|||
+LIMIT|Max results to return|Number|500|Any value > 1<br>|
 
 
 # Configure the authenticator

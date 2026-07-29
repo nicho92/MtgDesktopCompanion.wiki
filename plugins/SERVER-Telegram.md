@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/server/Telegram.conf
 * Category : SERVER
-* Version : 10.0.0
+* Version : 10.1.1
 * Status : STABLE
 * Need Authenticator : No
 
