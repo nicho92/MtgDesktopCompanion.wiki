@@ -131,5 +131,25 @@ You should have a indexed cards database ( see [indexer](Plugins#Indexer) ) and 
 
 ![image](https://github.com/user-attachments/assets/43f993d7-5b30-4102-9a42-21871bdcb308)
 
+# CardMarket
+
+Embedded CardMarket gui from [mkm-api-java](https://github.com/nicho92/mkm-api-java) framework.
+
+<img width="2415" height="1284" alt="image" src="https://github.com/user-attachments/assets/dd0fa02b-ac0e-4b2d-9c4e-7376da8ad643" />
+
+# CardNexus
+
+## Nexus Products
+
+
+## Nexus Cart Optimizer
+
+
+## Nexus List Management
+
+
+## Nexus Tags and location management
+
+
 
 
