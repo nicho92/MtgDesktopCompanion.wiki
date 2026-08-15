@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/decksniffer/Aetherhub.conf
 * Category : DECKSNIFFER
 * Version : 0.3
-* Status : DEV
+* Status : BUGGED
 * Need Authenticator : No
 
 

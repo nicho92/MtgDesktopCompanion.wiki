@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/pricer/CardNexus.conf
 * Category : PRICER
-* Version : 0.8.0
+* Version : 0.13.0
 * Status : STABLE
 * Need Authenticator : Yes
 
