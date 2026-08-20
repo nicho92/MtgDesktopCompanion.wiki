@@ -10,9 +10,9 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-GRANT_TYPE|Grant type for API Access. CODE need user and password, CLIENT needs client_id and client_secret |Text|CLIENT|CODE<br>CLIENT<br>|
-MATURE|set to true if you want to return mature content|Boolean|false|true<br>false<br>|
 LIMIT|Max results to return|Number|25|Any value > 1<br>|
+MATURE|set to true if you want to return mature content|Boolean|false|true<br>false<br>|
+GRANT_TYPE|Grant type for API Access. CODE need user and password, CLIENT needs client_id and client_secret |Text|CLIENT|CODE<br>CLIENT<br>|
 
 
 # Configure the authenticator

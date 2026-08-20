@@ -8,6 +8,5 @@
 
 # Configure the plugin
 
-| Key | Description | Type | Default Value | Allowed Values|
-|------|---------------|-------|-----------------|------------------|
-MAX_PAGE|number of page to query|Number|1|Any value between 1 and 10<br>|
+Nothing to do
+

@@ -50,7 +50,7 @@ DeckSniffer plugin imports decks provided in external website. Multiple can be a
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/magic-ville.png)|[Magic-Ville](DECKSNIFFER-Magic-Ville)|STABLE|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/moxfield.png)|[MoxField](DECKSNIFFER-MoxField)|STABLE|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/tcgplayer.png)|[TCGPlayer](DECKSNIFFER-TCGPlayer)|STABLE|
-![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/tappedout.png)|[TappedOut](DECKSNIFFER-TappedOut)|STABLE|
+![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/tappedout.png)|[TappedOut](DECKSNIFFER-TappedOut)|BUGGED|
 ![](https://raw.githubusercontent.com/nicho92/MtgDesktopCompanion/refs/heads/master/src/main/resources/icons/plugins/top%20decked.png)|[Top Decked](DECKSNIFFER-Top_Decked)|STABLE|
 ### PICTURE
 

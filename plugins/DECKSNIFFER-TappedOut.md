@@ -2,7 +2,7 @@
 * File Location : $USER_HOME/.magicDeskCompanion/decksniffer/TappedOut.conf
 * Category : DECKSNIFFER
 * Version : 1.0
-* Status : STABLE
+* Status : BUGGED
 * Need Authenticator : Yes
 
 
