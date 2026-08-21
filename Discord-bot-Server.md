@@ -1,5 +1,10 @@
 `DiscordBotServer` is the MTG Companion server plugin that exposes card lookup and price-movement features through a Discord bot. It uses JDA (Java Discord API) to connect to Discord, registers slash commands, answers interactions with Discord embeds, and records query metadata in the technical service manager for monitoring.
 
+## Create your discord bot
+
+[Go to Online Help](https://docs.discord.com/developers/quick-start/getting-started#step-1-creating-an-app)
+
+
 ## Where it fits
 
 - **Plugin type:** server plugin, declared as `org.magic.servers.impl.DiscordBotServer` in the default server list.
