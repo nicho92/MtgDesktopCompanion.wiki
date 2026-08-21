@@ -82,22 +82,7 @@ The `/help` command sends a plain text explanation of `/card`, `/format`, and `/
 
 `DiscordBotServer` defines these plugin properties:
 
-| Key | Default | Description |
-| --- | --- | --- |
-| `AUTOSTART` | `false` | Starts the bot automatically with the application when enabled by the server manager. |
-| `SHOW_COLLECTIONS` | `false` | Adds collection names to `/card` embeds when the searched card is present in local collections. |
-| `ACTIVITY_TYPE` | `WATCHING` | Discord activity type used for bot presence. Valid values come from JDA `ActivityType`. |
-| `ACTIVITY` | `bees flying` | Text displayed with the bot activity. |
-| `AUTOCOMPLETE_START` | `3` | Minimum number of typed characters before card-name autocomplete runs. |
-| `CARD_SHAKE_LIMIT` | `5` | Number of top and bottom movement rows returned by `/format` and `/set`. |
-| `EXTERNAL_LINK` | `https://my.mtgcompanion.org/prices-ui/pages/index.html?id=` | Prefix for card links in embeds; the card Scryfall ID is appended. Leave empty to omit links. |
-| `THUMBNAIL_IMAGE` | `THUMBNAIL` | Controls whether the card picture is sent as the embed thumbnail or full image. Allowed values are `THUMBNAIL` and `IMAGE`. |
-
-The bot also requires authenticator data:
-
-| Auth key | Description |
-| --- | --- |
-| `TOKEN` | Discord bot token passed to `JDABuilder.createDefault(...)`. |
+[See Discord plugin documentation](https://github.com/nicho92/MtgDesktopCompanion/wiki/SERVER-Discord)
 
 ## Monitoring and admin data
 
