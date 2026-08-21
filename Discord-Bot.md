@@ -1,7 +1,7 @@
 # Technical information
 File Location : $USER_HOME/.magicDeskCompanion/servers/Discord Bot.conf
 
-Invit the bot to a chan and ask {cards_name} or {card_name|edition_code} 
+Invit the bot to a chan and type /help to get commands.
 
 ![](img/discordSample.png)
 
