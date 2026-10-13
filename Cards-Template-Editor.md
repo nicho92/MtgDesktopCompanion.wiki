@@ -19,8 +19,7 @@ This help page explains how to use the MtgCardComposer to create, edit, save, ex
    - First save prompts for a name and location. Subsequent saves overwrite the selected template file.
    - Use Save As to save a copy under a new name or location.
 5. Export:
-   - Click Export (down-arrow/export icon) → choose format (PNG, PDF, ZIP template bundle).
-   - For print-quality exports choose PDF or PNG with a higher DPI (e.g., 300 DPI).
+   - Click Export and save it as Json File.
 
 ---
 
