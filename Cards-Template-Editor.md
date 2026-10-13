@@ -8,9 +8,9 @@ This help page explains how to use the MtgCardComposer to create, edit, save, ex
 ---
 
 ## Quick start (open, create, save)
-1. Open: Plugins → MtgCardComposer.
+1. Open: File → Composer, or run ComposerClient.sh.
 2. New Template:
-   - Click New (toolbar button) → choose canvas size (Default: Standard MTG card).
+   - Click New (toolbar button).
    - Composer opens a blank template and places default regions (Art, Name, Type, Rules, PT).
 3. Load Template:
    - Click Open (folder icon) → choose a `.json` file or a supported json archive.
