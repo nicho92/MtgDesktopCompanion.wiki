@@ -10,7 +10,7 @@ This help page explains how to use the MtgCardComposer to create, edit, save, ex
    - Click New (toolbar button) → choose canvas size (Default: Standard MTG card).
    - Composer opens a blank template and places default regions (Art, Name, Type, Rules, PT).
 3. Load Template:
-   - Click Open (folder icon) → choose a `.json` file or a supported archive.
+   - Click Open (folder icon) → choose a `.json` file or a supported json archive.
 4. Save Template:
    - Click Save (floppy disk icon).
    - First save prompts for a name and location. Subsequent saves overwrite the selected template file.
