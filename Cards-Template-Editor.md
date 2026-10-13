@@ -2,7 +2,7 @@
 
 This help page explains how to use the MtgCardComposer to create, edit, save, export, and share card templates. It focuses on the actual UI interactions: which buttons to press, what each control does, keyboard shortcuts, and troubleshooting for common problems.
 
-<img width="1334" height="951" alt="image" src="https://github.com/user-attachments/assets/fffa2bc7-13b2-47e0-9d7b-045f956549e0" />
+<img alt="image" src="https://github.com/user-attachments/assets/fffa2bc7-13b2-47e0-9d7b-045f956549e0" />
 
 
 ---
