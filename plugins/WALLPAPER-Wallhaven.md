@@ -10,10 +10,10 @@
 
 | Key | Description | Type | Default Value | Allowed Values|
 |------|---------------|-------|-----------------|------------------|
-CATEGORIES|Filter by categories|Array|GENERAL,ANIME,PEOPLE|GENERAL<br>ANIME<br>PEOPLE<br>|
 LIMIT|Max results to return|Number|500|Any value > 1<br>|
-RESULTS_PER_PAGE|Defined pagination in profil|Number|24|24<br>32<br>64<br>|
+CATEGORIES|Filter by categories|Array|GENERAL,ANIME,PEOPLE|GENERAL<br>ANIME<br>PEOPLE<br>|
 PURITY|Filter by purity|Array|SFW|SFW<br>SKETCHY<br>NSFW<br>|
+RESULTS_PER_PAGE|Defined pagination in profil|Number|24|24<br>32<br>64<br>|
 
 
 # Configure the authenticator
