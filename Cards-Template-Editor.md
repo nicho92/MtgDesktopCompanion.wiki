@@ -8,7 +8,7 @@ This help page explains how to use the MtgCardComposer to create, edit, save, ex
 ---
 
 ## Quick start (open, create, save)
-1. Open: File → Composer, or run ComposerClient.sh.
+1. Open: File → Composer, or run card-composer executable.
 2. New Template:
    - Click New (toolbar button).
    - Composer opens a blank template and places default regions (Art, Name, Type, Rules, PT).
