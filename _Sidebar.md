@@ -80,6 +80,7 @@ MTG Companion
 * [[generate a binder tag]]
 * [[use Chrome plugin]]
 * [[Technicals informations]]
+* [[Cards Template Editor]]
 
 **Administration**
 * [[Configuring your application]]
