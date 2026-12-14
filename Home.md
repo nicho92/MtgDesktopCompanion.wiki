@@ -11,7 +11,7 @@ This guide covers the common workflows for MTG Companion.
 
 ### Option A: Prebuilt release
 
-1. Download the latest archive from GitHub releases.
+1. Download the latest archive from GitHub [releases](https://github.com/nicho92/MtgDesktopCompanion/releases).
 2. Unzip it.
 3. Open the `bin/` folder and run:
    - `mtg-desktop-companion.bat` (Windows)
