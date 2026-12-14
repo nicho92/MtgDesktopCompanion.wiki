@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/export/DCI Deck Sheet.conf
 * Category : EXPORT
-* Version : 9.8.0
+* Version : 9.8.1
 * Status : STABLE
 * Need Authenticator : No
 

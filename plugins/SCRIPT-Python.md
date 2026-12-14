@@ -1,7 +1,7 @@
 # Technical information
 * File Location : $USER_HOME/.magicDeskCompanion/script/Python.conf
 * Category : SCRIPT
-* Version : 2.7.5b1
+* Version : 2.7.5
 * Status : STABLE
 * Need Authenticator : No
 
